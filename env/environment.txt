@@ -1,0 +1,21 @@
+Machine on which every result was made
+
+Operating system   Windows 11 Pro, build 26200 on 29 November 2026, build 26300 on 28 December 2026
+Processor          AMD Ryzen 7 9800X3D, 8 cores, 16 threads
+Memory             61.7 GiB
+Graphics card      NVIDIA GeForce RTX 5080, 16,303 MiB
+Driver             616.64
+CUDA in PyTorch    12.8
+Python             3.13.9 (main environment), 3.12.16 (Isaac Sim environment)
+
+Programs that are not Python packages
+
+Ollama             0.40.16 (first site), 0.40.22 (second site)
+Brush              0.3.0
+COLMAP             4.2.0, through pycolmap
+Isaac Sim          6.2.0
+Node.js            24.19.0 (browser simulator tests)
+three.js           0.170.0 (browser simulator)
+ffmpeg             8.1.2
+
+The version of Transformers was read on 28 December 2026. No training log recorded it.

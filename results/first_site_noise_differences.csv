@@ -1,0 +1,7 @@
+difference,value,95 % low,95 % high
+clutter minus plain,+0.182,+0.067,+0.297
+clutter minus vlm_qwen25vl7b,+0.052,-0.096,+0.191
+appearance minus plain,+0.315,+0.207,+0.427
+clutter minus appearance,-0.132,-0.195,-0.078
+appearance minus vlm_qwen25vl7b,+0.185,+0.048,+0.312
+H1: plain on held-out renders minus plain on real crops,+0.484,+0.377,+0.617

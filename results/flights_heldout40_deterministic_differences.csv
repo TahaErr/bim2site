@@ -1,0 +1,13 @@
+difference,metric,value,95 % low,95 % high
+learned minus greedy,coverage,-0.016,-0.061,+0.016
+learned minus greedy,path_m,+351.475,+314.622,+380.183
+learned minus greedy,refused,+60.750,-24.504,+158.114
+learned minus greedy,success,+0.100,-0.050,+0.250
+learned minus hybrid,coverage,-0.043,-0.095,-0.003
+learned minus hybrid,path_m,+287.944,+254.080,+314.551
+learned minus hybrid,refused,+97.950,+33.127,+178.729
+learned minus hybrid,success,+0.025,-0.050,+0.100
+hybrid minus greedy,coverage,+0.027,-0.000,+0.075
+hybrid minus greedy,path_m,+63.531,+41.930,+82.688
+hybrid minus greedy,refused,-37.200,-111.335,+21.976
+hybrid minus greedy,success,+0.075,-0.100,+0.225

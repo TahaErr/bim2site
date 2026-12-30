@@ -1,0 +1,41 @@
+{
+ "source": "scripts/cmp728/train_head.py, features.py, sim_dataset.py and the record of each training run",
+ "encoder": "DINOv2 ViT-S/14, frozen",
+ "crop_px": [
+  576,
+  768
+ ],
+ "encoder_input_px": [
+  392,
+  518
+ ],
+ "feature": "class token joined with the mean patch token, 768 values",
+ "poses": {
+  "all": 30000,
+  "training": 27000,
+  "held_out": 3000,
+  "per_class": 10000,
+  "same_in_all_conditions": true
+ },
+ "conditions": {
+  "plain": "one flat colour for each material, one fixed light",
+  "appearance": "random textures, palettes, light, background, exposure, blur and noise",
+  "clutter": "appearance plus props, panels, material stacks and people"
+ },
+ "hyperparameters": {
+  "in_dim": 768,
+  "hidden": 256,
+  "n_classes": 3,
+  "dropout": 0.1,
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 128,
+  "epochs": 20,
+  "loss": "class-balanced cross entropy",
+  "selection": "best val macro-F1, earliest on ties",
+  "threads": 1,
+  "device": "cpu"
+ },
+ "checkpoint_rule": "best macro-F1 on the held-out renders of the same condition"
+}

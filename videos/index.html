@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos of Train in the BIM, Inspect the Site</title>
+<style>
+body { margin: 0; background: #F6F1E7; color: #2F241C; font: 17px/1.55 system-ui, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1080px; margin: 0 auto; padding: 40px 20px 64px; }
+h1 { margin: 0; font-size: 2.1rem; line-height: 1.2; }
+h2 { margin: 56px 0 6px; font-size: 1.35rem; color: #46701C; }
+p { margin: 6px 0 0; max-width: 76ch; }
+a { color: #46701C; }
+.grid { display: grid; gap: 22px; margin-top: 18px; }
+.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+figure { margin: 0; background: #FCFAF5; border: 1px solid #D8CCB8; border-radius: 6px; overflow: hidden; }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #2F241C; }
+figcaption { padding: 10px 14px 12px; font-size: 0.95rem; color: #6A5E54; }
+</style>
+</head>
+<body>
+<main>
+<h1>Train in the BIM, Inspect the Site</h1>
+<p>Videos of a course project on sim-trained perception for a construction-inspection robot. The code and the results
+are at <a href="https://github.com/TahaErr/bim2site">github.com/TahaErr/bim2site</a>.</p>
+<section>
+<h2>Inspection tour on real images</h2>
+<p>In video 1 the robot is simulated, and each camera view is a phone frame recorded within 0.3 m of its pose. The model
+asks for another view when its confidence is below 0.9989, a threshold set on renders. The tour has 52 views, 13 of them
+second or third views. Views 9 to 24 are cut from the clip. All 39 elements are cast concrete, and 38 were read
+correctly. People and most of the surroundings of the site were blurred for the video. The model read the original
+frames.</p>
+<div class="grid">
+<figure><video controls preload="metadata" src="1_inspection_tour_real_images.mp4#t=0.5" aria-label="An A* tour at the second site, with the answers of the fine-tuned Qwen2.5-VL-3B on real phone frames"></video>
+<figcaption>Video 1 (42 s). An A* tour at the second site, with the answers of the fine-tuned Qwen2.5-VL-3B on real phone frames.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>One tour in three simulators</h2>
+<p>Videos 2 to 5 show 95 of 103 camera poses at five times the speed of the drive. Eight poses are left out, and small
+areas are blurred in some frames. Workers appear only in Isaac Sim.</p>
+<div class="grid two">
+<figure><video controls preload="metadata" src="2_one_tour_three_simulators.mp4#t=0.5" aria-label="One tour in the 2.5-D renderer, the browser simulator and Isaac Sim, and the class labels"></video>
+<figcaption>Video 2 (19 s). One tour in the 2.5-D renderer, the browser simulator and Isaac Sim, and the class labels.</figcaption></figure>
+<figure><video controls preload="metadata" src="3_tour_2p5d_renderer.mp4#t=0.5" aria-label="The same tour in the 2.5-D renderer"></video>
+<figcaption>Video 3 (19 s). The same tour in the 2.5-D renderer.</figcaption></figure>
+<figure><video controls preload="metadata" src="4_tour_browser_simulator.mp4#t=0.5" aria-label="The same tour in the browser simulator"></video>
+<figcaption>Video 4 (19 s). The same tour in the browser simulator.</figcaption></figure>
+<figure><video controls preload="metadata" src="5_tour_isaac_sim.mp4#t=0.5" aria-label="The same tour in Isaac Sim"></video>
+<figcaption>Video 5 (19 s). The same tour in Isaac Sim.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Learned drone flight in Isaac Sim</h2>
+<p>Video 6 replays a flight on a validation scene, with one picture for every six steps of 0.25 m. The 40 held-out scenes
+of the test are not shown. The drone flies 1.5 m above the floor. The policy uses range scans and no images, so the
+camera picture is only for illustration. All 54 reachable columns have been viewed after 1,702 steps. There is no view
+from above, because the layout of the building could be rebuilt from it.</p>
+<div class="grid">
+<figure><video controls preload="metadata" src="6_learned_flight_drone_camera.mp4#t=0.5" aria-label="A recorded flight of the learned policy, seen from the camera of the drone in Isaac Sim"></video>
+<figcaption>Video 6 (31 s). A recorded flight of the learned policy, seen from the camera of the drone in Isaac Sim.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Learned policy and greedy planner on random storeys</h2>
+<p>Videos 7 and 8 show two validation storeys that are made from a seed. The 150 random storeys of the test are not shown.
+The maps start with the outline and the columns only, and the scans of the range sensor fill in the rest. A column
+turns green with its first valid view.</p>
+<div class="grid two">
+<figure><video controls preload="metadata" src="7_random_storey_beside_greedy.mp4#t=0.5" aria-label="The learned policy and the greedy planner on a random storey, where both view all 18 columns"></video>
+<figcaption>Video 7 (27 s). The learned policy and the greedy planner on a random storey, where both view all 18 columns.</figcaption></figure>
+<figure><video controls preload="metadata" src="8_failed_flight_random_storey.mp4#t=0.5" aria-label="Another random storey, where the learned policy stays in one place after 9 of 32 columns"></video>
+<figcaption>Video 8 (30 s). Another random storey, where the learned policy stays in one place after 9 of 32 columns.</figcaption></figure>
+</div>
+</section>
+</main>
+</body>
+</html>

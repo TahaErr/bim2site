@@ -1,0 +1,4 @@
+difference,storeys,value,95 % low,95 % high
+qwen3vl4b_tuned minus qwen3vl4b_zeroshot,all storeys,-0.018,-0.034,-0.006
+qwen3vl4b_tuned minus qwen3vl8b_zeroshot,all storeys,-0.004,-0.020,+0.012
+qwen3vl4b_tuned minus qwen25vl3b_tuned,all storeys,+0.039,+0.017,+0.064

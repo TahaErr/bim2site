@@ -1,0 +1,135 @@
+{
+ "about": "Validation flights recorded on 21 and 22 December 2026, deterministic actions, seeds 2000 to 2002.",
+ "source": {
+  "learned": "work/out/samedata/drone/isaac/heldout/planar_det.json",
+  "greedy": "work/out/samedata/drone/val/val_baselines.json"
+ },
+ "flights": {
+  "learned/low/2000": {
+   "columns_viewed": 32,
+   "columns_reachable": 32,
+   "path_m": 379.25,
+   "refused": 0,
+   "steps": 1517
+  },
+  "learned/low/2001": {
+   "columns_viewed": 18,
+   "columns_reachable": 18,
+   "path_m": 324.75,
+   "refused": 0,
+   "steps": 1299
+  },
+  "learned/low/2002": {
+   "columns_viewed": 35,
+   "columns_reachable": 35,
+   "path_m": 442.25,
+   "refused": 0,
+   "steps": 1769
+  },
+  "learned/mid/2000": {
+   "columns_viewed": 32,
+   "columns_reachable": 32,
+   "path_m": 575.75,
+   "refused": 0,
+   "steps": 2303
+  },
+  "learned/mid/2001": {
+   "columns_viewed": 16,
+   "columns_reachable": 18,
+   "path_m": 428.0,
+   "refused": 0,
+   "steps": 1712
+  },
+  "learned/mid/2002": {
+   "columns_viewed": 35,
+   "columns_reachable": 35,
+   "path_m": 287.5,
+   "refused": 0,
+   "steps": 1150
+  },
+  "learned/high/2000": {
+   "columns_viewed": 9,
+   "columns_reachable": 32,
+   "path_m": 656.0,
+   "refused": 0,
+   "steps": 2624
+  },
+  "learned/high/2001": {
+   "columns_viewed": 18,
+   "columns_reachable": 18,
+   "path_m": 292.25,
+   "refused": 0,
+   "steps": 1169
+  },
+  "learned/high/2002": {
+   "columns_viewed": 35,
+   "columns_reachable": 35,
+   "path_m": 641.75,
+   "refused": 0,
+   "steps": 2567
+  },
+  "greedy/low/2000": {
+   "columns_viewed": 32,
+   "columns_reachable": 32,
+   "path_m": 234.75,
+   "refused": 0,
+   "steps": 939
+  },
+  "greedy/low/2001": {
+   "columns_viewed": 18,
+   "columns_reachable": 18,
+   "path_m": 161.5,
+   "refused": 0,
+   "steps": 646
+  },
+  "greedy/low/2002": {
+   "columns_viewed": 35,
+   "columns_reachable": 35,
+   "path_m": 263.5,
+   "refused": 0,
+   "steps": 1054
+  },
+  "greedy/mid/2000": {
+   "columns_viewed": 32,
+   "columns_reachable": 32,
+   "path_m": 250.0,
+   "refused": 0,
+   "steps": 1000
+  },
+  "greedy/mid/2001": {
+   "columns_viewed": 18,
+   "columns_reachable": 18,
+   "path_m": 156.25,
+   "refused": 0,
+   "steps": 625
+  },
+  "greedy/mid/2002": {
+   "columns_viewed": 35,
+   "columns_reachable": 35,
+   "path_m": 272.0,
+   "refused": 0,
+   "steps": 1088
+  },
+  "greedy/high/2000": {
+   "columns_viewed": 32,
+   "columns_reachable": 32,
+   "path_m": 252.5,
+   "refused": 0,
+   "steps": 1010
+  },
+  "greedy/high/2001": {
+   "columns_viewed": 18,
+   "columns_reachable": 18,
+   "path_m": 179.75,
+   "refused": 0,
+   "steps": 719
+  },
+  "greedy/high/2002": {
+   "columns_viewed": 35,
+   "columns_reachable": 35,
+   "path_m": 263.5,
+   "refused": 0,
+   "steps": 1054
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name": "ugv_2d",
+ "device": "Kara aracı 2B güvenlik LiDAR'ı",
+ "source": "lidar.js LIDAR_PRESETS and beamGeometry (scripts/cmp728/sim3d/web, frozen), the browser's own preset; counter-clockwise, the project's convention for the presets, which lidar.js casts from one pose per sweep",
+ "scan_type": "rotary",
+ "rotation": "ccw",
+ "rate_hz": 15,
+ "h_fov_deg": 270,
+ "h_res_deg": 0.25,
+ "elevations_deg": [
+  0.0
+ ],
+ "range_min_m": 0.1,
+ "range_max_m": 25,
+ "sigma": [
+  [
+   null,
+   0.01
+  ]
+ ],
+ "dropout_cos": 0.05,
+ "mount": {
+  "x": 0.3,
+  "y": 0,
+  "z": 0.25,
+  "yaw_deg": 0,
+  "pitch_deg": 0,
+  "roll_deg": 0
+ },
+ "vehicle": "robot",
+ "assumptions": []
+}

@@ -1,0 +1,82 @@
+{
+ "about": "Two-layer heads on frozen DINOv2 ViT-S/14 features. Unchanged copies of the files that made the reported answers. Input: a feature of 768 values from scripts/cmp728/features.py. Loader: scripts/cmp728/train_head.py.",
+ "classes": [
+  "starter_bars",
+  "formwork",
+  "concrete"
+ ],
+ "files": [
+  {
+   "file": "plain_seed0.pt",
+   "condition": "plain",
+   "seed": 0,
+   "best_epoch": 16,
+   "macro_f1_heldout_renders": 0.9873301358039365,
+   "sha256": "7a4b00f6af35ffccf59a3f9cfffe156b1ff7d16da02662279e7293b732c481ff"
+  },
+  {
+   "file": "plain_seed1.pt",
+   "condition": "plain",
+   "seed": 1,
+   "best_epoch": 13,
+   "macro_f1_heldout_renders": 0.9876547462770434,
+   "sha256": "6eb4797fda689553cf1c86286e69b95faa7799cd6afda99909fcfbe21b3e6f2a"
+  },
+  {
+   "file": "plain_seed2.pt",
+   "condition": "plain",
+   "seed": 2,
+   "best_epoch": 7,
+   "macro_f1_heldout_renders": 0.9880054560586307,
+   "sha256": "dc1fc8c2c50b0f60790bfe4291bb514a39e77635dbfa8619f238bafe71a2f48f"
+  },
+  {
+   "file": "appearance_seed0.pt",
+   "condition": "appearance",
+   "seed": 0,
+   "best_epoch": 12,
+   "macro_f1_heldout_renders": 0.9766590804424727,
+   "sha256": "dfbb352893d6bc5605a8bc80c911d459ed9e167a065c3f8ec67c400d2ae98c65"
+  },
+  {
+   "file": "appearance_seed1.pt",
+   "condition": "appearance",
+   "seed": 1,
+   "best_epoch": 8,
+   "macro_f1_heldout_renders": 0.976664850988186,
+   "sha256": "ab1da7963fa19c563a9879209099a5b337f8b4082f9cc502bc7f8c0f7df98f74"
+  },
+  {
+   "file": "appearance_seed2.pt",
+   "condition": "appearance",
+   "seed": 2,
+   "best_epoch": 7,
+   "macro_f1_heldout_renders": 0.9776628549713701,
+   "sha256": "5615a9a4d31ff2aea322e66f649b16796828e9535d003a1ab1ff9e07f94744a6"
+  },
+  {
+   "file": "clutter_seed0.pt",
+   "condition": "clutter",
+   "seed": 0,
+   "best_epoch": 20,
+   "macro_f1_heldout_renders": 0.9559535498321967,
+   "sha256": "5ee939289a89e4700513539f50a8e2c6b32a2d2e0b6892f23865ca8ff0942144"
+  },
+  {
+   "file": "clutter_seed1.pt",
+   "condition": "clutter",
+   "seed": 1,
+   "best_epoch": 13,
+   "macro_f1_heldout_renders": 0.9589484977038714,
+   "sha256": "30b3526743c639f6c7d92978a373168c3dd597a32cd5c08a16f270a2e7e7a5dd"
+  },
+  {
+   "file": "clutter_seed2.pt",
+   "condition": "clutter",
+   "seed": 2,
+   "best_epoch": 5,
+   "macro_f1_heldout_renders": 0.9546623991293849,
+   "sha256": "035367c65cbf202db0b150607532ceaf59e9c25d8321e0c0a2aae4a15015189f"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "source": "scripts/p2_common.py (HEAD), scripts/samedata/arm5.py and arm_heads.py",
+ "model": "StandardScaler and LogisticRegression of scikit-learn",
+ "settings": {
+  "C": 1.0,
+  "class_weight": "balanced",
+  "max_iter": 5000
+ },
+ "encoders": {
+  "dinov2": "DINOv2 ViT-B/14, frozen, input 392 x 518, 1,536 values",
+  "vjepa2": "facebook/vjepa2-vitl-fpc64-256, frozen, two-frame clip, 256 x 256, 1,024 values"
+ },
+ "crops": {
+  "per_training_set_and_seed": 4809,
+  "per_class": 1603
+ }
+}

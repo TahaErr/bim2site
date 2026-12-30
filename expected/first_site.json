@@ -1,0 +1,2792 @@
+{
+ "tolerance_full": 1e-09,
+ "tolerance_rounded": 0.0005,
+ "values": [
+  {
+   "id": "first_site/noise/plain/macro_f1",
+   "value": 0.5033962938489386,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.macro_f1"
+  },
+  {
+   "id": "first_site/noise/plain/ci_low",
+   "value": 0.3711521166450937,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.ci95[0]"
+  },
+  {
+   "id": "first_site/noise/plain/ci_high",
+   "value": 0.6109098578379597,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.ci95[1]"
+  },
+  {
+   "id": "first_site/noise/plain/seed0",
+   "value": 0.4971845318860244,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed.0"
+  },
+  {
+   "id": "first_site/noise/plain/seed0_ci_low",
+   "value": 0.35880952168314845,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/noise/plain/seed0_ci_high",
+   "value": 0.6129714635854342,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/noise/plain/seed1",
+   "value": 0.5482804232804233,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed.1"
+  },
+  {
+   "id": "first_site/noise/plain/seed1_ci_low",
+   "value": 0.4015303915032369,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed_ci95.1[0]"
+  },
+  {
+   "id": "first_site/noise/plain/seed1_ci_high",
+   "value": 0.666206705946785,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed_ci95.1[1]"
+  },
+  {
+   "id": "first_site/noise/plain/seed2",
+   "value": 0.4647239263803681,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed.2"
+  },
+  {
+   "id": "first_site/noise/plain/seed2_ci_low",
+   "value": 0.328465888964747,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed_ci95.2[0]"
+  },
+  {
+   "id": "first_site/noise/plain/seed2_ci_high",
+   "value": 0.5816854586102645,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_seed_ci95.2[1]"
+  },
+  {
+   "id": "first_site/noise/plain/seed_sd",
+   "value": 0.04212317098183805,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived: sample SD of models.plain.per_seed"
+  },
+  {
+   "id": "first_site/noise/plain/progress_error",
+   "value": 0.5556944444444445,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.plain.all_floors"
+  },
+  {
+   "id": "first_site/noise/plain/progress_error_A",
+   "value": 0.6044444444444445,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.plain.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/noise/plain/progress_error_B",
+   "value": 0.5069444444444444,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.plain.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/noise/plain/failures/answers",
+   "value": 882,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/failures/wrong",
+   "value": 556,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/failures/false_starter_bars",
+   "value": 489,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/failures/false_formwork",
+   "value": 60,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/failures/missed_formwork",
+   "value": 7,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/failures/wrong_share",
+   "value": 0.6303854875283447,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/failures/false_starter_bars_share",
+   "value": 0.5544217687074829,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/failures/false_formwork_share",
+   "value": 0.06802721088435375,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/failures/missed_formwork_share",
+   "value": 0.007936507936507936,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/plain/recall_formwork",
+   "value": 0.5042735042735043,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/noise/plain/recall_concrete",
+   "value": 0.34901960784313724,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.plain.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/noise/appearance/macro_f1",
+   "value": 0.8182551886375231,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.macro_f1"
+  },
+  {
+   "id": "first_site/noise/appearance/ci_low",
+   "value": 0.7005133099983764,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.ci95[0]"
+  },
+  {
+   "id": "first_site/noise/appearance/ci_high",
+   "value": 0.9023188767897719,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.ci95[1]"
+  },
+  {
+   "id": "first_site/noise/appearance/seed0",
+   "value": 0.8360409826785916,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed.0"
+  },
+  {
+   "id": "first_site/noise/appearance/seed0_ci_low",
+   "value": 0.7156716144367762,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/noise/appearance/seed0_ci_high",
+   "value": 0.9200521712507991,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/noise/appearance/seed1",
+   "value": 0.8104118104118104,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed.1"
+  },
+  {
+   "id": "first_site/noise/appearance/seed1_ci_low",
+   "value": 0.6743597799147417,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed_ci95.1[0]"
+  },
+  {
+   "id": "first_site/noise/appearance/seed1_ci_high",
+   "value": 0.9097096867581494,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed_ci95.1[1]"
+  },
+  {
+   "id": "first_site/noise/appearance/seed2",
+   "value": 0.8083127728221674,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed.2"
+  },
+  {
+   "id": "first_site/noise/appearance/seed2_ci_low",
+   "value": 0.6842563618780874,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed_ci95.2[0]"
+  },
+  {
+   "id": "first_site/noise/appearance/seed2_ci_high",
+   "value": 0.9008510416254202,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_seed_ci95.2[1]"
+  },
+  {
+   "id": "first_site/noise/appearance/seed_sd",
+   "value": 0.015438663865573457,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived: sample SD of models.appearance.per_seed"
+  },
+  {
+   "id": "first_site/noise/appearance/progress_error",
+   "value": 0.08199074074074074,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.appearance.all_floors"
+  },
+  {
+   "id": "first_site/noise/appearance/progress_error_A",
+   "value": 0.06444444444444444,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.appearance.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/noise/appearance/progress_error_B",
+   "value": 0.09953703703703703,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.appearance.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/answers",
+   "value": 882,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/wrong",
+   "value": 145,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/false_starter_bars",
+   "value": 91,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/false_formwork",
+   "value": 19,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/missed_formwork",
+   "value": 35,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/wrong_share",
+   "value": 0.16439909297052155,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/false_starter_bars_share",
+   "value": 0.10317460317460317,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/false_formwork_share",
+   "value": 0.021541950113378686,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/failures/missed_formwork_share",
+   "value": 0.03968253968253968,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/appearance/recall_formwork",
+   "value": 0.6752136752136753,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/noise/appearance/recall_concrete",
+   "value": 0.8601307189542484,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.appearance.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/noise/clutter/macro_f1",
+   "value": 0.6857835590083773,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.macro_f1"
+  },
+  {
+   "id": "first_site/noise/clutter/ci_low",
+   "value": 0.5516348330113691,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.ci95[0]"
+  },
+  {
+   "id": "first_site/noise/clutter/ci_high",
+   "value": 0.7803093132798685,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.ci95[1]"
+  },
+  {
+   "id": "first_site/noise/clutter/seed0",
+   "value": 0.6168119830091661,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed.0"
+  },
+  {
+   "id": "first_site/noise/clutter/seed0_ci_low",
+   "value": 0.46875491359978894,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/noise/clutter/seed0_ci_high",
+   "value": 0.7238975345025876,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/noise/clutter/seed1",
+   "value": 0.7346185397867104,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed.1"
+  },
+  {
+   "id": "first_site/noise/clutter/seed1_ci_low",
+   "value": 0.6012030935104425,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed_ci95.1[0]"
+  },
+  {
+   "id": "first_site/noise/clutter/seed1_ci_high",
+   "value": 0.8339771377536916,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed_ci95.1[1]"
+  },
+  {
+   "id": "first_site/noise/clutter/seed2",
+   "value": 0.7059201542292554,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed.2"
+  },
+  {
+   "id": "first_site/noise/clutter/seed2_ci_low",
+   "value": 0.5489676438533139,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed_ci95.2[0]"
+  },
+  {
+   "id": "first_site/noise/clutter/seed2_ci_high",
+   "value": 0.8167527220908222,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_seed_ci95.2[1]"
+  },
+  {
+   "id": "first_site/noise/clutter/seed_sd",
+   "value": 0.061430514040355495,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived: sample SD of models.clutter.per_seed"
+  },
+  {
+   "id": "first_site/noise/clutter/progress_error",
+   "value": 0.37287037037037035,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.clutter.all_floors"
+  },
+  {
+   "id": "first_site/noise/clutter/progress_error_A",
+   "value": 0.37999999999999995,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.clutter.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/noise/clutter/progress_error_B",
+   "value": 0.36574074074074076,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.clutter.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/answers",
+   "value": 882,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/wrong",
+   "value": 396,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/false_starter_bars",
+   "value": 372,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/false_formwork",
+   "value": 9,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/missed_formwork",
+   "value": 15,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/wrong_share",
+   "value": 0.4489795918367347,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/false_starter_bars_share",
+   "value": 0.4217687074829932,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/false_formwork_share",
+   "value": 0.01020408163265306,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/failures/missed_formwork_share",
+   "value": 0.017006802721088437,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/clutter/recall_formwork",
+   "value": 0.5555555555555556,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/noise/clutter/recall_concrete",
+   "value": 0.550326797385621,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.clutter.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/macro_f1",
+   "value": 0.6335267569310122,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.vlm_qwen25vl7b.macro_f1"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/ci_low",
+   "value": 0.5287449392712551,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.vlm_qwen25vl7b.ci95[0]"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/ci_high",
+   "value": 0.7284602190262568,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.vlm_qwen25vl7b.ci95[1]"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/seed0",
+   "value": 0.6335267569310122,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.vlm_qwen25vl7b.per_seed.0"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/seed0_ci_low",
+   "value": 0.5287449392712551,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.vlm_qwen25vl7b.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/seed0_ci_high",
+   "value": 0.7284602190262568,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.vlm_qwen25vl7b.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/progress_error",
+   "value": 0.30194444444444446,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.vlm_qwen25vl7b.all_floors"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/progress_error_A",
+   "value": 0.006666666666666667,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.vlm_qwen25vl7b.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/progress_error_B",
+   "value": 0.5972222222222222,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.vlm_qwen25vl7b.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/answers",
+   "value": 294,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/wrong",
+   "value": 87,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/false_starter_bars",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/false_formwork",
+   "value": 87,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/missed_formwork",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/wrong_share",
+   "value": 0.29591836734693877,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/false_starter_bars_share",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/false_formwork_share",
+   "value": 0.29591836734693877,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/failures/missed_formwork_share",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/recall_formwork",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.vlm_qwen25vl7b.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/noise/vlm_qwen25vl7b/recall_concrete",
+   "value": 0.6588235294117647,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.vlm_qwen25vl7b.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/macro_f1",
+   "value": 0.4644808743169399,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.constant_concrete.macro_f1"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/ci_low",
+   "value": 0.4431818181818182,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.constant_concrete.ci95[0]"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/ci_high",
+   "value": 0.48148148148148145,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.constant_concrete.ci95[1]"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/seed0",
+   "value": 0.4644808743169399,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.constant_concrete.per_seed.0"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/seed0_ci_low",
+   "value": 0.4431818181818182,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.constant_concrete.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/seed0_ci_high",
+   "value": 0.48148148148148145,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.constant_concrete.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/progress_error",
+   "value": 0.13541666666666666,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.constant_concrete.all_floors"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/progress_error_A",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.constant_concrete.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/progress_error_B",
+   "value": 0.2708333333333333,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "secondary.floor_progress_error.models.constant_concrete.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/answers",
+   "value": 294,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/wrong",
+   "value": 39,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/false_starter_bars",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/false_formwork",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/missed_formwork",
+   "value": 39,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/wrong_share",
+   "value": 0.1326530612244898,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/false_starter_bars_share",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/false_formwork_share",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/failures/missed_formwork_share",
+   "value": 0.1326530612244898,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/recall_formwork",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.constant_concrete.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/noise/constant_concrete/recall_concrete",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "models.constant_concrete.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - plain/value",
+   "value": 0.1823872651594387,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - plain/ci_low",
+   "value": 0.06672945840076906,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - plain/ci_high",
+   "value": 0.297226920153357,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - vlm_qwen25vl7b/value",
+   "value": 0.05225680207736504,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - vlm_qwen25vl7b/ci_low",
+   "value": -0.09550512052047833,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - vlm_qwen25vl7b/ci_high",
+   "value": 0.1913322587479639,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/difference/appearance - plain/value",
+   "value": 0.31485889478858453,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/noise/difference/appearance - plain/ci_low",
+   "value": 0.20705044743480772,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/noise/difference/appearance - plain/ci_high",
+   "value": 0.42719638330135695,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - appearance/value",
+   "value": -0.13247162962914585,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - appearance/ci_low",
+   "value": -0.1946816176304713,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/noise/difference/clutter - appearance/ci_high",
+   "value": -0.07758609206025642,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/noise/H1_gap/value",
+   "value": 0.48426715219759825,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "hypotheses.H1"
+  },
+  {
+   "id": "first_site/noise/H1_gap/ci_low",
+   "value": 0.3767535882085772,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "hypotheses.H1"
+  },
+  {
+   "id": "first_site/noise/H1_gap/ci_high",
+   "value": 0.6165113294014432,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "hypotheses.H1"
+  },
+  {
+   "id": "first_site/noise/plain/heldout_renders",
+   "value": 0.9876634460465369,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "sim_to_real.plain.sim"
+  },
+  {
+   "id": "first_site/noise/plain/render_minus_real",
+   "value": 0.48426715219759825,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "sim_to_real.plain.gap"
+  },
+  {
+   "id": "first_site/noise/appearance/heldout_renders",
+   "value": 0.9769955954673429,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "sim_to_real.appearance.sim"
+  },
+  {
+   "id": "first_site/noise/appearance/render_minus_real",
+   "value": 0.1587404068298198,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "sim_to_real.appearance.gap"
+  },
+  {
+   "id": "first_site/noise/clutter/heldout_renders",
+   "value": 0.9565214822218177,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "sim_to_real.clutter.sim"
+  },
+  {
+   "id": "first_site/noise/clutter/render_minus_real",
+   "value": 0.27073792321344037,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_noise.json",
+   "key": "sim_to_real.clutter.gap"
+  },
+  {
+   "id": "first_site/noise/storey_A/plain/macro_f1",
+   "value": 0.5619589278278212,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/storey_A/plain/ci_low",
+   "value": 0.42899244988333385,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/storey_A/plain/ci_high",
+   "value": 0.6776752576174198,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/storey_A/appearance/macro_f1",
+   "value": 0.9666940153866277,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/storey_A/appearance/ci_low",
+   "value": 0.9335003157984281,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/storey_A/appearance/ci_high",
+   "value": 0.9932885906040269,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/storey_A/clutter/macro_f1",
+   "value": 0.755276047309498,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/storey_A/clutter/ci_low",
+   "value": 0.673568846315436,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/storey_A/clutter/ci_high",
+   "value": 0.825313077508151,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/storey_A/vlm_qwen25vl7b/macro_f1",
+   "value": 0.9966555183946488,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/storey_A/vlm_qwen25vl7b/ci_low",
+   "value": 0.98989898989899,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/storey_A/vlm_qwen25vl7b/ci_high",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/storey_A/constant_concrete/macro_f1",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/storey_A/constant_concrete/ci_low",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/storey_A/constant_concrete/ci_high",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/storey_B/plain/macro_f1",
+   "value": 0.46650609658389564,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/storey_B/plain/ci_low",
+   "value": 0.32110635722271497,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/storey_B/plain/ci_high",
+   "value": 0.5917884013057867,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/storey_B/appearance/macro_f1",
+   "value": 0.7704431966385114,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/storey_B/appearance/ci_low",
+   "value": 0.6357922890404842,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/storey_B/appearance/ci_high",
+   "value": 0.8755395456626178,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/storey_B/clutter/macro_f1",
+   "value": 0.6370120458057668,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/storey_B/clutter/ci_low",
+   "value": 0.49027600094381085,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/storey_B/clutter/ci_high",
+   "value": 0.7478642891413853,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/storey_B/vlm_qwen25vl7b/macro_f1",
+   "value": 0.3910306845003934,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/storey_B/vlm_qwen25vl7b/ci_low",
+   "value": 0.26893734590258994,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/storey_B/vlm_qwen25vl7b/ci_high",
+   "value": 0.5078125,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/storey_B/constant_concrete/macro_f1",
+   "value": 0.42168674698795183,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/storey_B/constant_concrete/ci_low",
+   "value": 0.37662337662337664,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/storey_B/constant_concrete/ci_high",
+   "value": 0.4606741573033708,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/restricted/plain/macro_f1",
+   "value": 0.6641449416375564,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/restricted/plain/ci_low",
+   "value": 0.5557261735021117,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/restricted/plain/ci_high",
+   "value": 0.7574596899352638,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/noise/restricted/appearance/macro_f1",
+   "value": 0.8365602628657312,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/restricted/appearance/ci_low",
+   "value": 0.7190501167967223,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/restricted/appearance/ci_high",
+   "value": 0.9211115693194071,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/noise/restricted/clutter/macro_f1",
+   "value": 0.8133058348002187,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/restricted/clutter/ci_low",
+   "value": 0.6910571821579877,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/restricted/clutter/ci_high",
+   "value": 0.9018855692637701,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/noise/restricted/vlm_qwen25vl7b/macro_f1",
+   "value": 0.6335267569310122,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/restricted/vlm_qwen25vl7b/ci_low",
+   "value": 0.5287449392712551,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/restricted/vlm_qwen25vl7b/ci_high",
+   "value": 0.7284602190262568,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/restricted/constant_concrete/macro_f1",
+   "value": 0.4644808743169399,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/restricted/constant_concrete/ci_low",
+   "value": 0.4431818181818182,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/restricted/constant_concrete/ci_high",
+   "value": 0.48148148148148145,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - plain/value",
+   "value": 0.14916089316266215,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - plain/ci_low",
+   "value": 0.06321065194273505,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - plain/ci_high",
+   "value": 0.23329090864489244,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - vlm_qwen25vl7b/value",
+   "value": 0.17977907786920638,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - vlm_qwen25vl7b/ci_low",
+   "value": 0.049835324136898625,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - vlm_qwen25vl7b/ci_high",
+   "value": 0.2975585836686457,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/appearance - plain/value",
+   "value": 0.1724153212281747,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/appearance - plain/ci_low",
+   "value": 0.0856860954651514,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/appearance - plain/ci_high",
+   "value": 0.2560927188193555,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - appearance/value",
+   "value": -0.02325442806551257,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - appearance/ci_low",
+   "value": -0.05059413250136785,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/noise/restricted/difference/clutter - appearance/ci_high",
+   "value": -0.0001026020604793022,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_noise.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/zero/plain/macro_f1",
+   "value": 0.5020387072019156,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.macro_f1"
+  },
+  {
+   "id": "first_site/zero/plain/ci_low",
+   "value": 0.3784083023917295,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.ci95[0]"
+  },
+  {
+   "id": "first_site/zero/plain/ci_high",
+   "value": 0.604011269244102,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.ci95[1]"
+  },
+  {
+   "id": "first_site/zero/plain/seed0",
+   "value": 0.46296296296296297,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed.0"
+  },
+  {
+   "id": "first_site/zero/plain/seed0_ci_low",
+   "value": 0.32738008634117904,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/zero/plain/seed0_ci_high",
+   "value": 0.5762640666141993,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/zero/plain/seed1",
+   "value": 0.531488896978522,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed.1"
+  },
+  {
+   "id": "first_site/zero/plain/seed1_ci_low",
+   "value": 0.38786359822261135,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed_ci95.1[0]"
+  },
+  {
+   "id": "first_site/zero/plain/seed1_ci_high",
+   "value": 0.6503883874590352,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed_ci95.1[1]"
+  },
+  {
+   "id": "first_site/zero/plain/seed2",
+   "value": 0.5116642616642617,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed.2"
+  },
+  {
+   "id": "first_site/zero/plain/seed2_ci_low",
+   "value": 0.36438492478529294,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed_ci95.2[0]"
+  },
+  {
+   "id": "first_site/zero/plain/seed2_ci_high",
+   "value": 0.6274720336143453,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_seed_ci95.2[1]"
+  },
+  {
+   "id": "first_site/zero/plain/seed_sd",
+   "value": 0.035262435851864816,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived: sample SD of models.plain.per_seed"
+  },
+  {
+   "id": "first_site/zero/plain/progress_error",
+   "value": 0.5808796296296297,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.plain.all_floors"
+  },
+  {
+   "id": "first_site/zero/plain/progress_error_A",
+   "value": 0.6177777777777778,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.plain.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/zero/plain/progress_error_B",
+   "value": 0.5439814814814815,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.plain.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/zero/plain/failures/answers",
+   "value": 882,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/failures/wrong",
+   "value": 574,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/failures/false_starter_bars",
+   "value": 511,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/failures/false_formwork",
+   "value": 57,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/failures/missed_formwork",
+   "value": 6,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/failures/wrong_share",
+   "value": 0.6507936507936508,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/failures/false_starter_bars_share",
+   "value": 0.5793650793650794,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/failures/false_formwork_share",
+   "value": 0.06462585034013606,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/failures/missed_formwork_share",
+   "value": 0.006802721088435374,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.plain.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/plain/recall_formwork",
+   "value": 0.5299145299145299,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/zero/plain/recall_concrete",
+   "value": 0.3215686274509804,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.plain.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/zero/appearance/macro_f1",
+   "value": 0.8246701211657319,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.macro_f1"
+  },
+  {
+   "id": "first_site/zero/appearance/ci_low",
+   "value": 0.7097477254228648,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.ci95[0]"
+  },
+  {
+   "id": "first_site/zero/appearance/ci_high",
+   "value": 0.9080250202877052,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.ci95[1]"
+  },
+  {
+   "id": "first_site/zero/appearance/seed0",
+   "value": 0.8226188644406832,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed.0"
+  },
+  {
+   "id": "first_site/zero/appearance/seed0_ci_low",
+   "value": 0.6890950456946923,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/zero/appearance/seed0_ci_high",
+   "value": 0.9180143065537218,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/zero/appearance/seed1",
+   "value": 0.8115074441687344,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed.1"
+  },
+  {
+   "id": "first_site/zero/appearance/seed1_ci_low",
+   "value": 0.6747525078788291,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed_ci95.1[0]"
+  },
+  {
+   "id": "first_site/zero/appearance/seed1_ci_high",
+   "value": 0.9114316410867164,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed_ci95.1[1]"
+  },
+  {
+   "id": "first_site/zero/appearance/seed2",
+   "value": 0.8398840548877778,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed.2"
+  },
+  {
+   "id": "first_site/zero/appearance/seed2_ci_low",
+   "value": 0.7266031529562843,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed_ci95.2[0]"
+  },
+  {
+   "id": "first_site/zero/appearance/seed2_ci_high",
+   "value": 0.9244291233534248,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_seed_ci95.2[1]"
+  },
+  {
+   "id": "first_site/zero/appearance/seed_sd",
+   "value": 0.01429908212400625,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived: sample SD of models.appearance.per_seed"
+  },
+  {
+   "id": "first_site/zero/appearance/progress_error",
+   "value": 0.08324074074074075,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.appearance.all_floors"
+  },
+  {
+   "id": "first_site/zero/appearance/progress_error_A",
+   "value": 0.06,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.appearance.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/zero/appearance/progress_error_B",
+   "value": 0.1064814814814815,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.appearance.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/answers",
+   "value": 882,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/wrong",
+   "value": 145,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/false_starter_bars",
+   "value": 96,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/false_formwork",
+   "value": 15,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/missed_formwork",
+   "value": 34,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/wrong_share",
+   "value": 0.16439909297052155,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/false_starter_bars_share",
+   "value": 0.10884353741496598,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/false_formwork_share",
+   "value": 0.017006802721088437,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/failures/missed_formwork_share",
+   "value": 0.03854875283446712,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.appearance.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/appearance/recall_formwork",
+   "value": 0.6752136752136753,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/zero/appearance/recall_concrete",
+   "value": 0.8601307189542484,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.appearance.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/zero/clutter/macro_f1",
+   "value": 0.6956617245775619,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.macro_f1"
+  },
+  {
+   "id": "first_site/zero/clutter/ci_low",
+   "value": 0.5669716982551656,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.ci95[0]"
+  },
+  {
+   "id": "first_site/zero/clutter/ci_high",
+   "value": 0.7872258175072012,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.ci95[1]"
+  },
+  {
+   "id": "first_site/zero/clutter/seed0",
+   "value": 0.6195057536313903,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed.0"
+  },
+  {
+   "id": "first_site/zero/clutter/seed0_ci_low",
+   "value": 0.4830372875854974,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/zero/clutter/seed0_ci_high",
+   "value": 0.7203639810625105,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/zero/clutter/seed1",
+   "value": 0.7402610751361908,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed.1"
+  },
+  {
+   "id": "first_site/zero/clutter/seed1_ci_low",
+   "value": 0.6060955816893081,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed_ci95.1[0]"
+  },
+  {
+   "id": "first_site/zero/clutter/seed1_ci_high",
+   "value": 0.8383706195620266,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed_ci95.1[1]"
+  },
+  {
+   "id": "first_site/zero/clutter/seed2",
+   "value": 0.7272183449651047,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed.2"
+  },
+  {
+   "id": "first_site/zero/clutter/seed2_ci_low",
+   "value": 0.5788264770105471,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed_ci95.2[0]"
+  },
+  {
+   "id": "first_site/zero/clutter/seed2_ci_high",
+   "value": 0.8328490774142419,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_seed_ci95.2[1]"
+  },
+  {
+   "id": "first_site/zero/clutter/seed_sd",
+   "value": 0.06627463417963576,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived: sample SD of models.clutter.per_seed"
+  },
+  {
+   "id": "first_site/zero/clutter/progress_error",
+   "value": 0.3855092592592593,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.clutter.all_floors"
+  },
+  {
+   "id": "first_site/zero/clutter/progress_error_A",
+   "value": 0.3844444444444444,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.clutter.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/zero/clutter/progress_error_B",
+   "value": 0.3865740740740741,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.clutter.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/answers",
+   "value": 882,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/wrong",
+   "value": 399,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/false_starter_bars",
+   "value": 384,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/false_formwork",
+   "value": 6,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/missed_formwork",
+   "value": 9,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/wrong_share",
+   "value": 0.4523809523809524,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/false_starter_bars_share",
+   "value": 0.43537414965986393,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/false_formwork_share",
+   "value": 0.006802721088435374,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/failures/missed_formwork_share",
+   "value": 0.01020408163265306,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.clutter.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/clutter/recall_formwork",
+   "value": 0.5726495726495726,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/zero/clutter/recall_concrete",
+   "value": 0.5437908496732026,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.clutter.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/macro_f1",
+   "value": 0.6166666666666667,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.vlm_qwen25vl7b.macro_f1"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/ci_low",
+   "value": 0.5140894127931595,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.vlm_qwen25vl7b.ci95[0]"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/ci_high",
+   "value": 0.7124942475839853,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.vlm_qwen25vl7b.ci95[1]"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/seed0",
+   "value": 0.6166666666666667,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.vlm_qwen25vl7b.per_seed.0"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/seed0_ci_low",
+   "value": 0.5140894127931595,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.vlm_qwen25vl7b.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/seed0_ci_high",
+   "value": 0.7124942475839853,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.vlm_qwen25vl7b.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/progress_error",
+   "value": 0.31236111111111114,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.vlm_qwen25vl7b.all_floors"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/progress_error_A",
+   "value": 0.006666666666666667,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.vlm_qwen25vl7b.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/progress_error_B",
+   "value": 0.6180555555555556,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.vlm_qwen25vl7b.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/answers",
+   "value": 294,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/wrong",
+   "value": 92,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/false_starter_bars",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/false_formwork",
+   "value": 91,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/missed_formwork",
+   "value": 1,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/wrong_share",
+   "value": 0.3129251700680272,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/false_starter_bars_share",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/false_formwork_share",
+   "value": 0.30952380952380953,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/failures/missed_formwork_share",
+   "value": 0.003401360544217687,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.vlm_qwen25vl7b.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/recall_formwork",
+   "value": 0.9743589743589743,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.vlm_qwen25vl7b.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/zero/vlm_qwen25vl7b/recall_concrete",
+   "value": 0.6431372549019608,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.vlm_qwen25vl7b.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/macro_f1",
+   "value": 0.4644808743169399,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.constant_concrete.macro_f1"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/ci_low",
+   "value": 0.4431818181818182,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.constant_concrete.ci95[0]"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/ci_high",
+   "value": 0.48148148148148145,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.constant_concrete.ci95[1]"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/seed0",
+   "value": 0.4644808743169399,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.constant_concrete.per_seed.0"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/seed0_ci_low",
+   "value": 0.4431818181818182,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.constant_concrete.per_seed_ci95.0[0]"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/seed0_ci_high",
+   "value": 0.48148148148148145,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.constant_concrete.per_seed_ci95.0[1]"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/progress_error",
+   "value": 0.13541666666666666,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.constant_concrete.all_floors"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/progress_error_A",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.constant_concrete.per_floor.Kat_1"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/progress_error_B",
+   "value": 0.2708333333333333,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "secondary.floor_progress_error.models.constant_concrete.per_floor.Kat_2"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/answers",
+   "value": 294,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/wrong",
+   "value": 39,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/false_starter_bars",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/false_formwork",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/missed_formwork",
+   "value": 39,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/wrong_share",
+   "value": 0.1326530612244898,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/false_starter_bars_share",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/false_formwork_share",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/failures/missed_formwork_share",
+   "value": 0.1326530612244898,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "derived from models.constant_concrete.confusion_sum"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/recall_formwork",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.constant_concrete.per_class_pooled.formwork.recall"
+  },
+  {
+   "id": "first_site/zero/constant_concrete/recall_concrete",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "models.constant_concrete.per_class_pooled.concrete.recall"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - plain/value",
+   "value": 0.19362301737564636,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - plain/ci_low",
+   "value": 0.0956084084522568,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - plain/ci_high",
+   "value": 0.2967310439313538,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - vlm_qwen25vl7b/value",
+   "value": 0.07899505791089526,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - vlm_qwen25vl7b/ci_low",
+   "value": -0.06573962990031973,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - vlm_qwen25vl7b/ci_high",
+   "value": 0.21604042057843353,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/difference/appearance - plain/value",
+   "value": 0.3226314139638163,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/zero/difference/appearance - plain/ci_low",
+   "value": 0.23465242730007985,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/zero/difference/appearance - plain/ci_high",
+   "value": 0.42030649301288336,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - appearance/value",
+   "value": -0.12900839658816993,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - appearance/ci_low",
+   "value": -0.18271482208398995,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/zero/difference/clutter - appearance/ci_high",
+   "value": -0.07802428637596887,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/zero/H1_gap/value",
+   "value": 0.4856247388446213,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "hypotheses.H1"
+  },
+  {
+   "id": "first_site/zero/H1_gap/ci_low",
+   "value": 0.3836521768024349,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "hypotheses.H1"
+  },
+  {
+   "id": "first_site/zero/H1_gap/ci_high",
+   "value": 0.6092551436548074,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "hypotheses.H1"
+  },
+  {
+   "id": "first_site/zero/plain/heldout_renders",
+   "value": 0.9876634460465369,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "sim_to_real.plain.sim"
+  },
+  {
+   "id": "first_site/zero/plain/render_minus_real",
+   "value": 0.4856247388446213,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "sim_to_real.plain.gap"
+  },
+  {
+   "id": "first_site/zero/appearance/heldout_renders",
+   "value": 0.9769955954673429,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "sim_to_real.appearance.sim"
+  },
+  {
+   "id": "first_site/zero/appearance/render_minus_real",
+   "value": 0.15232547430161109,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "sim_to_real.appearance.gap"
+  },
+  {
+   "id": "first_site/zero/clutter/heldout_renders",
+   "value": 0.9565214822218177,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "sim_to_real.clutter.sim"
+  },
+  {
+   "id": "first_site/zero/clutter/render_minus_real",
+   "value": 0.26085975764425573,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_zero.json",
+   "key": "sim_to_real.clutter.gap"
+  },
+  {
+   "id": "first_site/zero/storey_A/plain/macro_f1",
+   "value": 0.5487545876553807,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/storey_A/plain/ci_low",
+   "value": 0.41563801085346075,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/storey_A/plain/ci_high",
+   "value": 0.6645490068466846,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/storey_A/appearance/macro_f1",
+   "value": 0.9690477319050101,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/storey_A/appearance/ci_low",
+   "value": 0.9371926603246173,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/storey_A/appearance/ci_high",
+   "value": 0.9931972789115647,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/storey_A/clutter/macro_f1",
+   "value": 0.74837763234864,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/storey_A/clutter/ci_low",
+   "value": 0.6665930997626901,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/storey_A/clutter/ci_high",
+   "value": 0.8175079773592785,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/storey_A/vlm_qwen25vl7b/macro_f1",
+   "value": 0.9966555183946488,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/storey_A/vlm_qwen25vl7b/ci_low",
+   "value": 0.98989898989899,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/storey_A/vlm_qwen25vl7b/ci_high",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/storey_A/constant_concrete/macro_f1",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/storey_A/constant_concrete/ci_low",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/storey_A/constant_concrete/ci_high",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat1_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/storey_B/plain/macro_f1",
+   "value": 0.45017194585670894,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/storey_B/plain/ci_low",
+   "value": 0.31131734329824645,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/storey_B/plain/ci_high",
+   "value": 0.5704350154940339,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/storey_B/appearance/macro_f1",
+   "value": 0.7751855069051825,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/storey_B/appearance/ci_low",
+   "value": 0.6463412128117193,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/storey_B/appearance/ci_high",
+   "value": 0.8782067582537778,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/storey_B/clutter/macro_f1",
+   "value": 0.646543947696133,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/storey_B/clutter/ci_low",
+   "value": 0.505930739270592,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/storey_B/clutter/ci_high",
+   "value": 0.7540193936406664,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/storey_B/vlm_qwen25vl7b/macro_f1",
+   "value": 0.35151185232840104,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/storey_B/vlm_qwen25vl7b/ci_low",
+   "value": 0.22856304793174093,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/storey_B/vlm_qwen25vl7b/ci_high",
+   "value": 0.4704800817160368,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/storey_B/constant_concrete/macro_f1",
+   "value": 0.42168674698795183,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/storey_B/constant_concrete/ci_low",
+   "value": 0.37662337662337664,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/storey_B/constant_concrete/ci_high",
+   "value": 0.4606741573033708,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat2_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/restricted/plain/macro_f1",
+   "value": 0.6658423784187781,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/restricted/plain/ci_low",
+   "value": 0.5568586447801904,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/restricted/plain/ci_high",
+   "value": 0.7611448800873101,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.plain"
+  },
+  {
+   "id": "first_site/zero/restricted/appearance/macro_f1",
+   "value": 0.8340731172666463,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/restricted/appearance/ci_low",
+   "value": 0.716204566737364,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/restricted/appearance/ci_high",
+   "value": 0.9190649425332212,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.appearance"
+  },
+  {
+   "id": "first_site/zero/restricted/clutter/macro_f1",
+   "value": 0.8056938320467733,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/restricted/clutter/ci_low",
+   "value": 0.6816466175813612,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/restricted/clutter/ci_high",
+   "value": 0.8971325264814078,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.clutter"
+  },
+  {
+   "id": "first_site/zero/restricted/vlm_qwen25vl7b/macro_f1",
+   "value": 0.6166666666666667,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/restricted/vlm_qwen25vl7b/ci_low",
+   "value": 0.5140894127931595,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/restricted/vlm_qwen25vl7b/ci_high",
+   "value": 0.7124942475839853,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/restricted/constant_concrete/macro_f1",
+   "value": 0.4644808743169399,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/restricted/constant_concrete/ci_low",
+   "value": 0.4431818181818182,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/restricted/constant_concrete/ci_high",
+   "value": 0.48148148148148145,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "models.constant_concrete"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - plain/value",
+   "value": 0.1398514536279951,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - plain/ci_low",
+   "value": 0.05084175622264158,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - plain/ci_high",
+   "value": 0.22480186602438157,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-plain"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - vlm_qwen25vl7b/value",
+   "value": 0.18902716538010655,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - vlm_qwen25vl7b/ci_low",
+   "value": 0.05881722531554754,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - vlm_qwen25vl7b/ci_high",
+   "value": 0.30747576023885365,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-vlm_qwen25vl7b"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/appearance - plain/value",
+   "value": 0.16823073884786824,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/appearance - plain/ci_low",
+   "value": 0.08081004394163398,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/appearance - plain/ci_high",
+   "value": 0.2533197227028354,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.appearance-plain"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - appearance/value",
+   "value": -0.02837928521987316,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - appearance/ci_low",
+   "value": -0.060167888095551215,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-appearance"
+  },
+  {
+   "id": "first_site/zero/restricted/difference/clutter - appearance/ci_high",
+   "value": -0.002474032429061214,
+   "stored": "full",
+   "source": "work/out/cmp728/scores/final_kat12_restricted_zero.json",
+   "key": "differences.clutter-appearance"
+  }
+ ]
+}

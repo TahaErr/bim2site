@@ -1,0 +1,8 @@
+policy,low,mid,high,pooled,complete flights
+learned,0.958,0.954,0.784,0.899,109 of 150
+learned_rules_off,0.642,0.481,0.149,0.424,14 of 150
+learned_before_rules,0.645,0.509,0.130,0.428,10 of 150
+learned_before_isaac,0.658,0.535,0.113,0.435,16 of 150
+greedy,1.000,1.000,1.000,1.000,150 of 150
+hybrid,1.000,1.000,0.999,1.000,148 of 150
+oracle,1.000,1.000,1.000,1.000,150 of 150

@@ -1,0 +1,5 @@
+difference,metric,value,95 % low,95 % high
+learned minus hybrid,coverage,+0.005,-0.000,+0.010
+learned minus hybrid,path_m,+163.812,+142.230,+183.852
+learned minus hybrid,refused,-6.175,-41.462,+24.252
+learned minus hybrid,success,+0.225,+0.075,+0.375

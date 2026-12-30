@@ -1,0 +1,179 @@
+file,result,tests_passed,tests_failed,errors,tests_skipped,note
+cmp728/sim3d/test_datagen_post.py,pass,41,0,0,0,
+cmp728/sim3d/test_replay_table.py,pass,13,0,0,6,
+cmp728/sim3d/test_sim3d_import.py,pass,32,0,0,0,
+cmp728/sim3d/test_sim3d_server.py,fail,10,8,0,0,project data or a model file is not in the archive
+cmp728/sim3d/test_sim3d_twin.py,pass,6,0,0,0,
+cmp728/sim3d/test_twin_check_page.py,pass,4,0,0,0,
+cmp728/test_cmp_data.py,pass,13,0,0,0,
+cmp728/test_cmp_score.py,fail,0,0,1,0,project data or a model file is not in the archive
+cmp728/test_cmp_score2.py,fail,0,0,1,0,project data or a model file is not in the archive
+cmp728/test_cmp_score3.py,fail,0,0,1,0,project data or a model file is not in the archive
+cmp728/test_cmp_train.py,pass,16,0,0,0,
+cmp728/test_cmp_train2.py,pass,19,0,0,0,
+cmp728/test_cmp_train3.py,pass,12,0,0,0,
+cmp728/test_cmp_vlm.py,pass,23,0,0,0,
+cmp728/test_cmp_vlm2.py,pass,22,0,0,0,
+cmp728/test_context_ablation.py,fail,7,12,0,0,project data or a model file is not in the archive
+cmp728/test_ext_seeds.py,fail,6,2,0,0,project data or a model file is not in the archive
+cmp728/test_gs_render.py,pass,11,0,0,2,
+cmp728/test_kat2_kit.py,fail,0,0,1,0,project data or a model file is not in the archive
+cmp728/test_label_page.py,pass,20,0,0,0,
+cmp728/test_latency.py,fail,23,5,0,0,project data or a model file is not in the archive
+cmp728/test_model.py,pass,8,0,0,0,
+cmp728/test_noise_sweep.py,fail,10,21,0,0,project data or a model file is not in the archive
+cmp728/test_posthoc_kat1.py,fail,13,6,0,0,project data or a model file is not in the archive
+cmp728/test_real_frames.py,fail,0,0,0,0,a script that needs the site images
+cmp728/test_remedies.py,fail,11,15,0,0,project data or a model file is not in the archive
+cmp728/test_robot.py,fail,11,1,0,0,project data or a model file is not in the archive
+cmp728/test_ros2_export.py,pass,9,0,0,0,
+cmp728/test_score.py,fail,0,0,1,0,project data or a model file is not in the archive
+cmp728/test_sim_render.py,fail,0,0,1,0,project data or a model file is not in the archive
+cmp728/test_sim_walk.py,fail,4,14,0,0,project data or a model file is not in the archive
+cmp728/test_tours.py,fail,6,7,0,0,project data or a model file is not in the archive
+cmp728/test_twin_ablation.py,fail,7,1,0,0,"needs an empty temporary folder, passes when run as a script"
+cmp728/test_twin_clean.py,fail,10,3,0,0,"needs an empty temporary folder, passes when run as a script"
+cmp728/test_vlm_baseline.py,pass,12,0,0,0,"run as a script, not with pytest"
+isaac/tests/test_auto_exposure.py,pass,9,0,0,0,
+isaac/tests/test_camera.py,pass,7,0,0,0,
+isaac/tests/test_clutter.py,pass,11,0,0,6,
+isaac/tests/test_collision.py,pass,4,0,0,5,
+isaac/tests/test_compare.py,pass,142,0,0,1,
+isaac/tests/test_conftest.py,pass,2,0,0,0,
+isaac/tests/test_depth_cam.py,pass,5,0,0,0,
+isaac/tests/test_draw_usd.py,pass,21,0,0,1,
+isaac/tests/test_drone_tour.py,pass,12,0,0,2,
+isaac/tests/test_encode.py,pass,62,0,0,0,
+isaac/tests/test_even_light.py,pass,18,0,0,0,
+isaac/tests/test_exceptions.py,pass,3,0,0,1,
+isaac/tests/test_figures.py,pass,8,0,0,0,
+isaac/tests/test_frame_ref.py,pass,35,0,0,3,
+isaac/tests/test_frozen.py,fail,6,1,0,0,"three.js is not in the archive, and the cleaning changed the hash of tours.py"
+isaac/tests/test_goals.py,pass,3,0,0,3,
+isaac/tests/test_ground_tour.py,pass,7,0,0,0,
+isaac/tests/test_guarded_io.py,pass,2,0,0,0,
+isaac/tests/test_hlg_chain.py,pass,32,0,0,0,
+isaac/tests/test_imu.py,fail,7,2,0,0,three.js is not in the archive
+isaac/tests/test_inset.py,pass,5,0,0,3,
+isaac/tests/test_isaac_app.py,pass,87,0,0,0,
+isaac/tests/test_jsmath.py,pass,4,0,0,0,
+isaac/tests/test_jsnum.py,pass,13,0,0,0,
+isaac/tests/test_lidar_model.py,fail,8,1,0,0,three.js is not in the archive
+isaac/tests/test_look.py,fail,16,1,0,0,three.js is not in the archive
+isaac/tests/test_m4_checks.py,fail,14,1,0,4,three.js is not in the archive
+isaac/tests/test_m4_paths.py,fail,4,1,0,0,"the test checks file hashes, and the cleaning changed them"
+isaac/tests/test_m5_assets.py,pass,79,0,0,0,
+isaac/tests/test_m5_layers.py,pass,4,0,0,19,
+isaac/tests/test_m5_paths.py,pass,28,0,0,0,
+isaac/tests/test_m5_stages.py,pass,1,0,0,9,
+isaac/tests/test_mat_var.py,pass,12,0,0,9,
+isaac/tests/test_meshes.py,fail,16,3,0,1,three.js is not in the archive
+isaac/tests/test_nosite.py,pass,2,0,0,7,
+isaac/tests/test_odometry.py,fail,14,1,0,0,three.js is not in the archive
+isaac/tests/test_parts.py,pass,16,0,0,3,
+isaac/tests/test_paths.py,pass,30,0,0,0,
+isaac/tests/test_pbr.py,pass,9,0,0,0,
+isaac/tests/test_pbr_bake.py,pass,14,0,0,0,
+isaac/tests/test_people_var.py,pass,14,0,0,1,
+isaac/tests/test_plain_site.py,pass,4,0,0,5,
+isaac/tests/test_pointmap.py,fail,2,2,0,0,three.js is not in the archive
+isaac/tests/test_post_m5.py,pass,46,0,0,0,
+isaac/tests/test_probe_lidar.py,pass,22,0,0,0,
+isaac/tests/test_probe_look.py,pass,55,0,0,0,
+isaac/tests/test_probe_m5.py,pass,37,0,0,25,
+isaac/tests/test_probe_site.py,pass,28,0,0,0,
+isaac/tests/test_probe_states.py,pass,47,0,0,0,
+isaac/tests/test_profiles.py,pass,12,0,0,0,
+isaac/tests/test_raycast.py,pass,1,0,0,2,
+isaac/tests/test_readouts.py,pass,5,0,0,0,
+isaac/tests/test_render_frames.py,pass,169,0,0,0,
+isaac/tests/test_render_list.py,pass,26,0,0,22,
+isaac/tests/test_replay.py,pass,39,0,0,6,
+isaac/tests/test_ros2_bridge_check.py,pass,15,0,0,0,
+isaac/tests/test_s25_camera.py,pass,24,0,0,0,
+isaac/tests/test_scene_pkg.py,pass,24,0,0,1,
+isaac/tests/test_scene_usd.py,pass,57,0,0,2,
+isaac/tests/test_sensor_out.py,pass,16,0,0,0,
+isaac/tests/test_shapes.py,pass,2,0,0,0,
+isaac/tests/test_single_light.py,pass,11,0,0,0,
+isaac/tests/test_site_extra.py,pass,8,0,0,1,
+isaac/tests/test_site_models.py,pass,10,0,0,0,
+isaac/tests/test_site_usd.py,pass,14,0,0,1,
+isaac/tests/test_sky_var.py,pass,20,0,0,0,
+isaac/tests/test_smoke_cube.py,pass,22,0,0,0,
+isaac/tests/test_state_check.py,pass,51,0,0,1,
+isaac/tests/test_states.py,pass,12,0,0,1,
+isaac/tests/test_textures.py,fail,5,3,0,0,three.js is not in the archive
+isaac/tests/test_tie_rule.py,pass,10,0,0,0,
+isaac/tests/test_tour_build.py,pass,10,0,0,0,
+isaac/tests/test_trajectory.py,pass,12,0,0,0,
+isaac/tests/test_vehicles.py,pass,3,0,0,2,
+isaac/tests/test_view_server.py,pass,69,0,0,0,
+isaac/tests/test_viewer.py,pass,15,0,0,0,
+samedata/tests/test_compare.py,pass,136,0,0,14,
+samedata/tests/test_dr_env.py,pass,44,0,0,0,
+samedata/tests/test_dr_il.py,pass,17,0,0,0,
+samedata/tests/test_dr_isaac.py,fail,6,10,0,0,project data or a model file is not in the archive
+samedata/tests/test_dr_isaac_avg.py,pass,10,0,0,1,
+samedata/tests/test_dr_isaac_heldout.py,fail,18,12,0,0,project data or a model file is not in the archive
+samedata/tests/test_dr_isaac_lidar.py,fail,1,8,0,0,project data or a model file is not in the archive
+samedata/tests/test_dr_isaac_render.py,fail,1,8,0,0,project data or a model file is not in the archive
+samedata/tests/test_dr_isaac_train.py,fail,10,13,0,0,project data or a model file is not in the archive
+samedata/tests/test_dr_isaac_tune.py,fail,15,10,5,0,project data or a model file is not in the archive
+samedata/tests/test_dr_nets.py,pass,5,0,0,0,
+samedata/tests/test_dr_policies.py,pass,32,0,0,0,
+samedata/tests/test_dr_residual.py,pass,4,0,0,0,
+samedata/tests/test_dr_score.py,pass,3,0,0,0,
+samedata/tests/test_dr_twin.py,fail,37,3,0,0,project data or a model file is not in the archive
+samedata/tests/test_dr_world.py,pass,31,0,0,0,
+samedata/tests/test_hlg_cut.py,fail,34,2,0,0,project data or a model file is not in the archive
+samedata/tests/test_kernel25d.py,pass,12,0,0,0,
+samedata/tests/test_lockin_baselines.py,pass,22,0,0,0,
+samedata/tests/test_lockin_errors.py,pass,13,0,0,0,
+samedata/tests/test_lockin_mapseeds.py,pass,4,0,0,0,
+samedata/tests/test_lockin_posenoise.py,fail,12,1,5,0,project data or a model file is not in the archive
+samedata/tests/test_lockin_posenoise_geo2.py,pass,9,0,0,1,
+samedata/tests/test_lockin_progress.py,pass,15,0,0,0,
+samedata/tests/test_lockin_report.py,pass,17,0,0,0,
+samedata/tests/test_lockin_robot_storey.py,pass,2,0,0,0,
+samedata/tests/test_lockin_robotviz.py,pass,17,0,0,0,
+samedata/tests/test_lockin_seeds.py,fail,8,5,0,0,project data or a model file is not in the archive
+samedata/tests/test_lockin_simreal.py,fail,27,2,0,0,project data or a model file is not in the archive
+samedata/tests/test_lockin_twins.py,pass,15,0,0,0,
+samedata/tests/test_lockin_zs_ci.py,pass,3,0,0,0,
+samedata/tests/test_plan.py,fail,2,6,0,0,project data or a model file is not in the archive
+samedata/tests/test_r2_qwen3vl.py,pass,4,0,0,0,
+samedata/tests/test_render25d.py,fail,4,9,0,0,project data or a model file is not in the archive
+samedata/tests/test_scene25d.py,fail,2,6,0,0,project data or a model file is not in the archive
+samedata/tests/test_sim3d_copy.py,fail,5,2,0,0,three.js and a project record are not in the archive
+samedata/tests/test_storeys.py,fail,1,7,0,0,project data or a model file is not in the archive
+samedata_next3/tests/test_dr_env.py,pass,44,0,0,0,
+samedata_next3/tests/test_dr_il.py,pass,17,0,0,0,
+samedata_next3/tests/test_dr_isaac_avg.py,pass,10,0,0,1,
+samedata_next3/tests/test_dr_isaac_heldout.py,fail,21,14,0,0,project data or a model file is not in the archive
+samedata_next3/tests/test_dr_isaac_reprofile.py,pass,6,0,0,1,
+samedata_next3/tests/test_dr_isaac_train.py,fail,10,13,0,0,project data or a model file is not in the archive
+samedata_next3/tests/test_dr_isaac_traps.py,fail,18,10,0,0,project data or a model file is not in the archive
+samedata_next3/tests/test_dr_isaac_tune.py,fail,20,13,5,0,project data or a model file is not in the archive
+samedata_next3/tests/test_dr_memory.py,fail,11,2,0,0,project data or a model file is not in the archive
+samedata_next3/tests/test_dr_nets.py,pass,5,0,0,0,
+samedata_next3/tests/test_dr_policies.py,pass,32,0,0,0,
+samedata_next3/tests/test_dr_s5_flags.py,pass,24,0,0,0,
+samedata_next3/tests/test_dr_s5_window.py,pass,15,0,0,3,
+cmp728/sim3d/web/boot.test.mjs,pass,5,0,0,0,run with node --test
+cmp728/sim3d/web/clutter.test.mjs,pass,40,0,0,2,run with node --test
+cmp728/sim3d/web/datagen_math.test.mjs,pass,20,0,0,0,run with node --test
+cmp728/sim3d/web/datagen_run.test.mjs,pass,25,0,0,0,run with node --test
+cmp728/sim3d/web/lidar.test.mjs,pass,16,0,0,0,run with node --test
+cmp728/sim3d/web/stages.test.mjs,pass,54,0,0,0,run with node --test
+cmp728/sim3d/web/vehicles.test.mjs,pass,31,0,0,0,run with node --test
+samedata/sim3d/web/boot.test.mjs,pass,5,0,0,0,run with node --test
+samedata/sim3d/web/clutter.test.mjs,pass,40,0,0,2,run with node --test
+samedata/sim3d/web/datagen_autostart.test.mjs,pass,5,0,0,0,run with node --test
+samedata/sim3d/web/datagen_math.test.mjs,pass,20,0,0,0,run with node --test
+samedata/sim3d/web/datagen_page.test.mjs,pass,15,0,0,0,run with node --test
+samedata/sim3d/web/datagen_plan.test.mjs,pass,16,0,0,0,run with node --test
+samedata/sim3d/web/datagen_run.test.mjs,pass,25,0,0,0,run with node --test
+samedata/sim3d/web/lidar.test.mjs,pass,16,0,0,0,run with node --test
+samedata/sim3d/web/stages.test.mjs,pass,54,0,0,0,run with node --test
+samedata/sim3d/web/vehicles.test.mjs,pass,31,0,0,0,run with node --test

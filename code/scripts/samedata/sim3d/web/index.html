@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIM simülatörü</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --panel: #f6f6f3; --ink: #0b0b0b; --ink2: #52514e; --muted: #898781; --line: #e1e0d9;
+  --accent: #2a78d6; --warn: #e34948; --ok: #1baf7a;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141413; --panel: #1f1f1d; --ink: #f1f0eb; --ink2: #c6c5bf; --muted: #95948e; --line: #34342f; }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); }
+body { font: 14px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif; display: grid; grid-template-columns: minmax(0, 1fr) 340px; height: 100vh; overflow: hidden; }
+@media (max-width: 900px) { body { grid-template-columns: minmax(0, 1fr); grid-template-rows: 60vh auto; overflow: auto; height: auto; } }
+#stage { position: relative; min-height: 300px; background: #000; overflow: hidden; outline: none; }
+#stage > canvas:not(#mini) { display: block; width: 100%; height: 100%; }
+.cross { position: absolute; left: 50%; top: 50%; width: 22px; height: 22px; transform: translate(-50%, -50%); pointer-events: none; }
+.cross::before, .cross::after { content: ""; position: absolute; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.45); }
+.cross::before { left: 10px; top: 0; width: 2px; height: 22px; }
+.cross::after { top: 10px; left: 0; width: 22px; height: 2px; }
+.hud { position: absolute; left: 12px; top: 10px; padding: 6px 10px; border-radius: 6px; background: rgba(0,0,0,.55); color: #fff; font-size: 13px; line-height: 1.5; font-variant-numeric: tabular-nums; pointer-events: none; max-width: calc(54% - 24px); }
+.hud b { font-weight: 600; }
+.status { position: absolute; left: 12px; bottom: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(0,0,0,.7); color: #fff; font-size: 13px; max-width: calc(100% - 24px); }
+.status:empty { display: none; }
+#stage #mini { position: absolute; right: 12px; bottom: 12px; width: min(260px, 40%); height: auto; border-radius: 6px; background: rgba(20,20,19,.72); cursor: crosshair; }
+aside { overflow: auto; border-left: 1px solid var(--line); padding: 12px 14px 20px; background: var(--bg); }
+h1 { font-size: 16px; margin: 0 0 2px; font-weight: 600; }
+.sub { color: var(--ink2); font-size: 12.5px; margin: 0 0 10px; }
+section { margin-bottom: 14px; }
+h2 { font-size: 13px; margin: 0 0 6px; font-weight: 600; }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+button, select { font: inherit; font-size: 13px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; }
+button { cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--muted); }
+button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.note { font-size: 12px; color: var(--ink2); margin: 6px 0 0; }
+.warn { font-size: 12.5px; padding: 6px 9px; border-left: 3px solid var(--warn); background: var(--panel); border-radius: 4px; margin-top: 6px; }
+.info { font-size: 12.5px; padding: 6px 9px; border-left: 3px solid var(--accent); background: var(--panel); border-radius: 4px; margin-top: 6px; }
+table.storeys { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.storeys td { padding: 3px 2px; vertical-align: middle; }
+table.storeys td.name { color: var(--ink); }
+table.storeys td.name small { color: var(--muted); display: block; font-size: 11.5px; }
+table.storeys select { width: 100%; padding: 3px 4px; }
+table.storeys i.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.2); }
+table.storeys tr.mix td { padding: 0 2px 6px 18px; font-size: 12.5px; color: var(--ink2); }
+table.storeys tr.mix label.row { margin: 2px 0; font-size: 12.5px; }
+table.storeys tr.mix select { width: auto; }
+table.storeys tr.mix output { min-width: 3.2em; text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+.eff { font-size: 11.5px; color: var(--warn); }
+.keys { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: 12.5px; color: var(--ink2); align-items: center; }
+kbd { font: 11.5px/1 ui-monospace, Consolas, monospace; padding: 2px 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; background: var(--panel); color: var(--ink); }
+label.row { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 4px 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 3px 10px; margin-top: 6px; font-size: 12px; color: var(--ink2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+.inset-label { position: absolute; padding: 1px 6px; border-radius: 4px; background: rgba(0,0,0,.6); color: #fff; font-size: 11.5px; pointer-events: none; }
+.imu { position: absolute; right: 12px; top: 10px; max-width: 44%; padding: 6px 10px; border-radius: 6px; background: rgba(0,0,0,.55); color: #fff; font-size: 12px; line-height: 1.45; font-variant-numeric: tabular-nums; pointer-events: none; }
+.imu:empty { display: none; }
+input[type=range] { flex: 1; }
+/* import dialog */
+dialog { border: 1px solid var(--line); border-radius: 10px; padding: 0; width: min(720px, 94vw); max-height: 90vh; background: var(--bg); color: var(--ink); }
+dialog::backdrop { background: rgba(0,0,0,.5); }
+.dlg { padding: 16px 18px; display: grid; gap: 12px; }
+.dlg h2 { font-size: 15px; }
+.drop { border: 2px dashed var(--line); border-radius: 8px; padding: 14px; text-align: center; color: var(--ink2); }
+.drop.over { border-color: var(--accent); color: var(--ink); }
+.list { display: grid; gap: 4px; max-height: 32vh; overflow: auto; }
+.list label { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; font-size: 13px; cursor: pointer; }
+.list label small { color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+progress { width: 100%; }
+.gen-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0 14px; }
+.gen-grid input, .gen-grid select { flex: 1; min-width: 0; font: inherit; font-size: 13px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; }
+#gen-last { width: 100%; max-height: 40vh; object-fit: contain; background: #000; border-radius: 6px; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage" tabindex="0" aria-label="Simülatör görüntüsü; klavyeyle sürmek için tıkla">
+  <div class="hud" id="hud">Yükleniyor…</div>
+  <div class="cross"></div>
+  <canvas id="mini" width="520" height="300" aria-label="Bulunduğun katın planı"></canvas>
+  <div class="imu" id="imu"></div>
+  <div class="inset-label" id="lab-depth" hidden>Derinlik (0–30 m)</div>
+  <div class="inset-label" id="lab-sem" hidden>Etiketler</div>
+  <div class="status" id="status" role="status"></div>
+</div>
+<aside>
+  <h1>BIM simülatörü</h1>
+  <p class="sub">BIM modelinden kurulan sentetik şantiye; gerçek görüntü yok. Görüntüye tıkla, sonra klavyeyle sür.</p>
+
+  <section>
+    <h2>Model</h2>
+    <div id="modelinfo" class="note">Henüz model aktarılmadı.</div>
+    <div id="modelnote"></div>
+    <div class="seg" style="margin-top:6px"><button type="button" id="b-import" class="primary">BIM modeli aktar</button></div>
+  </section>
+
+  <section>
+    <h2 id="h-storeys">Katlar ve durumları</h2>
+    <table class="storeys" id="storeys" aria-labelledby="h-storeys"></table>
+    <div id="warnings"></div>
+    <div class="seg" style="margin-top:6px">
+      <button type="button" id="b-seq">İnşaat sırasıyla doldur</button>
+      <button type="button" id="b-allc">Hepsi beton</button>
+      <button type="button" id="b-preset" title="Statik modelin Level 1 – Level 5 katlarını kurar ya da kurulu sahneyi açar: Level 1 ve GİRİŞ KATI + 60 beton; üstteki dört kat beton, kalıp sökülüyor (yarısı), kalıp (üstü dökülmüş) ve filiz.">4 kat, inşaat sırası</button>
+    </div>
+  </section>
+
+  <section>
+    <h2 id="h-veh">Araç</h2>
+    <div class="seg" id="seg-veh" role="group" aria-labelledby="h-veh">
+      <button type="button" data-v="ground">Kara aracı</button>
+      <button type="button" data-v="drone">Drone</button>
+    </div>
+    <div class="seg" id="seg-cam" role="group" aria-label="Kamera" style="margin-top:6px">
+      <button type="button" data-v="vehicle">Araç kamerası</button>
+      <button type="button" data-v="third">3. şahıs</button>
+    </div>
+    <p class="note" id="camnote"></p>
+    <label class="row">Kat <select id="veh-storey" aria-label="Aracın bulunduğu kat"></select></label>
+    <p class="note" id="vehnote"></p>
+    <p class="note">Sağ alttaki kat planına tıklayarak aracı oraya taşıyabilirsin.</p>
+  </section>
+
+  <section>
+    <h2>Tuşlar</h2>
+    <div class="keys" id="keys"></div>
+  </section>
+
+  <section>
+    <h2 id="h-site">Şantiye ortamı</h2>
+    <label class="row"><input type="checkbox" id="c-on" checked> Şantiye nesneleri: malzeme yığınları, işçiler</label>
+    <div class="seg" style="margin-top:4px">
+      <select id="c-density" aria-label="Nesne yoğunluğu"><option value="0.6">Yoğunluk: az</option><option value="1.5" selected>Yoğunluk: orta</option><option value="3">Yoğunluk: çok</option></select>
+      <button type="button" id="c-reseed">Yeniden dağıt</button>
+    </div>
+    <p class="note" id="clutternote"></p>
+  </section>
+
+  <section>
+    <h2 id="h-sens">Sensörler</h2>
+    <label class="row"><input type="checkbox" id="s-lidar"> 3B LiDAR (canlı nokta bulutu)</label>
+    <label class="row"><input type="checkbox" id="s-map"> LiDAR haritası (araç gezdikçe birikir)</label>
+    <label class="row"><input type="checkbox" id="s-lidar2d"> 2B güvenlik LiDAR'ı (kara aracı)</label>
+    <label class="row"><input type="checkbox" id="s-depth"> Derinlik kamerası</label>
+    <label class="row"><input type="checkbox" id="s-sem"> Etiket kamerası (her pikselin sınıfı)</label>
+    <label class="row"><input type="checkbox" id="s-imu" checked> IMU ve odometri</label>
+    <div class="seg" style="margin-top:4px">
+      <button type="button" id="b-mapclear">Haritayı temizle</button>
+      <select id="s-color" aria-label="Nokta rengi"><option value="height">Renk: yükseklik</option><option value="class">Renk: sınıf</option></select>
+    </div>
+    <div class="legend" id="semlegend" hidden></div>
+    <p class="note" id="sensnote"></p>
+  </section>
+
+  <section>
+    <h2 id="h-q">Görüntü</h2>
+    <div class="seg" id="seg-q" role="group" aria-labelledby="h-q">
+      <button type="button" data-v="high">Yüksek kalite</button>
+      <button type="button" data-v="mid">Orta</button>
+      <button type="button" data-v="low">Hızlı</button>
+    </div>
+    <label class="row">Güneş yüksekliği <input type="range" id="sun-el" min="5" max="80" value="38"></label>
+    <label class="row">Güneş yönü <input type="range" id="sun-az" min="0" max="360" value="135"></label>
+  </section>
+
+  <section>
+    <h2>Veri üretimi</h2>
+    <div class="seg"><button type="button" id="b-gen">Veri üret…</button></div>
+    <p class="note">Seçtiğin katların durum kombinasyonlarından 1920 x 1080 etiketli kareler üretir ve sunucuya kaydeder; sentetiktir.</p>
+  </section>
+
+  <section>
+    <h2>Bilmen gerekenler</h2>
+    <p class="note">Kara aracı robotun sınırlarıyla gider: yalnızca ileri, en çok 0,5 m/s ve 1 rad/s, ivmeleri sınırlı; kamerası 1,43 m'de. Bulunduğu katın döşemesinden çıkamaz.</p>
+    <p class="note">Drone en çok 2 m/s yatay ve 1 m/s dikey gider, ivmeleri sınırlı; kamerası 90° aşağıdan 30° yukarıya döner. Kat aralarında yalnızca boşluklardan ve binanın dışından geçebilir.</p>
+    <p class="note">Kalıp ve filiz, eğitim simülatörünün ölçüleriyle çizilir. Katın durumu üstündeki döşemeyi de belirler: "beton", "kalıp sökülüyor" ve "kalıp, üstü dökülmüş" katların üstünde döşeme var, ötekilerin üstünde yok. "Tüm kat kalıpta" katının üstünde beton yok; döşeme ve kiriş kalıbı dikmelerin üstünde durur. Kural: üstünde döşeme olmayan bir katın yukarısındaki katlar boş kalır. "Kalıp sökülüyor" ve "kalıp kuruluyor" katlarında kalıbı sökülen ya da kurulan kolon ve perdelerin payını ve işin ilerlediği yönü katın altındaki satırdan seçersin; sınırdaki birkaç elemanın kalıbı yarımdır.</p>
+    <p class="note">Sensörler: kara aracında 16 kanallı 3B LiDAR ve 2B güvenlik LiDAR'ı, drone'da aşağı bakan 32 kanallı 3B LiDAR; ikisinde de derinlik ve etiket kamerası, IMU ve odometri. Hepsi sahnenin kendisinden hesaplanır; değerler sentetiktir.</p>
+  </section>
+</aside>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <form method="dialog" class="dlg" id="dlg-form">
+    <h2 id="dlg-title">BIM modeli aktar</h2>
+    <div>
+      <strong>1. Modeli seç</strong>
+      <div class="list" id="models"></div>
+      <div class="drop" id="drop">IFC dosyasını buraya bırak ya da <button type="button" id="b-pick">dosya seç</button>
+        <input type="file" id="file" accept=".ifc" hidden>
+        <progress id="up-prog" max="1" value="0" hidden></progress></div>
+      <div class="actions" style="margin-top:6px"><button type="button" id="b-analyse" class="primary">Modeli incele</button></div>
+    </div>
+    <div id="step2" hidden>
+      <strong>2. Binayı seç</strong>
+      <div class="list" id="buildings"></div>
+      <strong style="display:block;margin-top:10px">3. Katları seç</strong>
+      <div class="seg" style="margin:4px 0">
+        <button type="button" id="b-first3">İlk 3 kat</button>
+        <button type="button" id="b-all">Tümü</button>
+        <button type="button" id="b-none">Temizle</button>
+      </div>
+      <div class="list" id="levels"></div>
+      <p class="note" id="levels-note" role="status"></p>
+    </div>
+    <div id="dlg-status" class="note" role="status"></div>
+    <div class="actions">
+      <button type="button" id="b-cancel">Vazgeç</button>
+      <button type="button" id="b-build" class="primary" disabled>Simülasyona aktar</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-gen" aria-labelledby="gen-title">
+  <form method="dialog" class="dlg" id="gen-form">
+    <h2 id="gen-title">Veri üretimi</h2>
+    <div class="gen-grid">
+      <label class="row">İlk kat <select id="gen-lo"></select></label>
+      <label class="row">Son kat <select id="gen-hi"></select></label>
+      <label class="row">Liste <select id="gen-list"><option value="realistic">Gerçekçi</option><option value="rules">Kurallara uyan (tümü)</option></select></label>
+      <label class="row">Kare / kombinasyon <input type="number" id="gen-frames" min="1" max="10000" step="1" value="50"></label>
+      <label class="row">Hedef % <input type="number" id="gen-share-t" min="0" max="100" step="1" value="60"></label>
+      <label class="row">Yürüyüş % <input type="number" id="gen-share-w" min="0" max="100" step="1" value="30"></label>
+      <label class="row">Drone % <input type="number" id="gen-share-d" min="0" max="100" step="1" value="10"></label>
+      <label class="row">Tohum <input type="number" id="gen-seed" min="0" max="4294967295" step="1" value="1"></label>
+      <label class="row">Veri seti adı <input type="text" id="gen-name" maxlength="48" autocomplete="off" spellcheck="false" placeholder="deneme01"></label>
+      <label class="row">Yeniden oynat <input type="text" id="gen-replay" maxlength="40" autocomplete="off" spellcheck="false" placeholder="tablo adı (boş: normal üretim)"></label>
+    </div>
+    <p class="note">Aralığın altındaki katlar beton, üstündekiler boş sayılır; en çok 5 kat.</p>
+    <p class="note">Yeniden oynat: tablo adı yazılıysa Başlat o tablonun satırlarını üretir (gerçek yürüyüşün kamera konumları); kat, liste, kare, mod ve tohum ayarları ile kombinasyon seçimi kullanılmaz.</p>
+    <label class="row"><input type="checkbox" id="gen-hidden-ok"> Panel gizliyken de sür</label>
+    <div>
+      <div class="actions" style="justify-content:space-between;align-items:center">
+        <strong id="gen-count">Kombinasyonlar</strong>
+        <span class="seg"><button type="button" id="gen-all">Tümünü seç</button><button type="button" id="gen-none">Hiçbirini seçme</button></span>
+      </div>
+      <div class="list" id="gen-combos"></div>
+    </div>
+    <p class="info" id="gen-estimate"></p>
+    <progress id="gen-prog" max="1" value="0"></progress>
+    <div id="gen-status" class="note" role="status"></div>
+    <img id="gen-last" alt="Son üretilen kare (sentetik)" hidden>
+    <div class="actions">
+      <button type="button" id="gen-close">Kapat</button>
+      <button type="button" id="gen-verify" disabled>Doğrula</button>
+      <button type="button" id="gen-pause" disabled>Duraklat</button>
+      <button type="button" id="gen-resume" disabled>Sürdür</button>
+      <button type="button" id="gen-start" class="primary">Başlat</button>
+    </div>
+  </form>
+</dialog>
+
+<script type="module" src="/web/boot.js"></script>
+<script type="module" src="/web/app.js"></script>
+</body>
+</html>

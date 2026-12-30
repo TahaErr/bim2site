@@ -1,0 +1,112 @@
+{
+ "source": "scripts/samedata_next3 and the training record of the selected run",
+ "last_stage_as_written": {
+  "id": "a5_nr",
+  "base_arm": "e2e_isaac_ft",
+  "init": "BEST_SO_FAR",
+  "obs": "e2e_mask_mem_nr",
+  "total_steps": 4000000,
+  "seed": 0,
+  "actor_warmup": 50000,
+  "checkpoint_every": 500000,
+  "ent_schedule": {
+   "kind": "linear",
+   "start": 0.005,
+   "end": 0.0005,
+   "from_step": 0,
+   "to_step": 2000000
+  },
+  "lr_schedule": {
+   "kind": "exponential",
+   "start": 0.0002,
+   "end": 5e-05,
+   "from_step": 0,
+   "to_step": 4000000
+  },
+  "env": {
+   "revisit_penalty": -0.03,
+   "revisit_cell_m": 0.25
+  }
+ },
+ "names_in_it": {
+  "BEST_SO_FAR": "the last weights of the stage before (stage 5 below, step 4,000,000)",
+  "e2e_mask_mem_nr": "the observation with memory inputs and the two mask rules"
+ },
+ "ppo": {
+  "gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2,
+  "value_coefficient": 0.5,
+  "max_grad_norm": 0.5,
+  "environments": 16,
+  "steps_per_environment": 512,
+  "batch": 1024,
+  "epochs": 4,
+  "optimizer": "Adam, eps 1e-5",
+  "entropy_coefficient": "linear 0.005 to 0.0005 over 2,000,000 steps",
+  "learning_rate": "geometric 2e-4 to 5e-5 over 4,000,000 steps",
+  "parameters": 712697
+ },
+ "selected_checkpoint": "500,000 steps of the last stage, the first one with a validation coverage of at least 0.90",
+ "stages": [
+  {
+   "stage": 1,
+   "world": "random planar storeys",
+   "steps": 4001792
+  },
+  {
+   "stage": 2,
+   "world": "random planar storeys, more dense ones",
+   "steps": 4005888
+  },
+  {
+   "stage": 3,
+   "world": "96 Isaac Sim training scenes",
+   "steps": 4000000
+  },
+  {
+   "stage": 4,
+   "world": "same, penalty for visited cells",
+   "steps": 2000000
+  },
+  {
+   "stage": 5,
+   "world": "same, memory inputs",
+   "steps": 4000000
+  },
+  {
+   "stage": 6,
+   "world": "same, two mask rules (last stage)",
+   "steps": 500000
+  }
+ ],
+ "reward": {
+  "first_view_of_a_column": 1.0,
+  "second_or_third_view": 0.3,
+  "executed_step": -0.01,
+  "refused_step": -0.05,
+  "all_columns_done": 2.0,
+  "visited_cell": -0.03,
+  "potential": "-0.1 (d + 8 u)",
+  "d": "path length in metres to the nearest useful view",
+  "u": "number of unviewed columns"
+ },
+ "valid_view": {
+  "distance_m": [
+   1.0,
+   4.0
+  ],
+  "views_per_column": 3,
+  "between_views": {
+   "angle_deg": 30,
+   "distance_m": 1.0
+  },
+  "line_of_sight": true
+ },
+ "budget": "4 times the steps of the planner that knows the true map",
+ "mask": {
+  "fallback": "if every heading is blocked, all headings that were not refused at this pose are open again",
+  "no_return": "a return to one of the last 8 poses is blocked while another heading is free",
+  "masked_logit": -100000000.0
+ }
+}

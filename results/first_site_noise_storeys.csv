@@ -1,0 +1,11 @@
+storey,condition,macro-F1,95 % low,95 % high
+"lower storey, 50 elements",plain,0.562,0.429,0.678
+"lower storey, 50 elements",appearance,0.967,0.934,0.993
+"lower storey, 50 elements",clutter,0.755,0.674,0.825
+"lower storey, 50 elements",vlm_qwen25vl7b,0.997,0.990,1.000
+"lower storey, 50 elements",constant_concrete,1.000,1.000,1.000
+"upper storey, 48 elements",plain,0.467,0.321,0.592
+"upper storey, 48 elements",appearance,0.770,0.636,0.876
+"upper storey, 48 elements",clutter,0.637,0.490,0.748
+"upper storey, 48 elements",vlm_qwen25vl7b,0.391,0.269,0.508
+"upper storey, 48 elements",constant_concrete,0.422,0.377,0.461

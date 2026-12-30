@@ -1,0 +1,6 @@
+condition,held-out renders,macro-F1,95 % low,95 % high,seeds,seed SD,floor progress error
+plain,0.988,0.503,0.371,0.611,0.497 0.548 0.465,0.042,0.556
+appearance,0.977,0.818,0.701,0.902,0.836 0.810 0.808,0.015,0.082
+clutter,0.957,0.686,0.552,0.780,0.617 0.735 0.706,0.061,0.373
+vlm_qwen25vl7b,,0.634,0.529,0.728,0.634,,0.302
+constant_concrete,,0.464,0.443,0.481,0.464,,0.135

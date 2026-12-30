@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simülatörde gezinti</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --panel: #f6f6f3; --ink: #0b0b0b; --ink2: #52514e; --muted: #898781; --line: #e1e0d9;
+  --accent: #2a78d6; --filiz: #e34948; --kalip: #6250d6; --beton: #a8a7a0;
+  --slab: #ecebe6; --void: #c9c8c1; --void-line: #3a3a37; --wall: #55544f; --clutter: #c9a25b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141413; --panel: #1f1f1d; --ink: #f1f0eb; --ink2: #c6c5bf; --muted: #95948e; --line: #34342f;
+    --slab: #2a2a27; --void: #050505; --void-line: #8f8e88; --wall: #e6e5df;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body { font: 14px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif; }
+header { padding: 14px 16px 6px; }
+h1 { font-size: 18px; margin: 0 0 2px; font-weight: 600; }
+.sub { color: var(--ink2); font-size: 13px; margin: 0; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; padding: 8px 16px 20px; align-items: start; }
+@media (max-width: 960px) { main { grid-template-columns: minmax(0, 1fr); } }
+.view { position: relative; background: #000; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9;
+        max-height: max(240px, calc(100vh - 200px)); outline: none; }
+.view:focus-visible { box-shadow: 0 0 0 3px var(--accent); }
+.view > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.cross { position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; transform: translate(-50%, -50%); pointer-events: none; }
+.cross::before, .cross::after { content: ""; position: absolute; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .45); }
+.cross::before { left: 9px; top: 0; width: 2px; height: 20px; }
+.cross::after { top: 9px; left: 0; width: 20px; height: 2px; }
+.status { position: absolute; left: 12px; bottom: 10px; max-width: calc(100% - 24px); padding: 4px 8px; border-radius: 6px; background: rgba(0, 0, 0, .7); color: #fff; font-size: 13px; }
+.status:empty { display: none; }
+.cropbox { position: absolute; top: 8px; right: 8px; bottom: 8px; width: min(46%, 320px); display: flex; flex-direction: column; gap: 6px;
+           padding: 8px; border-radius: 6px; background: rgba(0, 0, 0, .8); color: #fff; }
+.cropbox[hidden] { display: none; }
+.crophead { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+.cropbox img { flex: 1 1 0; min-height: 0; width: 100%; object-fit: contain; }
+.cropbox p { margin: 0; font-size: 12px; color: #e8e7e2; }
+.cropbox button { padding: 2px 8px; background: rgba(255, 255, 255, .14); color: #fff; border-color: rgba(255, 255, 255, .35); }
+@media (max-width: 700px) {
+  .cropbox { left: 8px; width: auto; }
+  .cropbox .fixnote { display: none; }
+}
+.hud { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 10px; color: var(--ink2); font-size: 13px; font-variant-numeric: tabular-nums; }
+.hud b { color: var(--ink); font-weight: 600; }
+.target { margin-top: 6px; font-size: 14px; }
+.warn { margin-top: 10px; padding: 8px 12px; border-left: 3px solid var(--filiz); background: var(--panel); border-radius: 4px; font-size: 13px; }
+.warn[hidden] { display: none; }
+aside section { margin-bottom: 14px; }
+h2 { font-size: 13px; margin: 0 0 6px; font-weight: 600; }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+button { font: inherit; font-size: 13px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--muted); }
+button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+canvas#plan { display: block; width: 100%; height: auto; background: var(--panel); border-radius: 8px; cursor: crosshair; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 6px; font-size: 12px; color: var(--ink2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.legend i.void { background: repeating-linear-gradient(45deg, var(--void) 0 2px, var(--void-line) 2px 3px); outline: 1px solid var(--muted); }
+.note { font-size: 12px; color: var(--ink2); margin: 6px 0 0; }
+.keys { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: 13px; color: var(--ink2); align-items: center; }
+kbd { font: 12px/1 ui-monospace, Consolas, monospace; padding: 2px 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; background: var(--panel); color: var(--ink); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Simülatörde gezinti</h1>
+  <p class="sub">BIM'den üretilen sentetik sahne; gerçek görüntü yok. Önce görüntüye tıkla, sonra klavyeyle gez.</p>
+</header>
+<main>
+  <div>
+    <div class="view" id="view" tabindex="0" aria-label="Simülatör görüntüsü; klavyeyle gezmek için tıkla">
+      <img id="frame" alt="">
+      <div class="cross"></div>
+      <div class="cropbox" id="cropbox" hidden>
+        <div class="crophead"><span>Modelin göreceği kırpıntı</span><button type="button" id="cropclose">Kapat</button></div>
+        <img id="cropimg" alt="Modelin göreceği kırpıntı">
+        <p id="cropinfo"></p>
+        <p class="fixnote">Eğitimdeki ve gerçek testteki kırpıntılar da bu kuralla kesilir.</p>
+      </div>
+      <div class="status" id="status" role="status">Yükleniyor…</div>
+    </div>
+    <div class="hud" id="hud"></div>
+    <div class="target" id="target"></div>
+    <div class="warn" id="warn" hidden></div>
+  </div>
+  <aside>
+    <section>
+      <h2>Kat planı</h2>
+      <canvas id="plan" width="720" height="360" aria-label="Kat planı; tıkladığın yere geçersin"></canvas>
+      <div class="legend">
+        <span><i style="background: var(--beton)"></i>beton</span>
+        <span><i style="background: var(--kalip)"></i>kalıp</span>
+        <span><i style="background: var(--filiz)"></i>filiz</span>
+        <span><i style="background: var(--wall)"></i>çekirdek perde</span>
+        <span><i class="void"></i>boşluk</span>
+        <span><i style="background: var(--clutter)"></i>dağınıklık</span>
+        <span><i style="background: var(--accent)"></i>sen</span>
+      </div>
+      <p class="note">Plana tıklayarak oraya geçebilirsin.</p>
+    </section>
+    <section>
+      <h2 id="h-arm">Çeşitlendirme</h2>
+      <div class="seg" data-key="arm" role="group" aria-labelledby="h-arm">
+        <button type="button" data-v="plain">Sade</button>
+        <button type="button" data-v="appearance">Görünüm</button>
+        <button type="button" data-v="clutter">Dağınıklık</button>
+      </div>
+    </section>
+    <section>
+      <h2 id="h-stage">Elemanların durumu</h2>
+      <div class="seg" data-key="stage_mode" role="group" aria-labelledby="h-stage">
+        <button type="button" data-v="concrete">Hepsi beton</button>
+        <button type="button" data-v="formwork">Hepsi kalıp</button>
+        <button type="button" data-v="starter_bars">Hepsi filiz</button>
+        <button type="button" data-v="mixed">Karışık (eğitimdeki gibi)</button>
+        <button type="button" data-v="ordered">Karışık (inşaat sırasına uygun)</button>
+      </div>
+    </section>
+    <section>
+      <h2 id="h-slab">Üstte döşeme</h2>
+      <div class="seg" data-key="slab_above" role="group" aria-labelledby="h-slab">
+        <button type="button" data-v="true">Var</button>
+        <button type="button" data-v="false">Yok</button>
+      </div>
+    </section>
+    <section>
+      <h2 id="h-mode">Hareket</h2>
+      <div class="seg" data-key="mode" role="group" aria-labelledby="h-mode">
+        <button type="button" data-v="free">Serbest yürüyüş</button>
+        <button type="button" data-v="robot">Robot</button>
+      </div>
+      <p class="note" id="modenote"></p>
+    </section>
+    <section>
+      <h2 id="h-res">Çözünürlük</h2>
+      <div class="seg" data-key="res" role="group" aria-labelledby="h-res">
+        <button type="button" data-v="640">640 × 360</button>
+        <button type="button" data-v="960">960 × 540</button>
+      </div>
+    </section>
+    <section>
+      <h2 id="h-tools">Araçlar</h2>
+      <div class="seg" role="group" aria-labelledby="h-tools">
+        <button type="button" id="b-crop">Kırpıntıyı göster (K)</button>
+        <button type="button" id="b-look">Yeni ışık ve renkler</button>
+        <button type="button" id="b-stages">Yeni durum dağılımı</button>
+        <button type="button" id="b-clutter">Dağınıklığı önüme yeniden çiz</button>
+        <button type="button" id="b-reset">Başa dön</button>
+      </div>
+    </section>
+    <section>
+      <h2>Tuşlar</h2>
+      <div class="keys">
+        <span><kbd>W</kbd> <kbd>↑</kbd></span><span>ileri</span>
+        <span><kbd>S</kbd> <kbd>↓</kbd></span><span>geri (robotta fren)</span>
+        <span><kbd>A</kbd> <kbd>←</kbd></span><span>sola dön</span>
+        <span><kbd>D</kbd> <kbd>→</kbd></span><span>sağa dön</span>
+        <span><kbd>Q</kbd> <kbd>E</kbd></span><span>yana adım (serbest yürüyüşte)</span>
+        <span><kbd>R</kbd> <kbd>F</kbd></span><span>yukarı / aşağı bak</span>
+        <span><kbd>K</kbd></span><span>nişangâhtaki elemanın kırpıntısı</span>
+        <span><kbd>Esc</kbd></span><span>kırpıntıyı kapat</span>
+      </div>
+    </section>
+    <section>
+      <h2>Bilmen gerekenler</h2>
+      <p class="note">Robot kipinde robotun kendi sınırları geçerli: yalnızca ileri gider, hızı en çok 0,5 m/s, dönüşü en çok 1 rad/s, ivmeleri sınırlı. S fren yapar. Çarpınca ilerlemesi hemen durur, yerinde dönebilir.</p>
+      <p class="note">Kamera robotunki gibi 1,43 m yükseklikte ve düz bakar; R ve F ile eğebilirsin.</p>
+      <p class="note">Elemanlara, çekirdek perdelere, döşeme kenarına, boşluklara ve dağınıklığa çarpamazsın.</p>
+      <p class="note">Eğitimde dağınıklık her görüntü için kameranın önüne yeniden çizilir. Burada, seçtiğin yerin önüne bir kez çizilir ve sen yürürken yerinde kalır. Elemanların durumunu ya da döşemeyi değiştirince aynı yerden yeniden çizilir; döşeme yoksa dikmeler olmaz.</p>
+      <p class="note">Kat yükseklikleri sabit: kiriş altı 2,60 m, döşeme altı 3,05 m. Eğitimde her görüntü için rastgele seçilir.</p>
+      <p class="note">Görünüm ve dağınıklıkta çözünürlüğü değiştirmek arka planı ve kamera etkilerini (pozlama, kontrast, bulanıklık, gürültü) yeniden çizer; ışık ve renkler aynı kalır.</p>
+    </section>
+  </aside>
+</main>
+<script>
+"use strict";
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const KEYMAP = {
+    KeyW: "fwd", ArrowUp: "fwd", KeyS: "back", ArrowDown: "back", KeyA: "left", ArrowLeft: "left",
+    KeyD: "right", ArrowRight: "right", KeyQ: "sleft", KeyE: "sright", KeyR: "up", KeyF: "down",
+  };
+  const STAGE_TR = { starter_bars: "filiz", formwork: "kalıp", concrete: "beton" };
+  const BUMP = "Engel var.";
+  const BUILDING = "Sahne kuruluyor…";
+  const held = new Set(), released = new Set();
+  let releasedAt = 0, plan = null, state = null, center = null, clutter = [], view = null, looping = false;
+  let loopMsg = "", voidFill = null;
+
+  const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const num = (x, d) => (Number(Number(x).toFixed(d)) + 0)
+    .toLocaleString("tr-TR", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const setStatus = (text) => { $("status").textContent = text || ""; };
+  const statusIs = (text) => $("status").textContent === text;
+  const refocus = () => $("view").focus({ preventScroll: true });
+
+  class NetError extends Error {}
+
+  function errText(e) {
+    if (e instanceof NetError) {
+      return e.message === "timeout"
+        ? "Sunucu yanıt vermiyor. Sayfayı yenile; düzelmezse sunucu kapanmış olabilir."
+        : "Sunucuya ulaşılamıyor. Sayfayı yenile; düzelmezse sunucu kapanmış olabilir.";
+    }
+    return "Hata: " + e.message;
+  }
+
+  async function api(path, body) {
+    const init = {};
+    if (typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function") {
+      init.signal = AbortSignal.timeout(10000);
+    }
+    if (body !== undefined) {
+      init.method = "POST";
+      init.headers = { "Content-Type": "application/json" };
+      init.body = JSON.stringify(body);
+    }
+    let r;
+    try {
+      r = await fetch(path, init);
+    } catch (e) {
+      throw new NetError(e && (e.name === "TimeoutError" || e.name === "AbortError") ? "timeout" : "net");
+    }
+    let j = null;
+    try { j = await r.json(); } catch (e) { throw new Error("yanıt okunamadı."); }
+    if (!r.ok || !j || j.ok === false) throw new Error((j && j.error) || "sunucu hatası.");
+    return j;
+  }
+
+  function apply(j, fromLoop) {
+    if (j.frame) $("frame").src = j.frame;
+    if (j.clutter) clutter = j.clutter;
+    if (j.state) state = j.state;
+    if ("center" in j) center = j.center;
+    if (j.state && j.state.notice) setStatus(j.state.notice);
+    drawHud(j);
+    drawPlan();
+    syncButtons();
+    if (!fromLoop && moving()) loop();
+  }
+
+  function drawHud(j) {
+    if (!state) return;
+    const look = state.pitch_deg > 0.5 ? num(state.pitch_deg, 0) + "° aşağı"
+      : state.pitch_deg < -0.5 ? num(-state.pitch_deg, 0) + "° yukarı" : "düz";
+    const parts = [
+      "Konum <b>" + num(state.x, 1) + " ; " + num(state.y, 1) + " m</b>",
+      "Yön <b>" + num(Math.round(state.psi_deg) % 360, 0) + "°</b>",
+      "Bakış <b>" + look + "</b>",
+    ];
+    if (state.mode === "robot") {
+      parts.push("Hız <b>" + num(state.v, 2) + " m/s</b>", "Dönüş <b>" + num(state.w, 2) + " rad/s</b>");
+    }
+    if (j && j.render_ms !== undefined) parts.push("Çizim <b>" + num(j.render_ms, 0) + " ms</b>");
+    $("hud").innerHTML = parts.map((p) => "<span>" + p + "</span>").join("");
+    $("target").textContent = center
+      ? "Nişangâhta: " + center.kind + ", " + STAGE_TR[center.stage] + ", " + num(center.dist, 1) + " m uzakta"
+      : "Nişangâhta eleman yok.";
+    const w = state.warnings || [];
+    $("warn").hidden = w.length === 0;
+    $("warn").textContent = w.join(" ");
+    $("modenote").textContent = state.mode === "robot"
+      ? "Robot kipi: yalnızca ileri; S fren yapar. Tuşu bırakınca robot yavaşlayarak durur."
+      : "Serbest yürüyüş: 1,2 m/s, yana adım açık.";
+  }
+
+  function syncButtons() {
+    if (!state) return;
+    for (const seg of document.querySelectorAll(".seg[data-key]")) {
+      const cur = String(state[seg.dataset.key]);
+      for (const b of seg.querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.v === cur));
+    }
+    $("b-clutter").disabled = state.arm !== "clutter";
+    $("b-stages").disabled = !(state.stage_mode === "mixed" || state.stage_mode === "ordered");
+    $("b-look").disabled = state.arm === "plain";
+  }
+
+  // --- the plan -------------------------------------------------------------------------------
+  function setupPlan() {
+    const c = $("plan");
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const [x, y] of plan.outline) {
+      x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y);
+    }
+    x0 -= 1; y0 -= 1; x1 += 1; y1 += 1;
+    const s = c.width / (x1 - x0);
+    const H = Math.round((y1 - y0) * s);
+    c.height = H;
+    view = {
+      s, px: (x) => (x - x0) * s, py: (y) => H - (y - y0) * s,
+      wx: (px) => px / s + x0, wy: (py) => (H - py) / s + y0,
+    };
+  }
+
+  function trace(ctx, poly) {
+    ctx.beginPath();
+    poly.forEach(([x, y], i) => { if (i) ctx.lineTo(view.px(x), view.py(y)); else ctx.moveTo(view.px(x), view.py(y)); });
+    ctx.closePath();
+  }
+
+  function hatch(ctx) {
+    // openings: diagonal hatch, so that they never merge with the solid core walls next to them
+    const p = document.createElement("canvas");
+    p.width = p.height = 8;
+    const g = p.getContext("2d");
+    g.fillStyle = css("--void"); g.fillRect(0, 0, 8, 8);
+    g.strokeStyle = css("--void-line"); g.lineWidth = 2;
+    g.beginPath(); g.moveTo(-2, 10); g.lineTo(10, -2); g.moveTo(-2, 2); g.lineTo(2, -2); g.moveTo(6, 10); g.lineTo(10, 6); g.stroke();
+    return ctx.createPattern(p, "repeat");
+  }
+
+  function drawPlan() {
+    if (!plan || !view) return;
+    const c = $("plan"), ctx = c.getContext("2d");
+    const k = c.width / Math.max(1, c.getBoundingClientRect().width || c.width);   // canvas px per CSS px
+    ctx.clearRect(0, 0, c.width, c.height);
+    ctx.lineJoin = "round";
+    trace(ctx, plan.outline);
+    ctx.fillStyle = css("--slab"); ctx.fill();
+    ctx.strokeStyle = css("--muted"); ctx.lineWidth = 1.5 * k; ctx.stroke();
+    voidFill = hatch(ctx);
+    for (const o of plan.openings) {
+      trace(ctx, o);
+      ctx.fillStyle = voidFill; ctx.fill();
+      ctx.strokeStyle = css("--void-line"); ctx.lineWidth = 1 * k; ctx.stroke();
+    }
+    ctx.fillStyle = css("--wall"); ctx.strokeStyle = css("--wall"); ctx.lineWidth = 1.5 * k;
+    for (const w of plan.walls) { trace(ctx, w); ctx.fill(); ctx.stroke(); }
+    ctx.fillStyle = css("--clutter");
+    for (const p of clutter) { trace(ctx, p); ctx.fill(); }
+    const col = { starter_bars: css("--filiz"), formwork: css("--kalip"), concrete: css("--beton") };
+    for (const e of plan.elements) {
+      trace(ctx, e.poly);
+      ctx.fillStyle = state ? col[state.stages[e.id]] : css("--beton");
+      ctx.fill();
+      if (center && center.id === e.id) { ctx.strokeStyle = css("--accent"); ctx.lineWidth = 2.5 * k; ctx.stroke(); }
+    }
+    if (!state) return;
+    const x = view.px(state.x), y = view.py(state.y);
+    const a = -state.psi_deg * Math.PI / 180, half = plan.hfov_deg * Math.PI / 360;
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.arc(x, y, 6 * view.s, a - half, a + half); ctx.closePath();
+    ctx.fillStyle = "rgba(42, 120, 214, 0.16)"; ctx.fill();
+    ctx.beginPath(); ctx.arc(x, y, Math.max(3 * k, 0.3 * view.s), 0, 2 * Math.PI);
+    ctx.fillStyle = css("--accent"); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(a) * 1.2 * view.s, y + Math.sin(a) * 1.2 * view.s);
+    ctx.strokeStyle = css("--accent"); ctx.lineWidth = 2 * k; ctx.stroke();
+  }
+
+  $("plan").addEventListener("click", async (ev) => {
+    if (!view) return;
+    const c = $("plan"), r = c.getBoundingClientRect();
+    const px = (ev.clientX - r.left) * (c.width / r.width), py = (ev.clientY - r.top) * (c.height / r.height);
+    try {
+      const j = await api("/api/teleport", { x: view.wx(px), y: view.wy(py) });
+      apply(j);
+      setStatus(j.teleported ? "" : "Oraya geçilemez: eleman, boşluk, dağınıklık ya da döşeme dışı.");
+    } catch (e) { setStatus(errText(e)); }
+    refocus();
+  });
+
+  // --- movement -------------------------------------------------------------------------------
+  function robotMoving() {
+    return state !== null && state.mode === "robot" && (Math.abs(state.v) > 1e-3 || Math.abs(state.w) > 1e-3);
+  }
+
+  function moving() { return held.size > 0 || released.size > 0 || robotMoving(); }
+
+  async function loop() {
+    if (looping) return;
+    looping = true;
+    let last = performance.now() - 16;
+    try {
+      for (;;) {
+        const keys = {};
+        let now;
+        if (held.size === 0 && released.size > 0) {          // the press ended: integrate it up to the release
+          now = Math.max(releasedAt, last);
+          for (const k of released) keys[k] = true;
+          released.clear();
+        } else if (held.size > 0 || robotMoving()) {
+          now = performance.now();
+          for (const k of held) keys[k] = true;
+          for (const k of released) keys[k] = true;           // released during this interval
+          released.clear();
+        } else {
+          break;
+        }
+        const dt = Math.min(Math.max((now - last) / 1000, 0), 0.25);
+        last = now;
+        const j = await api("/api/step", { keys, dt });
+        apply(j, true);
+        if (j.bumped) {
+          setStatus(BUMP);
+          loopMsg = BUMP;
+        } else if (loopMsg) {                                 // clear only what the loop itself said
+          if (statusIs(loopMsg)) setStatus("");
+          loopMsg = "";
+        }
+      }
+    } catch (e) {
+      loopMsg = errText(e);
+      setStatus(loopMsg);
+      held.clear();
+      released.clear();
+    } finally {
+      looping = false;
+    }
+  }
+
+  window.addEventListener("keydown", (ev) => {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.code === "Escape") { $("cropbox").hidden = true; return; }
+    if (ev.code === "KeyK") { ev.preventDefault(); if (!ev.repeat) showCrop(); return; }
+    const a = KEYMAP[ev.code];
+    if (!a) return;
+    ev.preventDefault();
+    if (!held.has(a)) { held.add(a); loop(); }
+  });
+  window.addEventListener("keyup", (ev) => {
+    const a = KEYMAP[ev.code];
+    if (!a) return;
+    ev.preventDefault();
+    if (held.delete(a)) { released.add(a); releasedAt = performance.now(); }
+  });
+  window.addEventListener("blur", () => { held.clear(); released.clear(); });
+  $("view").addEventListener("click", refocus);
+
+  // --- settings and tools ---------------------------------------------------------------------
+  async function settings(body) {
+    try {
+      setStatus(BUILDING);
+      const j = await api("/api/settings", body);
+      setStatus("");
+      apply(j);
+    } catch (e) { setStatus(errText(e)); }
+    refocus();
+  }
+
+  for (const seg of document.querySelectorAll(".seg[data-key]")) {
+    seg.addEventListener("click", (ev) => {
+      const b = ev.target.closest("button");
+      if (!b || b.disabled) return;
+      const key = seg.dataset.key;
+      const v = key === "slab_above" ? b.dataset.v === "true" : b.dataset.v;
+      settings({ [key]: v });
+    });
+  }
+  $("b-look").addEventListener("click", () => settings({ new_look: true }));
+  $("b-stages").addEventListener("click", () => settings({ new_stages: true }));
+  $("b-clutter").addEventListener("click", () => settings({ new_clutter: true }));
+  $("b-reset").addEventListener("click", async () => {
+    try { const j = await api("/api/reset", {}); setStatus(""); apply(j); } catch (e) { setStatus(errText(e)); }
+    refocus();
+  });
+  $("b-crop").addEventListener("click", () => showCrop());
+  $("cropclose").addEventListener("click", () => { $("cropbox").hidden = true; refocus(); });
+
+  async function showCrop() {
+    try {
+      const j = await api("/api/crop", {});
+      if (!j.crop) { setStatus(j.msg || "Kırpıntı yok."); return; }
+      $("cropimg").src = j.crop;
+      $("cropinfo").textContent = j.kind + ", " + STAGE_TR[j.stage] + ". Elemanın görünen payı %" +
+        Math.round(j.vis_frac * 100) + ".";
+      $("cropbox").hidden = false;
+      setStatus("");
+    } catch (e) { setStatus(errText(e)); }
+  }
+
+  // --- start ----------------------------------------------------------------------------------
+  (async () => {
+    try {
+      plan = await api("/api/plan");
+      clutter = plan.clutter || [];
+      setupPlan();
+      const j = await api("/api/frame", {});
+      setStatus("");
+      apply(j);
+      refocus();
+    } catch (e) { setStatus(errText(e)); }
+  })();
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawPlan);
+})();
+</script>
+</body>
+</html>

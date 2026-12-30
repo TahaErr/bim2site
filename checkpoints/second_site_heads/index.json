@@ -1,0 +1,549 @@
+{
+ "about": "Logistic regression on standardized features (a scikit-learn pipeline). Unchanged copies. Class order in the file: 0 concrete, 1 formwork, 2 starter bars.",
+ "features": {
+  "dinov2": "DINOv2 ViT-B/14, class token joined with the mean patch token, 1,536 values",
+  "vjepa2": "V-JEPA 2 ViT-L, 1,024 values"
+ },
+ "files": [
+  {
+   "file": "dinov2_browser_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "browser",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "93eb982ab27a8ede8e54ad2a17777c2236795a77cd5499ed15300b92a8ff243e"
+  },
+  {
+   "file": "dinov2_browser_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "browser",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "02c1b37c4a3bf226698947f3f7ac8742f5fcd4d54a49b6914fd3d61d9c8fd808"
+  },
+  {
+   "file": "dinov2_browser_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "browser",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "b19afead02423e2177706844517c3ebfd37ffbf47d152a168c87df100c85c4e4"
+  },
+  {
+   "file": "vjepa2_browser_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "browser",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "63ba9113e42a2c7e69389a49506c7787a1099a940149a6db51a00a904616fcd9"
+  },
+  {
+   "file": "vjepa2_browser_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "browser",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "4f7659b1c0e7cf88dbec663ff11aa10520ee90e3b0ca02fa8d2226c81f562e4f"
+  },
+  {
+   "file": "vjepa2_browser_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "browser",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "96a9dd3bc171aaf5ecc7dda2c24ff6902fe5018c4d0a79e622e2cbe754b014ef"
+  },
+  {
+   "file": "dinov2_browser_nosite_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "browser_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "2d7420e094dc37bf60a72abaed0840c4827392334bfbc8c299667cc9b3213bbd"
+  },
+  {
+   "file": "dinov2_browser_nosite_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "browser_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "9a22835abdb5c140d1a1ee61e3a83b67dfa7f499a85867a4393c8d371fa82167"
+  },
+  {
+   "file": "dinov2_browser_nosite_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "browser_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "bc80c78d83e9195b9f5da9835627cdc62d1f22f52d538bf2e823a04ddc54a7a1"
+  },
+  {
+   "file": "vjepa2_browser_nosite_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "browser_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "7bc1dcb73399274d80f45495c34c3755d16757acfad15db499cbe101f10caa25"
+  },
+  {
+   "file": "vjepa2_browser_nosite_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "browser_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "f71dd70dff0a9f57c0e4c791f5abbc8997d7d2048d191f74ffdd0343dca1f4d2"
+  },
+  {
+   "file": "vjepa2_browser_nosite_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "browser_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "0537e1a9b478afa3904ce0cd90288ef7c07ae5bd19745231e47c5d0c7950f66e"
+  },
+  {
+   "file": "dinov2_isaac_even_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_even",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "f2c8b68c79e7cc695b1cc7eaa26f14981891e74c72b5ec8d8add2f897d443acd"
+  },
+  {
+   "file": "dinov2_isaac_even_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_even",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "ca9f6412a4774a2b2cc5ddcb85df575811195c313b38ce0cce7bc020275e6704"
+  },
+  {
+   "file": "dinov2_isaac_even_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_even",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "2b4354c2998eff6c7352d8f66f4d93e6a4059798ad9c4a0830dd821705cd2af8"
+  },
+  {
+   "file": "vjepa2_isaac_even_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_even",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "b170554563c75d907d65babb8c0cddf724035628542fc25ac0d962585bbe736f"
+  },
+  {
+   "file": "vjepa2_isaac_even_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_even",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "1f6ad093da5f66e23ee4f065d95f17839146d6204b38dbd60fd6226e927803f0"
+  },
+  {
+   "file": "vjepa2_isaac_even_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_even",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "a1f83a04ef440f9751a6649ba43e410aa9e9968154fce2d7bfbf3b1c265c3c78"
+  },
+  {
+   "file": "dinov2_isaac_even_nosite_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_even_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "b13c02bd20ede2d69766294b8efa622500c081b4572ff44d86bb63336621ba85"
+  },
+  {
+   "file": "dinov2_isaac_even_nosite_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_even_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "18355adadda7dc8cbd10d0fb637c0b2b97cead4cd7a5c15a0b1f12d155dc60a7"
+  },
+  {
+   "file": "dinov2_isaac_even_nosite_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_even_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "28aa3d0d2172cd488e323b4cf66362f91da2d8aef2baa56a4d52ea7d99240091"
+  },
+  {
+   "file": "vjepa2_isaac_even_nosite_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_even_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "7c45aeff8ea30f0d8917408a3eee3cb15bbede9a9e7c834eb20a2df0fefae1b8"
+  },
+  {
+   "file": "vjepa2_isaac_even_nosite_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_even_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "110adc6a6fd2460be7e3201dfc7eb49624ee10b8ffc2d89d8f7804f74126339e"
+  },
+  {
+   "file": "vjepa2_isaac_even_nosite_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_even_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "9794fd18938903fc8d2aed8488c58463cb3d23010238e195372a8434fafe10be"
+  },
+  {
+   "file": "dinov2_isaac_single_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_single",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "bdd5e93e5df3c6a701e9fa51c5abfe73c0a37c9d80f2bbc1f3307600c7fad3ad"
+  },
+  {
+   "file": "dinov2_isaac_single_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_single",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "dfc81028180c284ef1fe2966e777629ce49a8eb09a6c4846b488cf62df40c86d"
+  },
+  {
+   "file": "dinov2_isaac_single_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_single",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "e9e89cd31ec11f13368c9554ea67310ed02a987bcdc00e4103b0bb13250d9cbb"
+  },
+  {
+   "file": "vjepa2_isaac_single_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_single",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "07203801b280dd86f8551e94841fa9a85f5bc542c45aab0ff89c86f3e4a5ef6c"
+  },
+  {
+   "file": "vjepa2_isaac_single_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_single",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "5495812014842fd78c8d9152d898a43d9ab1c9843a928f97f16923e15ea17541"
+  },
+  {
+   "file": "vjepa2_isaac_single_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_single",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "dcaed5ef35f7d515a0416e363a37d8fdf94bd3a45fe6062554efa1f7fa99d830"
+  },
+  {
+   "file": "dinov2_isaac_single_nosite_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_single_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "e93a613ad223e857772cc2a7105ee58a901269513b0f8910128883ab7b7f16da"
+  },
+  {
+   "file": "dinov2_isaac_single_nosite_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_single_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "6db934fa4e6837003d9047023a32a00789657875ba97c4df44e2cefd7020c035"
+  },
+  {
+   "file": "dinov2_isaac_single_nosite_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_single_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "9aa8663d86c203ade192ff4a4d2330c81990b8a8a55bc7346a685cc2676609b1"
+  },
+  {
+   "file": "vjepa2_isaac_single_nosite_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_single_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "a83fc697408456e13d778605e374fb0719665f72313c3eaba0ae3b0582e5dc13"
+  },
+  {
+   "file": "vjepa2_isaac_single_nosite_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_single_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "d03965112f8c0301480f7e9183932cbc25b33b6ef2fb487411b75aea241ea4fb"
+  },
+  {
+   "file": "vjepa2_isaac_single_nosite_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_single_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "eb177da8859f6d103333d5ef4dd09ad3bf59b52ff9dc1a3bca1a5c24801fe684"
+  },
+  {
+   "file": "dinov2_isaac_varied_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_varied",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "4c10c4aa4d70c859792114a97c787c182f5b85506772343f6f91b9efb37c87db"
+  },
+  {
+   "file": "dinov2_isaac_varied_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_varied",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "4fc3c3add3a2fc248805449436f3c57d304e2b0331239bd929801f27b13e4981"
+  },
+  {
+   "file": "dinov2_isaac_varied_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_varied",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "a552fd664594884456043eea37640e55760d2926866a2d9d67f2a5ce826842c4"
+  },
+  {
+   "file": "vjepa2_isaac_varied_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_varied",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "30d0c085cc6f819dba26f51301ca3370ab0e0b6cf20bdde15e5120dee4543ca0"
+  },
+  {
+   "file": "vjepa2_isaac_varied_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_varied",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "b38abfc48cf90cf97ad0f5f75dbbe3c2477e60b7efa6737bf2438b160e21d475"
+  },
+  {
+   "file": "vjepa2_isaac_varied_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_varied",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "c637e73316ca73e828396256944cb65b78cb9afab67055d4e5080e668794660e"
+  },
+  {
+   "file": "dinov2_isaac_varied_nosite_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_varied_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "9a057bb5811572b18bc6e361a00d6380d3abdba808e20021259969cf249b970e"
+  },
+  {
+   "file": "dinov2_isaac_varied_nosite_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_varied_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "c28f3f7c7cd5d1f520f2cd2ccf91afb9be42736ed3e099cd99fddc8ba4eb1222"
+  },
+  {
+   "file": "dinov2_isaac_varied_nosite_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "isaac_varied_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "d3604efb8240bca624015ce4b4408acd8d62bb7a63c76b6005f3779a8993ead3"
+  },
+  {
+   "file": "vjepa2_isaac_varied_nosite_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_varied_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "9978c1ce7d274dacb6d93147500fb3d1d7d3af07c53ca17954b62d7f66c82954"
+  },
+  {
+   "file": "vjepa2_isaac_varied_nosite_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_varied_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "3f54466c9d8f234c5085e075e9c594aa40525b4c0096d0932279ea6a73b55b9c"
+  },
+  {
+   "file": "vjepa2_isaac_varied_nosite_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "isaac_varied_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "f23f5ec416d1ff08ea1d6d6601576190508f0fbe2452e3497a9c74d10eec7b52"
+  },
+  {
+   "file": "dinov2_sim25d_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "sim25d",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "3609805b7a2f749a81bfb6112da3910b1afc168bd9c21546ac79a946d83c0bef"
+  },
+  {
+   "file": "dinov2_sim25d_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "sim25d",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "990187fce8bb02cef52e4bacb88459724cd3334a9dbb39a63e8c5b5c5eaae196"
+  },
+  {
+   "file": "dinov2_sim25d_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "sim25d",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "6506a90149e288ae1e198e326bf115ec4ba715270d96f7f890a2da4b385c800f"
+  },
+  {
+   "file": "vjepa2_sim25d_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "sim25d",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "ebb7f28074d9ea0b79f7352c48f25bd6fc30d103aa4cbeac7930f6a7d08d6d6b"
+  },
+  {
+   "file": "vjepa2_sim25d_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "sim25d",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "3cc361b82905a28d84e798ecba180dd1307ed867a176e2c198e5fb299c780e8e"
+  },
+  {
+   "file": "vjepa2_sim25d_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "sim25d",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "4a112b7ac1571f9bb21788c4d8aaaca98171c7abb591a9b6d24d1fabea1ceeac"
+  },
+  {
+   "file": "dinov2_sim25d_nosite_seed0.joblib",
+   "encoder": "dinov2",
+   "training_set": "sim25d_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "ee442c607db8d5a49989eb55c1e85e89c8b5e1189955e322e6e9bc23b7f2421f"
+  },
+  {
+   "file": "dinov2_sim25d_nosite_seed1.joblib",
+   "encoder": "dinov2",
+   "training_set": "sim25d_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "b0ab594439ca3478ab56d35037f6b98f9977076ee952d38c9568df010582a826"
+  },
+  {
+   "file": "dinov2_sim25d_nosite_seed2.joblib",
+   "encoder": "dinov2",
+   "training_set": "sim25d_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "1c269f6f5373e04f72a97dffd13238e3b167f93f36038e8b6f97fcd487f2e01e"
+  },
+  {
+   "file": "vjepa2_sim25d_nosite_seed0.joblib",
+   "encoder": "vjepa2",
+   "training_set": "sim25d_nosite",
+   "seed": 0,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "ba0881f52d389d08e320460cd93974d8f1842e2cc157a27d4e6f9b4fbfaae2af"
+  },
+  {
+   "file": "vjepa2_sim25d_nosite_seed1.joblib",
+   "encoder": "vjepa2",
+   "training_set": "sim25d_nosite",
+   "seed": 1,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "1e2f1c002da51baf34b59c330a3322fe328ecb7a5c1071ae5583f36118e69510"
+  },
+  {
+   "file": "vjepa2_sim25d_nosite_seed2.joblib",
+   "encoder": "vjepa2",
+   "training_set": "sim25d_nosite",
+   "seed": 2,
+   "crops": 4809,
+   "crops_per_class": 1603,
+   "sha256": "8847e68279d9ba58b66f2442fb0d3032ec148b2b8919f377ce87ad95530f7513"
+  }
+ ]
+}

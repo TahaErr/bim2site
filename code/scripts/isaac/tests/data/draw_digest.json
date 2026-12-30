@@ -1,0 +1,370 @@
+{
+ "deck/inset": {
+  "/World/Parts/E0001/clamp_0": {
+   "points_sha256": "dea61050cabaedbe643271df2875a39735c1574efaf8b09fa4cf7eeb66326c93",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/clamp_1": {
+   "points_sha256": "279f04f92b2298a4f8b6776238bcb30ad16768afb718c662190a937f2af45b63",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/clamp_2": {
+   "points_sha256": "cf1206ebed3158e5910a427da78a754a08c1f13238b2ce382763a6040e552377",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/clamp_3": {
+   "points_sha256": "5a949e237682d84bb9574493763741ec804d8b1f902d532a8b9966a24bf69b91",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/clamp_4": {
+   "points_sha256": "10296ec56fd7a5b2bb7e0fb15d822b2c2622a98f4c29c5db7b30508f586e5087",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/panel": {
+   "points_sha256": "5306b318d7f5cc6e84233a4e7df3cd5d28ab5868b5585c341812e66f20e095f2",
+   "class": "panel",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/soldier": {
+   "points_sha256": "47151488c45430289ef8ca17bdd8a2369e2474a21af5badbc27628eb49d73cf5",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0002/clamp_0": {
+   "points_sha256": "aa200f43c712f1629f712d1ad7b2e28aa5d403c77f7baf6b4c6772e46d748718",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/clamp_1": {
+   "points_sha256": "34ee25736c6d912aa0fb44943b494f962dfd32d322b678dd04a80fb8095b1a32",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/clamp_2": {
+   "points_sha256": "2a41619693342576ea4064c15b50fbc69a442fc59393c2df65ce0549d17e7dbd",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/clamp_3": {
+   "points_sha256": "b1ec6fe6a5d599da5e0e0e37a58fe2d07b7c638aa3010c63485b2e3099cf6d7d",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/clamp_4": {
+   "points_sha256": "ce0b1a8723901c0c5aaba7d0abb49a4ac30f08845ead24d35cc36411633687c8",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/panel": {
+   "points_sha256": "1c0a5be1c5a912b7bdc7e7d3432387938051cf300cd29ccb5d5921b3635ecdd4",
+   "class": "panel",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/soldier": {
+   "points_sha256": "cb64f30014e19e0573fb86af7ae6ddd8d625a10dcb1421511819bce2af751f9d",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0003/deck": {
+   "points_sha256": "76cead66b5110fb28804cbbf4a11355094424b54de2fff44a60ecf644d70e718",
+   "class": "panel",
+   "host": 3,
+   "value": 4
+  },
+  "/World/Parts/E0004/deck": {
+   "points_sha256": "b2ea0f2fca194778b1d6e06ab2ece9c9026b869d75ca53888e2a1f952383fe69",
+   "class": "panel",
+   "host": 4,
+   "value": 5
+  },
+  "/World/Parts/Prop_0000/base": {
+   "points_sha256": "f0443b4e94e742005445a2e028054cecf4b984d9d8e29f0ece990b02992b4276",
+   "class": "prop",
+   "host": 5,
+   "value": 6
+  },
+  "/World/Parts/Prop_0000/head": {
+   "points_sha256": "a698114968c51b7145dab99459637c16e009b4f704ba17315d6a21bab1cbc40b",
+   "class": "prop",
+   "host": 5,
+   "value": 6
+  },
+  "/World/Parts/Prop_0000/inner": {
+   "points_sha256": "ca2623380c5e48c29d00e216ca8e2f5e710f7f4c1a348875df63a1d8f5337cfa",
+   "class": "prop",
+   "host": 5,
+   "value": 6
+  },
+  "/World/Parts/Prop_0000/outer_1": {
+   "points_sha256": "fcebf305601e3ed72ae90d765bd68a4008123ea5667a4fccac7e70b4d9329e26",
+   "class": "prop",
+   "host": 5,
+   "value": 6
+  },
+  "/World/Parts/Prop_0001/base": {
+   "points_sha256": "0dd9fe4cb7485b99f0a8e37e49dc55447d77a67b4ce79192206c10154f9c0f76",
+   "class": "prop",
+   "host": 6,
+   "value": 7
+  },
+  "/World/Parts/Prop_0001/head": {
+   "points_sha256": "7a4af0e5aba56b0dc5d94ca0fd1b021cfe27e3969ca5d9a6f7696d732962a943",
+   "class": "prop",
+   "host": 6,
+   "value": 7
+  },
+  "/World/Parts/Prop_0001/inner": {
+   "points_sha256": "635d91a1a694c64441bac86638b8d3d72ec05652049a32e8ae9013c277fb0f5a",
+   "class": "prop",
+   "host": 6,
+   "value": 7
+  },
+  "/World/Parts/Prop_0001/outer_1": {
+   "points_sha256": "a1ebb38f80b2bdac44a4f8e0190c671070d4bb1f9b24a87a93be8af146817f1c",
+   "class": "prop",
+   "host": 6,
+   "value": 7
+  }
+ },
+ "deck/flat": {
+  "/World/Parts/E0001/clamp_0": {
+   "points_sha256": "dea61050cabaedbe643271df2875a39735c1574efaf8b09fa4cf7eeb66326c93",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/clamp_1": {
+   "points_sha256": "279f04f92b2298a4f8b6776238bcb30ad16768afb718c662190a937f2af45b63",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/clamp_2": {
+   "points_sha256": "cf1206ebed3158e5910a427da78a754a08c1f13238b2ce382763a6040e552377",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/clamp_3": {
+   "points_sha256": "5a949e237682d84bb9574493763741ec804d8b1f902d532a8b9966a24bf69b91",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/clamp_4": {
+   "points_sha256": "10296ec56fd7a5b2bb7e0fb15d822b2c2622a98f4c29c5db7b30508f586e5087",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/panel": {
+   "points_sha256": "fc4789e0622dfd50b47c2ccad428a68f6413e6a4d8757896fc40812c4fc3b858",
+   "class": "panel",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/soldier": {
+   "points_sha256": "47151488c45430289ef8ca17bdd8a2369e2474a21af5badbc27628eb49d73cf5",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0002/clamp_0": {
+   "points_sha256": "aa200f43c712f1629f712d1ad7b2e28aa5d403c77f7baf6b4c6772e46d748718",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/clamp_1": {
+   "points_sha256": "34ee25736c6d912aa0fb44943b494f962dfd32d322b678dd04a80fb8095b1a32",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/clamp_2": {
+   "points_sha256": "2a41619693342576ea4064c15b50fbc69a442fc59393c2df65ce0549d17e7dbd",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/clamp_3": {
+   "points_sha256": "b1ec6fe6a5d599da5e0e0e37a58fe2d07b7c638aa3010c63485b2e3099cf6d7d",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/clamp_4": {
+   "points_sha256": "ce0b1a8723901c0c5aaba7d0abb49a4ac30f08845ead24d35cc36411633687c8",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/panel": {
+   "points_sha256": "932fcd7c7c79b7fad55e32166157ed4947da67a4fc944e0c6b1a0f27d31c8fdb",
+   "class": "panel",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/soldier": {
+   "points_sha256": "cb64f30014e19e0573fb86af7ae6ddd8d625a10dcb1421511819bce2af751f9d",
+   "class": "formwork",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0003/deck": {
+   "points_sha256": "76cead66b5110fb28804cbbf4a11355094424b54de2fff44a60ecf644d70e718",
+   "class": "panel",
+   "host": 3,
+   "value": 4
+  },
+  "/World/Parts/E0004/deck": {
+   "points_sha256": "b2ea0f2fca194778b1d6e06ab2ece9c9026b869d75ca53888e2a1f952383fe69",
+   "class": "panel",
+   "host": 4,
+   "value": 5
+  },
+  "/World/Parts/Prop_0000/base": {
+   "points_sha256": "f0443b4e94e742005445a2e028054cecf4b984d9d8e29f0ece990b02992b4276",
+   "class": "prop",
+   "host": 5,
+   "value": 6
+  },
+  "/World/Parts/Prop_0000/head": {
+   "points_sha256": "a698114968c51b7145dab99459637c16e009b4f704ba17315d6a21bab1cbc40b",
+   "class": "prop",
+   "host": 5,
+   "value": 6
+  },
+  "/World/Parts/Prop_0000/inner": {
+   "points_sha256": "ca2623380c5e48c29d00e216ca8e2f5e710f7f4c1a348875df63a1d8f5337cfa",
+   "class": "prop",
+   "host": 5,
+   "value": 6
+  },
+  "/World/Parts/Prop_0000/outer_1": {
+   "points_sha256": "fcebf305601e3ed72ae90d765bd68a4008123ea5667a4fccac7e70b4d9329e26",
+   "class": "prop",
+   "host": 5,
+   "value": 6
+  },
+  "/World/Parts/Prop_0001/base": {
+   "points_sha256": "0dd9fe4cb7485b99f0a8e37e49dc55447d77a67b4ce79192206c10154f9c0f76",
+   "class": "prop",
+   "host": 6,
+   "value": 7
+  },
+  "/World/Parts/Prop_0001/head": {
+   "points_sha256": "7a4af0e5aba56b0dc5d94ca0fd1b021cfe27e3969ca5d9a6f7696d732962a943",
+   "class": "prop",
+   "host": 6,
+   "value": 7
+  },
+  "/World/Parts/Prop_0001/inner": {
+   "points_sha256": "635d91a1a694c64441bac86638b8d3d72ec05652049a32e8ae9013c277fb0f5a",
+   "class": "prop",
+   "host": 6,
+   "value": 7
+  },
+  "/World/Parts/Prop_0001/outer_1": {
+   "points_sha256": "a1ebb38f80b2bdac44a4f8e0190c671070d4bb1f9b24a87a93be8af146817f1c",
+   "class": "prop",
+   "host": 6,
+   "value": 7
+  }
+ },
+ "erection/inset": {
+  "/World/Parts/E0001/bar": {
+   "points_sha256": "85b29857f471b72dd98d29aa196ea96dd454561174eb960d66785730750ac70c",
+   "class": "rebar",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/panel": {
+   "points_sha256": "b146ee8583eeba7b84e84d6e8413a28f8c2cc67cb50a98bc9ead4c42822b414a",
+   "class": "panel",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/soldier": {
+   "points_sha256": "a03a37c156e3ecb760769cd060b9669a4ba607ea5405d0a39dae92b3d37d6a6e",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/tie": {
+   "points_sha256": "a2e1f353fe11b01a44067e698d7e45424e62398ebd52ec0488d1ae425ae77605",
+   "class": "rebar",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0002/bar": {
+   "points_sha256": "0d2f10b7fbe5adb7647b36aa24ab9098eb955c9ab6998f6a5a9e183140a9a1c4",
+   "class": "rebar",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/kicker": {
+   "points_sha256": "0fdef9980c6d16f8c51ed417c47b37df5e4c5d5622e9930d622696b4eb2b7edf",
+   "class": "kicker",
+   "host": 2,
+   "value": 3
+  }
+ },
+ "erection/flat": {
+  "/World/Parts/E0001/bar": {
+   "points_sha256": "85b29857f471b72dd98d29aa196ea96dd454561174eb960d66785730750ac70c",
+   "class": "rebar",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/panel": {
+   "points_sha256": "1086d1e2a726ed688c2638bbae28f3028df5ef11d54eaed47544291240992268",
+   "class": "panel",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/soldier": {
+   "points_sha256": "a03a37c156e3ecb760769cd060b9669a4ba607ea5405d0a39dae92b3d37d6a6e",
+   "class": "formwork",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0001/tie": {
+   "points_sha256": "a2e1f353fe11b01a44067e698d7e45424e62398ebd52ec0488d1ae425ae77605",
+   "class": "rebar",
+   "host": 1,
+   "value": 2
+  },
+  "/World/Parts/E0002/bar": {
+   "points_sha256": "0d2f10b7fbe5adb7647b36aa24ab9098eb955c9ab6998f6a5a9e183140a9a1c4",
+   "class": "rebar",
+   "host": 2,
+   "value": 3
+  },
+  "/World/Parts/E0002/kicker": {
+   "points_sha256": "0fdef9980c6d16f8c51ed417c47b37df5e4c5d5622e9930d622696b4eb2b7edf",
+   "class": "kicker",
+   "host": 2,
+   "value": 3
+  }
+ }
+}

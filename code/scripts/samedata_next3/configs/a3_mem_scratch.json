@@ -1,0 +1,6 @@
+{"id": "a3_mem_scratch", "base_arm": "e2e_isaac_scratch", "init": null, "obs": "e2e_mask_mem", "total_steps": 8000000,
+ "seed": 0, "actor_warmup": 0, "checkpoint_every": 250000,
+ "ent_schedule": {"kind": "linear", "start": 0.01, "end": 0.0005, "from_step": 0, "to_step": 6000000},
+ "lr_schedule": {"kind": "exponential", "start": 0.0003, "end": 0.00005, "from_step": 0, "to_step": 8000000},
+ "env": {"revisit_penalty": -0.03, "revisit_cell_m": 0.25},
+ "notes": "memory features (visit counts, last heading, stall clock) from random weights"}

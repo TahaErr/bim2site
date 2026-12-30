@@ -1,0 +1,50 @@
+{
+ "first_site": {
+  "pose_seed": 20261128,
+  "training_seeds": [
+   0,
+   1,
+   2
+  ],
+  "tour_seeds": [
+   0,
+   1,
+   2
+  ],
+  "zero_shot_seed": 20261011,
+  "bootstrap": {
+   "draws": 10000,
+   "seed": 0,
+   "unit": "element",
+   "generator": "numpy default_rng"
+  }
+ },
+ "second_site": {
+  "training_seeds": [
+   0,
+   1,
+   2
+  ],
+  "a_seed_is": "a new balanced draw of crops and a new training seed",
+  "zero_shot_seed": 20261011,
+  "bootstrap": {
+   "draws": 2000,
+   "seed": 0,
+   "unit": "element within its storey"
+  }
+ },
+ "flight": {
+  "training_seed": 0,
+  "random_storeys": {
+   "training": "0 to 999",
+   "test": "1000 to 1049, used in one test session",
+   "validation": "2000 to 2019",
+   "demo": "2000 to 2002"
+  },
+  "bootstrap": {
+   "draws": 2000,
+   "seed": 0,
+   "unit": "scene, or floor plan for the random storeys"
+  }
+ }
+}

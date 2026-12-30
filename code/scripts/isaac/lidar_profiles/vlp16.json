@@ -1,0 +1,52 @@
+{
+ "name": "vlp16",
+ "device": "Velodyne VLP-16",
+ "source": "Velodyne VLP-16 data sheet Rev H (16 channels, +-15 deg, 0.2 deg at 10 Hz, up to 100 m, typical accuracy 3 cm); Clearpath's Jackal accessories (M4 design 8.6 and 11); it turns clockwise seen from above, as the VLP-16 manual's azimuth (zero on +Y, rising toward +X with the firing time) and the velodyne_pointcloud driver give it (the final review of M4)",
+ "scan_type": "rotary",
+ "rotation": "cw",
+ "rate_hz": 10,
+ "h_fov_deg": 360,
+ "h_res_deg": 0.2,
+ "elevations_deg": [
+  -15,
+  1,
+  -13,
+  3,
+  -11,
+  5,
+  -9,
+  7,
+  -7,
+  9,
+  -5,
+  11,
+  -3,
+  13,
+  -1,
+  15
+ ],
+ "range_min_m": 0.9,
+ "range_max_m": 100,
+ "sigma": [
+  [
+   null,
+   0.03
+  ]
+ ],
+ "dropout_cos": 0.08,
+ "mount": {
+  "x": 0.1,
+  "y": 0,
+  "z": 0.75,
+  "yaw_deg": 0,
+  "pitch_deg": 0,
+  "roll_deg": 0
+ },
+ "vehicle": "robot",
+ "assumptions": [
+  "mount",
+  "range_min_m",
+  "sigma",
+  "dropout_cos"
+ ]
+}

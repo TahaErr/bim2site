@@ -1,0 +1,80 @@
+{
+ "name": "os0_32",
+ "device": "Ouster OS0-32 Rev 6.2",
+ "source": "Ouster OS0 Rev 6 data sheet (32 channels over 90 deg, 512 to 2048 columns at 10 or 20 Hz, 0.3 to 50 m, precision 1 to 5 cm by range); Flyability's Elios 3 (M4 design 8.6 and 11); it scans clockwise seen from the top, measurement 0 at the connector at the rear (Ouster's sensor coordinate system, firmware 4.0; the final review of M4)",
+ "scan_type": "rotary",
+ "rotation": "cw",
+ "rate_hz": 10,
+ "h_fov_deg": 360,
+ "h_res_deg": 0.3515625,
+ "elevations_deg": [
+  45.0,
+  42.096774193548384,
+  39.193548387096776,
+  36.29032258064516,
+  33.38709677419355,
+  30.483870967741936,
+  27.580645161290324,
+  24.677419354838708,
+  21.774193548387096,
+  18.870967741935484,
+  15.967741935483872,
+  13.06451612903226,
+  10.161290322580648,
+  7.258064516129032,
+  4.354838709677416,
+  1.4516129032258078,
+  -1.4516129032258078,
+  -4.354838709677416,
+  -7.258064516129032,
+  -10.161290322580648,
+  -13.064516129032256,
+  -15.967741935483872,
+  -18.87096774193548,
+  -21.774193548387103,
+  -24.677419354838705,
+  -27.58064516129032,
+  -30.483870967741936,
+  -33.38709677419355,
+  -36.29032258064517,
+  -39.19354838709677,
+  -42.096774193548384,
+  -45.0
+ ],
+ "range_min_m": 0.3,
+ "range_max_m": 50,
+ "sigma": [
+  [
+   1,
+   0.02
+  ],
+  [
+   10,
+   0.01
+  ],
+  [
+   15,
+   0.015
+  ],
+  [
+   null,
+   0.05
+  ]
+ ],
+ "dropout_cos": 0.08,
+ "mount": {
+  "x": -0.1,
+  "y": 0,
+  "z": 0.12,
+  "yaw_deg": 0,
+  "pitch_deg": 0,
+  "roll_deg": 0
+ },
+ "vehicle": "drone",
+ "assumptions": [
+  "mount",
+  "rate_hz",
+  "h_res_deg",
+  "dropout_cos"
+ ]
+}

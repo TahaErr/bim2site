@@ -1,0 +1,22 @@
+storey,true state,crops,reader,models,wrong (%)
+S2,concrete,190,DINOv2 heads,10,3.5
+S2,concrete,190,V-JEPA 2 heads,10,27.6
+S2,concrete,190,"Qwen2.5-VL-7B, zero-shot",1,33.7
+S2,concrete,190,"Qwen2.5-VL-3B, tuned",1,0.5
+S2,concrete,190,"Qwen3-VL-8B, zero-shot",1,1.1
+S2,concrete,190,"Qwen3-VL-4B, zero-shot",1,0.0
+S2,concrete,190,"Qwen3-VL-4B, tuned",3,2.3
+S3,formwork,157,DINOv2 heads,10,20.2
+S3,formwork,157,V-JEPA 2 heads,10,5.1
+S3,formwork,157,"Qwen2.5-VL-7B, zero-shot",1,1.9
+S3,formwork,157,"Qwen2.5-VL-3B, tuned",1,12.7
+S3,formwork,157,"Qwen3-VL-8B, zero-shot",1,2.5
+S3,formwork,157,"Qwen3-VL-4B, zero-shot",1,0.6
+S3,formwork,157,"Qwen3-VL-4B, tuned",3,1.9
+S3,starter_bars,2,DINOv2 heads,10,90.0
+S3,starter_bars,2,V-JEPA 2 heads,10,90.0
+S3,starter_bars,2,"Qwen2.5-VL-7B, zero-shot",1,100.0
+S3,starter_bars,2,"Qwen2.5-VL-3B, tuned",1,100.0
+S3,starter_bars,2,"Qwen3-VL-8B, zero-shot",1,100.0
+S3,starter_bars,2,"Qwen3-VL-4B, zero-shot",1,100.0
+S3,starter_bars,2,"Qwen3-VL-4B, tuned",3,100.0

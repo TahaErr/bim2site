@@ -1,0 +1,35 @@
+{
+ "source": "scripts/p2_common.py (LORA, TRAIN), scripts/p2_lora.py, scripts/samedata/arm3_vlm.py and r2_qwen3vl.py",
+ "models": {
+  "Qwen/Qwen2.5-VL-3B-Instruct": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "Qwen/Qwen3-VL-4B-Instruct": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+ },
+ "lora": {
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": ".*language_model.*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$"
+ },
+ "training": {
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "schedule": "constant",
+  "weight_decay": 0.0,
+  "batch": 8,
+  "epochs": 3,
+  "steps": 1806
+ },
+ "image_pixels": {
+  "min": 50176,
+  "max": 200704
+ },
+ "vision_tower": "frozen",
+ "prompt": "This photo crop is centred on one reinforced-concrete column or wall on a building site. Is it already cast (bare concrete surface visible, no formwork), still in formwork, or only starter bars (reinforcing bars standing up, no formwork and no concrete yet)? Answer with one word: cast, formwork or bars.",
+ "answers": {
+  "concrete": "cast",
+  "formwork": "formwork",
+  "starter_bars": "bars"
+ },
+ "probabilities": "softmax over the first token of the three answers",
+ "note": "The untuned Qwen3-VL-4B was scored with the same prompt and the same readout."
+}

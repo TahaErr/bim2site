@@ -1,0 +1,1924 @@
+{
+ "tolerance_full": 1e-09,
+ "tolerance_rounded": 0.0005,
+ "values": [
+  {
+   "id": "flights/heldout40/deterministic/learned/coverage",
+   "value": 0.9550925925925927,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_isaac_ft].coverage"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned/path_m",
+   "value": 625.3625,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_isaac_ft].path_m"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned/steps",
+   "value": 2620.3,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_isaac_ft].steps"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned/refused",
+   "value": 118.85,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_isaac_ft].refused"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned/success",
+   "value": 0.9,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_isaac_ft].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned/coverage_sd",
+   "value": 0.16050592583515916,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_isaac_ft].coverage_sd"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned/complete_flights",
+   "value": 36,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "derived: 40 x modes.det.groups[e2e_isaac_ft].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/coverage",
+   "value": 0.20277777777777778,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_mask_long].coverage"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/path_m",
+   "value": 655.03125,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_mask_long].path_m"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/steps",
+   "value": 2620.3,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_mask_long].steps"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/refused",
+   "value": 0.175,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_mask_long].refused"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/success",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_mask_long].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/coverage_sd",
+   "value": 0.09852326674217689,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[e2e_mask_long].coverage_sd"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/complete_flights",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "derived: 40 x modes.det.groups[e2e_mask_long].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/coverage",
+   "value": 0.9708333333333334,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[greedy].coverage"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/path_m",
+   "value": 273.8875,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[greedy].path_m"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/steps",
+   "value": 1153.65,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[greedy].steps"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/refused",
+   "value": 58.1,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[greedy].refused"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/success",
+   "value": 0.8,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[greedy].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/coverage_sd",
+   "value": 0.1390794830277832,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[greedy].coverage_sd"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/complete_flights",
+   "value": 32,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "derived: 40 x modes.det.groups[greedy].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/coverage",
+   "value": 0.9976851851851851,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[hybrid].coverage"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/path_m",
+   "value": 337.41875,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[hybrid].path_m"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/steps",
+   "value": 1370.575,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[hybrid].steps"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/refused",
+   "value": 20.9,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[hybrid].refused"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/success",
+   "value": 0.875,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[hybrid].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/coverage_sd",
+   "value": 0.006202445620898913,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[hybrid].coverage_sd"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/complete_flights",
+   "value": 35,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "derived: 40 x modes.det.groups[hybrid].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[oracle].coverage"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/path_m",
+   "value": 266.5625,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[oracle].path_m"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/steps",
+   "value": 1066.25,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[oracle].steps"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/refused",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[oracle].refused"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[oracle].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/coverage_sd",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.groups[oracle].coverage_sd"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/complete_flights",
+   "value": 40,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "derived: 40 x modes.det.groups[oracle].success"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/coverage/value",
+   "value": -0.015740740740740746,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/coverage/ci_low",
+   "value": -0.061111111111111116,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/coverage/ci_high",
+   "value": 0.015740740740740736,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/columns_viewed/value",
+   "value": -0.85,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/columns_viewed/ci_low",
+   "value": -3.3,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/columns_viewed/ci_high",
+   "value": 0.85,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/path_m/value",
+   "value": 351.475,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/path_m/ci_low",
+   "value": 314.62171875,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/path_m/ci_high",
+   "value": 380.18265625,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/refused/value",
+   "value": 60.75,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/refused/ci_low",
+   "value": -24.50375,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/refused/ci_high",
+   "value": 158.11437499999977,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/success/value",
+   "value": 0.1,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,success]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/success/ci_low",
+   "value": -0.05,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,success]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - greedy/success/ci_high",
+   "value": 0.25,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,greedy,success]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/coverage/value",
+   "value": -0.0425925925925926,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/coverage/ci_low",
+   "value": -0.09490740740740741,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/coverage/ci_high",
+   "value": -0.002777777777777782,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/columns_viewed/value",
+   "value": -2.3,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/columns_viewed/ci_low",
+   "value": -5.125,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/columns_viewed/ci_high",
+   "value": -0.15,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/path_m/value",
+   "value": 287.94375,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/path_m/ci_low",
+   "value": 254.08,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/path_m/ci_high",
+   "value": 314.55093750000003,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/refused/value",
+   "value": 97.95,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/refused/ci_low",
+   "value": 33.1275,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/refused/ci_high",
+   "value": 178.72874999999996,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/success/value",
+   "value": 0.025,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,success]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/success/ci_low",
+   "value": -0.05,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,success]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/learned - hybrid/success/ci_high",
+   "value": 0.1,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[e2e_isaac_ft,hybrid,success]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/coverage/value",
+   "value": 0.02685185185185185,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/coverage/ci_low",
+   "value": -0.00046296296296295675,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/coverage/ci_high",
+   "value": 0.07546296296296295,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,coverage]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/columns_viewed/value",
+   "value": 1.45,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/columns_viewed/ci_low",
+   "value": -0.025,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/columns_viewed/ci_high",
+   "value": 4.075,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/path_m/value",
+   "value": 63.53125,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/path_m/ci_low",
+   "value": 41.93,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/path_m/ci_high",
+   "value": 82.68765625,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,path_m]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/refused/value",
+   "value": -37.2,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/refused/ci_low",
+   "value": -111.33500000000001,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/refused/ci_high",
+   "value": 21.976249999999993,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,refused]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/success/value",
+   "value": 0.075,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,success]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/success/ci_low",
+   "value": -0.1,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,success]"
+  },
+  {
+   "id": "flights/heldout40/deterministic/difference/hybrid - greedy/success/ci_high",
+   "value": 0.225,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.det.comparisons[hybrid,greedy,success]"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned/coverage",
+   "value": 0.9986111111111111,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_isaac_ft].coverage"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned/path_m",
+   "value": 647.24375,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_isaac_ft].path_m"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned/steps",
+   "value": 2620.3,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_isaac_ft].steps"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned/refused",
+   "value": 31.325,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_isaac_ft].refused"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned/success",
+   "value": 0.975,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_isaac_ft].success"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned/coverage_sd",
+   "value": 0.008784104611578835,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_isaac_ft].coverage_sd"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned/complete_flights",
+   "value": 39,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "derived: 40 x modes.samp.groups[e2e_isaac_ft].success"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned_before_isaac/coverage",
+   "value": 0.25555555555555554,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_mask_long].coverage"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned_before_isaac/path_m",
+   "value": 654.69375,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_mask_long].path_m"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned_before_isaac/steps",
+   "value": 2620.3,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_mask_long].steps"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned_before_isaac/refused",
+   "value": 1.525,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_mask_long].refused"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned_before_isaac/success",
+   "value": 0.0,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_mask_long].success"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned_before_isaac/coverage_sd",
+   "value": 0.15266154316767824,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[e2e_mask_long].coverage_sd"
+  },
+  {
+   "id": "flights/heldout40/sampled/learned_before_isaac/complete_flights",
+   "value": 0,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "derived: 40 x modes.samp.groups[e2e_mask_long].success"
+  },
+  {
+   "id": "flights/heldout40/sampled/hybrid/coverage",
+   "value": 0.9939814814814814,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[hybrid].coverage"
+  },
+  {
+   "id": "flights/heldout40/sampled/hybrid/path_m",
+   "value": 483.43125,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[hybrid].path_m"
+  },
+  {
+   "id": "flights/heldout40/sampled/hybrid/steps",
+   "value": 1971.225,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[hybrid].steps"
+  },
+  {
+   "id": "flights/heldout40/sampled/hybrid/refused",
+   "value": 37.5,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[hybrid].refused"
+  },
+  {
+   "id": "flights/heldout40/sampled/hybrid/success",
+   "value": 0.75,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[hybrid].success"
+  },
+  {
+   "id": "flights/heldout40/sampled/hybrid/coverage_sd",
+   "value": 0.01351588390984115,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.groups[hybrid].coverage_sd"
+  },
+  {
+   "id": "flights/heldout40/sampled/hybrid/complete_flights",
+   "value": 30,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "derived: 40 x modes.samp.groups[hybrid].success"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/coverage/value",
+   "value": 0.0046296296296296224,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,coverage]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/coverage/ci_low",
+   "value": -0.0004629629629629678,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,coverage]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/coverage/ci_high",
+   "value": 0.009722222222222215,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,coverage]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/columns_viewed/value",
+   "value": 0.25,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/columns_viewed/ci_low",
+   "value": -0.025,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/columns_viewed/ci_high",
+   "value": 0.525,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,columns_viewed]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/path_m/value",
+   "value": 163.8125,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,path_m]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/path_m/ci_low",
+   "value": 142.23015625,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,path_m]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/path_m/ci_high",
+   "value": 183.85171874999997,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,path_m]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/refused/value",
+   "value": -6.175,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,refused]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/refused/ci_low",
+   "value": -41.461875,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,refused]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/refused/ci_high",
+   "value": 24.252499999999987,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,refused]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/success/value",
+   "value": 0.225,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,success]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/success/ci_low",
+   "value": 0.075,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,success]"
+  },
+  {
+   "id": "flights/heldout40/sampled/difference/learned - hybrid/success/ci_high",
+   "value": 0.375,
+   "stored": "full",
+   "source": "work/out/samedata/drone/isaac/heldout/score.json",
+   "key": "modes.samp.comparisons[e2e_isaac_ft,hybrid,success]"
+  },
+  {
+   "id": "flights/random150/learned/low/coverage",
+   "value": 0.9578888888888889,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.low.coverage"
+  },
+  {
+   "id": "flights/random150/learned/low/path_m",
+   "value": 315.01,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.low.path_m"
+  },
+  {
+   "id": "flights/random150/learned/low/success",
+   "value": 0.9,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.low.success"
+  },
+  {
+   "id": "flights/random150/learned/mid/coverage",
+   "value": 0.9544761904761905,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.mid.coverage"
+  },
+  {
+   "id": "flights/random150/learned/mid/path_m",
+   "value": 355.055,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.mid.path_m"
+  },
+  {
+   "id": "flights/random150/learned/mid/success",
+   "value": 0.82,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.mid.success"
+  },
+  {
+   "id": "flights/random150/learned/high/coverage",
+   "value": 0.783925925925926,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.high.coverage"
+  },
+  {
+   "id": "flights/random150/learned/high/path_m",
+   "value": 447.665,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.high.path_m"
+  },
+  {
+   "id": "flights/random150/learned/high/success",
+   "value": 0.46,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.high.success"
+  },
+  {
+   "id": "flights/random150/learned/pooled/coverage",
+   "value": 0.8987636684303351,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.pooled.coverage"
+  },
+  {
+   "id": "flights/random150/learned/pooled/path_m",
+   "value": 372.57666666666665,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.pooled.path_m"
+  },
+  {
+   "id": "flights/random150/learned/pooled/success",
+   "value": 0.7266666666666667,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.selected.pooled.success"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/low/coverage",
+   "value": 0.6423984126984127,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.low.coverage"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/low/path_m",
+   "value": 452.125,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.low.path_m"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/low/success",
+   "value": 0.2,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.low.success"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/mid/coverage",
+   "value": 0.4811660052910053,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.mid.coverage"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/mid/path_m",
+   "value": 463.195,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.mid.path_m"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/mid/success",
+   "value": 0.08,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.mid.success"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/high/coverage",
+   "value": 0.14902870370370372,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.high.coverage"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/high/path_m",
+   "value": 499.7,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.high.path_m"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/high/success",
+   "value": 0.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.high.success"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/pooled/coverage",
+   "value": 0.4241977072310406,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.pooled.coverage"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/pooled/path_m",
+   "value": 471.67333333333335,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.pooled.path_m"
+  },
+  {
+   "id": "flights/random150/learned_rules_off/pooled/success",
+   "value": 0.09333333333333334,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.ablation_plain.pooled.success"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/low/coverage",
+   "value": 0.6454801587301588,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.low.coverage"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/low/path_m",
+   "value": 446.845,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.low.path_m"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/low/success",
+   "value": 0.18,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.low.success"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/mid/coverage",
+   "value": 0.508659126984127,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.mid.coverage"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/mid/path_m",
+   "value": 472.3,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.mid.path_m"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/mid/success",
+   "value": 0.02,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.mid.success"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/high/coverage",
+   "value": 0.1295556878306878,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.high.coverage"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/high/path_m",
+   "value": 499.7,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.high.path_m"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/high/success",
+   "value": 0.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.high.success"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/pooled/coverage",
+   "value": 0.42789832451499116,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.pooled.coverage"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/pooled/path_m",
+   "value": 472.9483333333333,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.pooled.path_m"
+  },
+  {
+   "id": "flights/random150/learned_before_rules/pooled/success",
+   "value": 0.06666666666666667,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.prerule_a3.pooled.success"
+  },
+  {
+   "id": "flights/random150/greedy/low/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.low.coverage"
+  },
+  {
+   "id": "flights/random150/greedy/low/path_m",
+   "value": 166.35,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.low.path_m"
+  },
+  {
+   "id": "flights/random150/greedy/low/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.low.success"
+  },
+  {
+   "id": "flights/random150/greedy/mid/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.mid.coverage"
+  },
+  {
+   "id": "flights/random150/greedy/mid/path_m",
+   "value": 172.31,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.mid.path_m"
+  },
+  {
+   "id": "flights/random150/greedy/mid/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.mid.success"
+  },
+  {
+   "id": "flights/random150/greedy/high/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.high.coverage"
+  },
+  {
+   "id": "flights/random150/greedy/high/path_m",
+   "value": 197.215,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.high.path_m"
+  },
+  {
+   "id": "flights/random150/greedy/high/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.high.success"
+  },
+  {
+   "id": "flights/random150/greedy/pooled/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.pooled.coverage"
+  },
+  {
+   "id": "flights/random150/greedy/pooled/path_m",
+   "value": 178.625,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.pooled.path_m"
+  },
+  {
+   "id": "flights/random150/greedy/pooled/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.greedy.pooled.success"
+  },
+  {
+   "id": "flights/random150/hybrid/low/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.low.coverage"
+  },
+  {
+   "id": "flights/random150/hybrid/low/path_m",
+   "value": 221.09,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.low.path_m"
+  },
+  {
+   "id": "flights/random150/hybrid/low/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.low.success"
+  },
+  {
+   "id": "flights/random150/hybrid/mid/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.mid.coverage"
+  },
+  {
+   "id": "flights/random150/hybrid/mid/path_m",
+   "value": 227.49,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.mid.path_m"
+  },
+  {
+   "id": "flights/random150/hybrid/mid/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.mid.success"
+  },
+  {
+   "id": "flights/random150/hybrid/high/coverage",
+   "value": 0.9987222222222222,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.high.coverage"
+  },
+  {
+   "id": "flights/random150/hybrid/high/path_m",
+   "value": 263.82,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.high.path_m"
+  },
+  {
+   "id": "flights/random150/hybrid/high/success",
+   "value": 0.96,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.high.success"
+  },
+  {
+   "id": "flights/random150/hybrid/pooled/coverage",
+   "value": 0.9995740740740742,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.pooled.coverage"
+  },
+  {
+   "id": "flights/random150/hybrid/pooled/path_m",
+   "value": 237.46666666666667,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.pooled.path_m"
+  },
+  {
+   "id": "flights/random150/hybrid/pooled/success",
+   "value": 0.9866666666666667,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.hybrid.pooled.success"
+  },
+  {
+   "id": "flights/random150/oracle/low/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.low.coverage"
+  },
+  {
+   "id": "flights/random150/oracle/low/path_m",
+   "value": 157.495,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.low.path_m"
+  },
+  {
+   "id": "flights/random150/oracle/low/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.low.success"
+  },
+  {
+   "id": "flights/random150/oracle/mid/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.mid.coverage"
+  },
+  {
+   "id": "flights/random150/oracle/mid/path_m",
+   "value": 160.925,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.mid.path_m"
+  },
+  {
+   "id": "flights/random150/oracle/mid/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.mid.success"
+  },
+  {
+   "id": "flights/random150/oracle/high/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.high.coverage"
+  },
+  {
+   "id": "flights/random150/oracle/high/path_m",
+   "value": 182.03,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.high.path_m"
+  },
+  {
+   "id": "flights/random150/oracle/high/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.high.success"
+  },
+  {
+   "id": "flights/random150/oracle/pooled/coverage",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.pooled.coverage"
+  },
+  {
+   "id": "flights/random150/oracle/pooled/path_m",
+   "value": 166.81666666666666,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.pooled.path_m"
+  },
+  {
+   "id": "flights/random150/oracle/pooled/success",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.oracle.pooled.success"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/low/coverage",
+   "value": 0.6579769841269841,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.low.coverage"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/low/path_m",
+   "value": 455.375,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.low.path_m"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/low/success",
+   "value": 0.2,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.low.success"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/mid/coverage",
+   "value": 0.5350657407407408,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.mid.coverage"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/mid/path_m",
+   "value": 456.07,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.mid.path_m"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/mid/success",
+   "value": 0.12,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.mid.success"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/high/coverage",
+   "value": 0.11320132275132273,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.high.coverage"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/high/path_m",
+   "value": 499.7,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.high.path_m"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/high/success",
+   "value": 0.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.high.success"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/pooled/coverage",
+   "value": 0.4354146825396826,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.pooled.coverage"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/pooled/path_m",
+   "value": 470.38166666666666,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.pooled.path_m"
+  },
+  {
+   "id": "flights/random150/learned_before_isaac/pooled/success",
+   "value": 0.10666666666666667,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "det.e2e_mask_long.pooled.success"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/low/value",
+   "value": -0.04211111111111111,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/low/ci_low",
+   "value": -0.08911111111111111,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/low/ci_high",
+   "value": -0.005325000000000044,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/mid/value",
+   "value": -0.04552380952380953,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/mid/ci_low",
+   "value": -0.08617261904761905,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/mid/ci_high",
+   "value": -0.015995833333333355,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/high/value",
+   "value": -0.21607407407407409,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/high/ci_low",
+   "value": -0.30226752645502647,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/high/ci_high",
+   "value": -0.13399140211640218,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/pooled/value",
+   "value": -0.1012363315696649,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/pooled/ci_low",
+   "value": -0.138368253968254,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150/difference/learned - greedy/pooled/ci_high",
+   "value": -0.06775989858906527,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,greedy,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/low/value",
+   "value": 0.3154904761904762,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/low/ci_low",
+   "value": 0.234871626984127,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/low/ci_high",
+   "value": 0.40148107142857137,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/mid/value",
+   "value": 0.4733101851851852,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/mid/ci_low",
+   "value": 0.38477175925925927,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/mid/ci_high",
+   "value": 0.5624903273809523,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/high/value",
+   "value": 0.6348972222222222,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/high/ci_low",
+   "value": 0.5475956150793652,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/high/ci_high",
+   "value": 0.7224314484126984,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/pooled/value",
+   "value": 0.47456596119929456,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/pooled/ci_low",
+   "value": 0.4296081878306878,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_rules_off/pooled/ci_high",
+   "value": 0.5212934082892415,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,ablation_plain,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/low/value",
+   "value": 0.31240873015873016,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/low/ci_low",
+   "value": 0.23671428571428568,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/low/ci_high",
+   "value": 0.3952142857142858,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,low]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/mid/value",
+   "value": 0.4458170634920635,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/mid/ci_low",
+   "value": 0.36270512896825396,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/mid/ci_high",
+   "value": 0.5284851388888889,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,mid]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/high/value",
+   "value": 0.6543702380952381,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/high/ci_low",
+   "value": 0.5614673908730159,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/high/ci_high",
+   "value": 0.7418171527777777,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,high]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/pooled/value",
+   "value": 0.47086534391534407,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/pooled/ci_low",
+   "value": 0.42406216931216933,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150/difference/learned - learned_before_rules/pooled/ci_high",
+   "value": 0.5188704894179893,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "comparisons[selected,prerule_a3,coverage,pooled]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/low/coverage_action_seed0",
+   "value": 0.9991666666666668,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.low.coverage.per_seed[0]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/low/coverage_action_seed1",
+   "value": 1.0,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.low.coverage.per_seed[1]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/low/coverage_action_seed2",
+   "value": 0.9969444444444444,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.low.coverage.per_seed[2]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/low/coverage_sd",
+   "value": 0.0015795113064104008,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.low.coverage.sd"
+  },
+  {
+   "id": "flights/random150_sampled/learned/low/coverage",
+   "value": 0.9987037037037038,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.low.coverage.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/low/path_m",
+   "value": 278.8616666666666,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.low.path_m.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/low/success",
+   "value": 0.98,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.low.success.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/mid/coverage_action_seed0",
+   "value": 0.9977142857142858,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.mid.coverage.per_seed[0]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/mid/coverage_action_seed1",
+   "value": 0.9894444444444445,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.mid.coverage.per_seed[1]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/mid/coverage_action_seed2",
+   "value": 0.9991666666666668,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.mid.coverage.per_seed[2]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/mid/coverage_sd",
+   "value": 0.005244382550206821,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.mid.coverage.sd"
+  },
+  {
+   "id": "flights/random150_sampled/learned/mid/coverage",
+   "value": 0.9954417989417991,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.mid.coverage.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/mid/path_m",
+   "value": 305.5216666666667,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.mid.path_m.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/mid/success",
+   "value": 0.96,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.mid.success.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/high/coverage_action_seed0",
+   "value": 0.937206349206349,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.high.coverage.per_seed[0]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/high/coverage_action_seed1",
+   "value": 0.9398571428571428,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.high.coverage.per_seed[1]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/high/coverage_action_seed2",
+   "value": 0.8958650793650793,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.high.coverage.per_seed[2]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/high/coverage_sd",
+   "value": 0.02466924181160795,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.high.coverage.sd"
+  },
+  {
+   "id": "flights/random150_sampled/learned/high/coverage",
+   "value": 0.9243095238095238,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.high.coverage.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/high/path_m",
+   "value": 439.6816666666667,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.high.path_m.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/high/success",
+   "value": 0.7399999999999999,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.high.success.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/pooled/coverage_action_seed0",
+   "value": 0.9780291005291006,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.pooled.coverage.per_seed[0]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/pooled/coverage_action_seed1",
+   "value": 0.9764338624338624,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.pooled.coverage.per_seed[1]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/pooled/coverage_action_seed2",
+   "value": 0.9639920634920636,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.pooled.coverage.per_seed[2]"
+  },
+  {
+   "id": "flights/random150_sampled/learned/pooled/coverage_sd",
+   "value": 0.007685284144256878,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.pooled.coverage.sd"
+  },
+  {
+   "id": "flights/random150_sampled/learned/pooled/coverage",
+   "value": 0.9728183421516755,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.pooled.coverage.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/pooled/path_m",
+   "value": 341.355,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.pooled.path_m.mean"
+  },
+  {
+   "id": "flights/random150_sampled/learned/pooled/success",
+   "value": 0.8933333333333334,
+   "stored": "full",
+   "source": "random_storey_test/results.json",
+   "key": "sampled.selected.levels.pooled.success.mean"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned/coverage_ci_low",
+   "value": 0.8977,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.e2e_isaac_ft (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned/coverage_ci_high",
+   "value": 0.9954,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.e2e_isaac_ft (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/coverage_ci_low",
+   "value": 0.9204,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.greedy (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/greedy/coverage_ci_high",
+   "value": 0.9977,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.greedy (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/coverage_ci_low",
+   "value": 0.9958,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.hybrid (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/hybrid/coverage_ci_high",
+   "value": 0.9995,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.hybrid (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/coverage_ci_low",
+   "value": 1.0,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.oracle (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/oracle/coverage_ci_high",
+   "value": 1.0,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.oracle (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/coverage_ci_low",
+   "value": 0.1759,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.e2e_mask_long (derived 28 Dec, scenes sorted by key)"
+  },
+  {
+   "id": "flights/heldout40/deterministic/learned_before_isaac/coverage_ci_high",
+   "value": 0.2347,
+   "stored": "rounded",
+   "source": "report_figures/figure_data.json",
+   "key": "figures.rl_heldout_v6.policies.e2e_mask_long (derived 28 Dec, scenes sorted by key)"
+  }
+ ]
+}

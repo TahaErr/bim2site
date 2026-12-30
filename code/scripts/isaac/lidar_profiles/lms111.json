@@ -1,0 +1,36 @@
+{
+ "name": "lms111",
+ "device": "SICK LMS111-10100",
+ "source": "SICK LMS111-10100 data sheet (270 deg, 0.25 deg at 25 Hz, 0.5 to 20 m, systematic error 30 mm, statistical error 12 mm); Clearpath's Jackal description (M4 design 8.6 and 11); its mirror sweeps counter-clockwise seen from above, from -135 to +135 deg, as SICK's sick_scan_xd driver and its documentation give it; the LMS1xx manuals do not name the direction (the final review of M4)",
+ "scan_type": "rotary",
+ "rotation": "ccw",
+ "rate_hz": 25,
+ "h_fov_deg": 270,
+ "h_res_deg": 0.25,
+ "elevations_deg": [
+  0
+ ],
+ "range_min_m": 0.5,
+ "range_max_m": 20,
+ "sigma": [
+  [
+   null,
+   0.012
+  ]
+ ],
+ "dropout_cos": 0.08,
+ "mount": {
+  "x": 0.3,
+  "y": 0,
+  "z": 0.25,
+  "yaw_deg": 0,
+  "pitch_deg": 0,
+  "roll_deg": 0
+ },
+ "vehicle": "robot",
+ "assumptions": [
+  "mount",
+  "dropout_cos",
+  "rotation"
+ ]
+}

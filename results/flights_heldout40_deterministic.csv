@@ -1,0 +1,6 @@
+policy,coverage,95 % low,95 % high,complete flights,path (m),refused steps per flight
+learned,0.955,0.898,0.995,36 of 40,625.4,118.8
+greedy,0.971,0.920,0.998,32 of 40,273.9,58.1
+hybrid,0.998,0.996,1.000,35 of 40,337.4,20.9
+oracle,1.000,1.000,1.000,40 of 40,266.6,0.0
+learned_before_isaac,0.203,0.176,0.235,0 of 40,655.0,0.2

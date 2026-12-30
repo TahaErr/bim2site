@@ -1,0 +1,47 @@
+{
+ "name": "ugv_3d",
+ "device": "Kara aracı 3B LiDAR (16 kanal)",
+ "source": "lidar.js LIDAR_PRESETS and beamGeometry (scripts/cmp728/sim3d/web, frozen), the browser's own preset; counter-clockwise, the project's convention for the presets, which lidar.js casts from one pose per sweep",
+ "scan_type": "rotary",
+ "rotation": "ccw",
+ "rate_hz": 10,
+ "h_fov_deg": 360,
+ "h_res_deg": 0.4,
+ "elevations_deg": [
+  -15.0,
+  -13.0,
+  -11.0,
+  -9.0,
+  -7.0,
+  -5.0,
+  -3.0,
+  -1.0,
+  1.0,
+  3.0,
+  5.0,
+  7.0,
+  9.0,
+  11.0,
+  13.0,
+  15.0
+ ],
+ "range_min_m": 0.3,
+ "range_max_m": 60,
+ "sigma": [
+  [
+   null,
+   0.015
+  ]
+ ],
+ "dropout_cos": 0.08,
+ "mount": {
+  "x": 0.1,
+  "y": 0,
+  "z": 0.75,
+  "yaw_deg": 0,
+  "pitch_deg": 0,
+  "roll_deg": 0
+ },
+ "vehicle": "robot",
+ "assumptions": []
+}

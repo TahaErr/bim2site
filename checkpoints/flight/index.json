@@ -1,0 +1,21 @@
+{
+ "about": "Clean copies of two Stable-Baselines3 PPO files. policy.pth (the weights), policy.optimizer.pth and the settings are the original ones. The stored training state was removed: the last observations, the episode buffer and the learning-rate function, which held a personal path. The learning rate is stored as the constant value at the checkpoint, so a continued training run would not follow the original schedule.",
+ "learned_policy.zip": {
+  "what": "the selected flight policy, checkpoint 500,000 of the last training stage",
+  "original_sha256": "39e37b01ec0a3303515fa546e13b389482ca9c861de92022b761efcaa069e2e3",
+  "sha256": "e319740b1b17b841522fec6456fa6e44934ede6d01cc6c26d9c95c82d9bddcf3",
+  "policy_pth_sha256": "69306eab6b86c93c1a701d773069e47bc4432baa7d8c0bb655d78d9a520cb423",
+  "learning_rate_at_checkpoint": 0.00016819607039993449,
+  "num_timesteps_in_file": 500000,
+  "parameters": 712697
+ },
+ "hybrid_selector.zip": {
+  "what": "the network of the hybrid planner that chooses the next target",
+  "original_sha256": "17e36d354ed13a95c49374d6f61444cb175432969c20abe305c84a9a86a10a87",
+  "sha256": "aec97a1709839bb987efa529740467b69b77da5ad8c8aec52c6127856e2b89cb",
+  "policy_pth_sha256": "ce5d775126ce39f01f0167e64d6aafa0ec52fd0275e3e7691769a240a1022eac",
+  "learning_rate_at_checkpoint": 0.0003,
+  "num_timesteps_in_file": 20480,
+  "parameters": 25937
+ }
+}

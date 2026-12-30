@@ -1,0 +1,6 @@
+condition,formwork,concrete
+plain,0.530,0.322
+appearance,0.675,0.860
+clutter,0.573,0.544
+vlm_qwen25vl7b,0.974,0.643
+constant_concrete,0.000,1.000

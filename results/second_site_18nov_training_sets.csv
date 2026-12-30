@@ -1,0 +1,31 @@
+reader,training set,accuracy,seed SD,seeds
+dinov2_head,sim25d,0.729,0.047,0.782 0.693 0.711
+dinov2_head,sim25d_nosite,0.803,0.117,0.937 0.719 0.754
+dinov2_head,browser,0.600,0.178,0.716 0.688 0.395
+dinov2_head,browser_nosite,0.567,0.370,0.891 0.648 0.163
+dinov2_head,isaac_varied,0.908,0.060,0.946 0.940 0.840
+dinov2_head,isaac_varied_nosite,0.892,0.070,0.954 0.905 0.817
+dinov2_head,isaac_single,0.849,0.075,0.762 0.897 0.888
+dinov2_head,isaac_single_nosite,0.861,0.022,0.842 0.854 0.885
+dinov2_head,isaac_even,0.968,0.027,0.977 0.989 0.937
+dinov2_head,isaac_even_nosite,0.934,0.077,0.977 0.980 0.845
+vjepa2_head,sim25d,0.623,0.145,0.762 0.633 0.473
+vjepa2_head,sim25d_nosite,0.541,0.055,0.559 0.585 0.479
+vjepa2_head,browser,0.848,0.065,0.883 0.888 0.774
+vjepa2_head,browser_nosite,0.768,0.036,0.808 0.756 0.739
+vjepa2_head,isaac_varied,0.877,0.032,0.905 0.883 0.842
+vjepa2_head,isaac_varied_nosite,0.796,0.020,0.799 0.814 0.774
+vjepa2_head,isaac_single,0.794,0.073,0.877 0.762 0.742
+vjepa2_head,isaac_single_nosite,0.726,0.081,0.794 0.748 0.636
+vjepa2_head,isaac_even,0.804,0.072,0.814 0.871 0.728
+vjepa2_head,isaac_even_nosite,0.726,0.072,0.797 0.728 0.653
+qwen25vl3b_tuned,sim25d,0.679,,0.679
+qwen25vl3b_tuned,sim25d_nosite,0.926,,0.926
+qwen25vl3b_tuned,browser,0.977,,0.977
+qwen25vl3b_tuned,browser_nosite,0.951,,0.951
+qwen25vl3b_tuned,isaac_varied,0.912,0.050,0.963 0.911 0.862
+qwen25vl3b_tuned,isaac_varied_nosite,0.888,,0.888
+qwen25vl3b_tuned,isaac_single,0.991,,0.991
+qwen25vl3b_tuned,isaac_single_nosite,0.946,,0.946
+qwen25vl3b_tuned,isaac_even,0.991,,0.991
+qwen25vl3b_tuned,isaac_even_nosite,0.957,,0.957

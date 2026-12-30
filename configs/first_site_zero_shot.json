@@ -1,0 +1,32 @@
+{
+ "source": "scripts/cmp728/vlm_baseline.py",
+ "model": "qwen2.5vl:7b",
+ "server": "Ollama 0.40.16",
+ "model_digest_start": "5ced39dfa4ba",
+ "prompt": "This image is a crop from a photo taken on a reinforced-concrete building construction site. The structural element in the centre of the crop is a column or a short concrete wall. What is its construction state?\n- starter_bars: only steel reinforcing bars stick up from the floor; there is no concrete column and no formwork yet.\n- formwork: the element is enclosed in formwork panels (plywood, timber or steel), so its concrete surface is not visible.\n- concrete: the formwork has been removed and the bare cast concrete surface of the element is visible.\nAnswer with JSON: {\"state\": \"starter_bars\" | \"formwork\" | \"concrete\"}.",
+ "prompt_sha256": "6d5058f5efaabeed9327b7fb3924a88f46c57f94d5c9d3c51c757f7d308e8aea",
+ "answer_schema": {
+  "type": "object",
+  "properties": {
+   "state": {
+    "type": "string",
+    "enum": [
+     "starter_bars",
+     "formwork",
+     "concrete"
+    ]
+   }
+  },
+  "required": [
+   "state"
+  ]
+ },
+ "options": {
+  "temperature": 0.0,
+  "seed": 20261011,
+  "num_ctx": 8192,
+  "num_predict": 64
+ },
+ "retries_for_an_unreadable_answer": 3,
+ "note": "The prompt was fixed before any real crop was shown to the model. One run, no unreadable answer."
+}

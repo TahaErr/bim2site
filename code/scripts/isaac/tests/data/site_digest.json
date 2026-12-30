@@ -1,0 +1,2402 @@
+{
+ "site/carryover": {
+  "/World/Site/Added/barrier/Item_00043/barrier_red_v2": {
+   "points_sha256": "9e98f67362537df9430637eae4a559cb86401e3e44f817271c2099feabc440ba",
+   "class": "material",
+   "host": 43,
+   "kind": "barrier",
+   "value": 44
+  },
+  "/World/Site/Added/barrier/Item_00043/barrier_white_v2": {
+   "points_sha256": "4ccde53507820463c102ddeea7821ba158d891aec6314bae9e9bd83b31dab25d",
+   "class": "material",
+   "host": 43,
+   "kind": "barrier",
+   "value": 44
+  },
+  "/World/Site/Added/barrier/Item_00051/barrier_red_v1": {
+   "points_sha256": "be343d2a463fca549b0f5dbba44318eb03ac307003dc752538272323b6db325b",
+   "class": "material",
+   "host": 51,
+   "kind": "barrier",
+   "value": 52
+  },
+  "/World/Site/Added/barrier/Item_00051/barrier_white_v1": {
+   "points_sha256": "1d5baa8d6f39606aaa88c6eda2d1426d12a9c2e4f284d0a6d6abe80b7fc1b27e",
+   "class": "material",
+   "host": 51,
+   "kind": "barrier",
+   "value": 52
+  },
+  "/World/Site/Added/cone/Item_00044/cone_orange_v2": {
+   "points_sha256": "20e00a457f95bd88a4d3dbec9210119bd874d3b3f630a50a429ff9ff9c73b2a0",
+   "class": "material",
+   "host": 44,
+   "kind": "cone",
+   "value": 45
+  },
+  "/World/Site/Added/cone/Item_00044/plastic_black_v2": {
+   "points_sha256": "a3d3b782db8492cb944680ada983188d6a9d59aa367629fbedb845be2ad44e81",
+   "class": "material",
+   "host": 44,
+   "kind": "cone",
+   "value": 45
+  },
+  "/World/Site/Added/cone/Item_00044/retro_white_v2": {
+   "points_sha256": "05a438c39cbc8dc55af1203d09e9ea83ac5d954ccdd5b3084539caa9f3bad5fb",
+   "class": "material",
+   "host": 44,
+   "kind": "cone",
+   "value": 45
+  },
+  "/World/Site/Added/cone/Item_00052/cone_orange_v1": {
+   "points_sha256": "acf21991d07b35c39eb221afd861aaaa1a784c7c61196fe3f242986b38aa07b8",
+   "class": "material",
+   "host": 52,
+   "kind": "cone",
+   "value": 53
+  },
+  "/World/Site/Added/cone/Item_00052/plastic_black_v1": {
+   "points_sha256": "be3e6f0dcc16a354b85ceb4d6d8aa19e26d146a2479073a160a7d4098062e66e",
+   "class": "material",
+   "host": 52,
+   "kind": "cone",
+   "value": 53
+  },
+  "/World/Site/Added/cone/Item_00052/retro_white_v1": {
+   "points_sha256": "e6f58392e1fd3dd82f1f26757cc45ccbf262b0fb2093eb1421e1a56e47fccfa7",
+   "class": "material",
+   "host": 52,
+   "kind": "cone",
+   "value": 53
+  },
+  "/World/Site/Added/ladder/Item_00050/aluminium_v1": {
+   "points_sha256": "a7d75006d14da2f8ed38c2aed2a1539b438525c6f43a4e50b8fcd6d9615f4fbf",
+   "class": "material",
+   "host": 50,
+   "kind": "ladder",
+   "value": 51
+  },
+  "/World/Site/Added/litter/Item_00045/bag_kraft_v0": {
+   "points_sha256": "99054c28daecf8c5a4b638d3c241ed561e16919794d33acbdc4437a196f26eff",
+   "class": "material",
+   "host": 45,
+   "kind": "litter",
+   "value": 46
+  },
+  "/World/Site/Added/litter/Item_00045/paper_white_v0": {
+   "points_sha256": "6e46aadadd48f64e606efaea7d0f63a41fac2b4ce2bec5eb64df09b459535853",
+   "class": "material",
+   "host": 45,
+   "kind": "litter",
+   "value": 46
+  },
+  "/World/Site/Added/litter/Item_00045/plastic_black_v0": {
+   "points_sha256": "ea2212a2f2fa4cff4bf463de9970a5a1f2217fa53cca6bb97d97f324c9720348",
+   "class": "material",
+   "host": 45,
+   "kind": "litter",
+   "value": 46
+  },
+  "/World/Site/Added/litter/Item_00046/paper_white_v2": {
+   "points_sha256": "9207ff82d5bdd94e718d4135aace223f1eff7ab7d26fd0a8b458d1f58884a5ac",
+   "class": "material",
+   "host": 46,
+   "kind": "litter",
+   "value": 47
+  },
+  "/World/Site/Added/litter/Item_00047/paper_white_v0": {
+   "points_sha256": "58ca30000fdb9270cb0fb444a457d914b9a0ab35dc876befd0aeeab7048ca62b",
+   "class": "material",
+   "host": 47,
+   "kind": "litter",
+   "value": 48
+  },
+  "/World/Site/Added/litter/Item_00047/pet_bottle_v0": {
+   "points_sha256": "193e273eb7c1d2edf71052cfa9f7a1705f5a52e89124e0b1996913ccf4c88e90",
+   "class": "material",
+   "host": 47,
+   "kind": "litter",
+   "value": 48
+  },
+  "/World/Site/Added/litter/Item_00047/rebar_v0": {
+   "points_sha256": "6846ff789af5edc61a7caeda3f3c8c2332b890d9b641fe3a091e3a41207d4b98",
+   "class": "material",
+   "host": 47,
+   "kind": "litter",
+   "value": 48
+  },
+  "/World/Site/Added/litter/Item_00047/timber_v0": {
+   "points_sha256": "11e03b94cc2bea2b972dea76d3b2a06ee4bc75454d63aaafb51f796afdd2d403",
+   "class": "material",
+   "host": 47,
+   "kind": "litter",
+   "value": 48
+  },
+  "/World/Site/Added/litter/Item_00048/aluminium_v0": {
+   "points_sha256": "e979c65126f61f4d58b2610adbb5e057233e65e31925c1941ef99de90060d4eb",
+   "class": "material",
+   "host": 48,
+   "kind": "litter",
+   "value": 49
+  },
+  "/World/Site/Added/litter/Item_00048/plastic_black_v0": {
+   "points_sha256": "72f0784f5eb4dbd5f42f72d15b39feebb03c3025cab92c7b0bac62c9f51c5981",
+   "class": "material",
+   "host": 48,
+   "kind": "litter",
+   "value": 49
+  },
+  "/World/Site/Added/litter/Item_00048/plastic_orange_v0": {
+   "points_sha256": "4a2e9e4b86356366108dec833d6cc3e1e74a693924c1fe2700d424f0bdc2e2c1",
+   "class": "material",
+   "host": 48,
+   "kind": "litter",
+   "value": 49
+  },
+  "/World/Site/Added/litter/Item_00048/timber_v0": {
+   "points_sha256": "459f2082b7bab181d9998d53944d7bd07b5b35a62df778cd71b7173b3ca0eb5a",
+   "class": "material",
+   "host": 48,
+   "kind": "litter",
+   "value": 49
+  },
+  "/World/Site/Added/litter/Item_00049/aluminium_v1": {
+   "points_sha256": "acf521392e5136fbc0fe23df21bab106584426ee8e731229a9777624cd6c3a16",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/bag_kraft_v1": {
+   "points_sha256": "ad6c2ceb65fbc17d8e9e24935ed929cb0c403c84fa4bd94447797752fccd74f6",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/paper_white_v1": {
+   "points_sha256": "6e6e9847131a8e76c919b9cf003e20b0f1fe619b485d92486b0bdaf5eb5264b4",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/pet_bottle_v1": {
+   "points_sha256": "8dbceeb3862839b3d098fa9b6be2103781a66dae91b9619a1d356af60a99e51e",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/plastic_orange_v1": {
+   "points_sha256": "1c6f77f694227ae2adbe035b45e315d973796a0b901a9befea9b7ca4b0849114",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/rebar_v1": {
+   "points_sha256": "e72da396e4ec6f57a7dd39a06de8ed454998ef6773dab0c607a642f02e2af085",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/timber_v1": {
+   "points_sha256": "4e56e257cc3a97ef69e223f7c5adc71d75dc1fadfca294131e1434ff6f8f8a86",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00053/paper_white_v2": {
+   "points_sha256": "1dc2b9eb58f5b1e26457163b3e23d3b31f4a50332e1aabec6d2f092ebfb7da44",
+   "class": "material",
+   "host": 53,
+   "kind": "litter",
+   "value": 54
+  },
+  "/World/Site/Added/litter/Item_00053/pet_bottle_v2": {
+   "points_sha256": "0d585f4bf06385e8e8ec13347cebd9ba8e8c23afd3f94878091234c10dd77178",
+   "class": "material",
+   "host": 53,
+   "kind": "litter",
+   "value": 54
+  },
+  "/World/Site/Added/litter/Item_00053/plastic_orange_v2": {
+   "points_sha256": "aa118b09e87d9c2e606d3e63b1826d001d23df9e1a4013654e111b2415ebf3c7",
+   "class": "material",
+   "host": 53,
+   "kind": "litter",
+   "value": 54
+  },
+  "/World/Site/Added/litter/Item_00053/timber_v2": {
+   "points_sha256": "8d7a7ab340b15df494a7cd552e0ec931bd09067e4faf4c145aa0afa4682a13bc",
+   "class": "material",
+   "host": 53,
+   "kind": "litter",
+   "value": 54
+  },
+  "/World/Site/Added/litter/Item_00054/aluminium_v2": {
+   "points_sha256": "570aeffa8c51f399087f89d76c1901990ae7b18416d904bf2cfc9aa83931627d",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/bag_kraft_v2": {
+   "points_sha256": "ce7758b37f41a2096b8618a8954f9d85d82d80d5f2d85923a91a2ec9a7d59934",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/paper_white_v2": {
+   "points_sha256": "458fa1b5a3390a810879f9f7a94ee8750ab24687e547e7695788289328d9ef3d",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/pet_bottle_v2": {
+   "points_sha256": "06293c5550f08df8042730795494d5a89c4561aa27cbb81f5ef58a66f696f883",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/rebar_v2": {
+   "points_sha256": "b1caa8162d43fc57c0c7dc88330140a8c7a977faa5636099421a56c183cb1093",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/timber_v2": {
+   "points_sha256": "2b90ebec5a98f69ff4db59396ddfb1b96d798cc8cc61637468c7d1ab9661a4d6",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00055/paper_white_v2": {
+   "points_sha256": "18e922c9645afc6a52ca0c8addba213b6670cba9c8b7931466b28ff39540d920",
+   "class": "material",
+   "host": 55,
+   "kind": "litter",
+   "value": 56
+  },
+  "/World/Site/Added/litter/Item_00055/rebar_v2": {
+   "points_sha256": "343bc171f6a627dd4f9a785e2da2d4c429a91f283ee2679f2d7738b945711732",
+   "class": "material",
+   "host": 55,
+   "kind": "litter",
+   "value": 56
+  },
+  "/World/Site/Added/litter/Item_00055/timber_v2": {
+   "points_sha256": "89bc4725b48aa52954ae1581926d96e8f470ec2ba0230feab8c72b5cc17273e2",
+   "class": "material",
+   "host": 55,
+   "kind": "litter",
+   "value": 56
+  },
+  "/World/Site/Added/litter/Item_00056/aluminium_v0": {
+   "points_sha256": "20cf63747f6a7688a1675f8672ac4407a4cd604eb1a83771c8086a5e0280aa35",
+   "class": "material",
+   "host": 56,
+   "kind": "litter",
+   "value": 57
+  },
+  "/World/Site/Added/litter/Item_00056/bag_kraft_v0": {
+   "points_sha256": "f52cf30204928e31b6d1017fc04b97cf3507aa9b48c777ad2d2db88dc5727749",
+   "class": "material",
+   "host": 56,
+   "kind": "litter",
+   "value": 57
+  },
+  "/World/Site/Added/litter/Item_00056/paper_white_v0": {
+   "points_sha256": "bc1e9f009636263afa3f7fe21201739a0483f427f1f8125867d9ee77c5cf0cf1",
+   "class": "material",
+   "host": 56,
+   "kind": "litter",
+   "value": 57
+  },
+  "/World/Site/Added/litter/Item_00056/rebar_v0": {
+   "points_sha256": "3ca512cf2c949fcc75e1b8056154c38e5921826b8d6b32682b078c9258b2006d",
+   "class": "material",
+   "host": 56,
+   "kind": "litter",
+   "value": 57
+  },
+  "/World/Site/Added/litter/Item_00057/aluminium_v1": {
+   "points_sha256": "e69ccf133383671b0326f802779cf4512316ec52ffe9a5082b6736a3f0ae0f93",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/bag_kraft_v1": {
+   "points_sha256": "995a13da1b912636247bd9f779a7ae969f76cd81c9b483e58382e55b88b4a6ce",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/paper_white_v1": {
+   "points_sha256": "7abf754ccd3181cc05c831e68564af32db43cf2ced58d8a2eec0a3600f2d7ea0",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/pet_bottle_v1": {
+   "points_sha256": "9f8d538e9175ba4ae33452fb8321dda69468be5045c78b0bafc5e38e031d17a6",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/plastic_black_v1": {
+   "points_sha256": "f94c3857d568bce60c6e67c80bccca8c90358b095c6d1add28157c3fdb723329",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/timber_v1": {
+   "points_sha256": "0f87a5e33644d46753b573710d1bd1371df4027c2b6715e26c762321cb3f76e9",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/worker_low/Item_00058/helmet_red_v2": {
+   "points_sha256": "1dc7e007ae1553132f07e742ff256b0d48f3bb91ab171b30e8fd82b3a3840a29",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/rubber_v2": {
+   "points_sha256": "dc7b1d1244b6a40ba171f691f483c0ea5980ef1eda8a72adf76136af7bc6ef6a",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/skin_v2": {
+   "points_sha256": "8f7c192abe8234b1ac7396fbdd1fb310ab9ab9591870d33b8163ccc53b1c9be6",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/worker_shirt_v2": {
+   "points_sha256": "d36b4781266d23bd521500500c77b827697c9d380303c6de4b06aca332ac58b8",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/worker_trousers_denim_v2": {
+   "points_sha256": "ddff98aed93368bf846382901743ba5178276a8a64421cdc0372d5f192105df3",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/worker_vest_band_v2": {
+   "points_sha256": "3a2d0eaf6c1a9834dc141bf6fd7b93e0d7936bfb5e267cd912480eccf4b43b68",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/worker_vest_yellow_v2": {
+   "points_sha256": "faf70816e1fc191ea42f8d0a85f58602fb7550c3da59d99d1252b3ca4b18570f",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Browser/bucket/Item_00021/plastic_black_v1": {
+   "points_sha256": "2e5f33b9c5adcf9e2a6e391f113b7e81a928dca260b9c3756ce70224d5c7b6bb",
+   "class": "material",
+   "host": 21,
+   "kind": "bucket",
+   "value": 22
+  },
+  "/World/Site/Browser/bucket/Item_00021/steel_galv_v1": {
+   "points_sha256": "d913be345b41144507aa3e95fd8f93416dffa9238d3e5a3435bf63cf3362f2e3",
+   "class": "material",
+   "host": 21,
+   "kind": "bucket",
+   "value": 22
+  },
+  "/World/Site/Browser/bucket/Item_00038/plastic_black_v0": {
+   "points_sha256": "1903f166b7c0d57ef515c3c15430c05a416d12f49a5c51453d7d0db05c8b445c",
+   "class": "material",
+   "host": 38,
+   "kind": "bucket",
+   "value": 39
+  },
+  "/World/Site/Browser/bucket/Item_00038/steel_galv_v0": {
+   "points_sha256": "2b26c24d121264c22a17b40ab44bee8a1d47072fd33824dfd2cdb68b0890836e",
+   "class": "material",
+   "host": 38,
+   "kind": "bucket",
+   "value": 39
+  },
+  "/World/Site/Browser/bucket/Item_00039/plastic_orange_v2": {
+   "points_sha256": "19e7300cda610fe85fdea9ced0f24b4f9c2f0ea23fb407a8dd588ca796028038",
+   "class": "material",
+   "host": 39,
+   "kind": "bucket",
+   "value": 40
+  },
+  "/World/Site/Browser/bucket/Item_00039/steel_galv_v2": {
+   "points_sha256": "89ac71e4bfd727dd9a0b9062f1199b0ef214759f0d9bd0d242e8a2409e4ef7b1",
+   "class": "material",
+   "host": 39,
+   "kind": "bucket",
+   "value": 40
+  },
+  "/World/Site/Browser/cable_reel/Item_00023/plastic_orange_v2": {
+   "points_sha256": "56a42b0b9d1f83c1c767be929847f9c0c723f1f8b2ad095359c8d77f74761df6",
+   "class": "material",
+   "host": 23,
+   "kind": "cable_reel",
+   "value": 24
+  },
+  "/World/Site/Browser/cable_reel/Item_00023/reel_wood_v2": {
+   "points_sha256": "119a8191bccc994bbf7d2b7955c466124773f03f906e22578edc13fe969240d7",
+   "class": "material",
+   "host": 23,
+   "kind": "cable_reel",
+   "value": 24
+  },
+  "/World/Site/Browser/cable_reel/Item_00023/steel_dark_v2": {
+   "points_sha256": "e84cb64cb5f0d6c01cb18e59690676370d57ff9779a5bbc21189e08ef0fc28cd",
+   "class": "material",
+   "host": 23,
+   "kind": "cable_reel",
+   "value": 24
+  },
+  "/World/Site/Browser/cable_reel/Item_00042/plastic_black_v1": {
+   "points_sha256": "670d72113225adefa6b31610e760d5c27eeed0e491ea62f0bc2bf63f4345e54a",
+   "class": "material",
+   "host": 42,
+   "kind": "cable_reel",
+   "value": 43
+  },
+  "/World/Site/Browser/cable_reel/Item_00042/reel_wood_v1": {
+   "points_sha256": "784c3bd048e324ae4553fb8912326bfaf7b6d13d07c8db86fe497c63eb130321",
+   "class": "material",
+   "host": 42,
+   "kind": "cable_reel",
+   "value": 43
+  },
+  "/World/Site/Browser/cable_reel/Item_00042/steel_dark_v1": {
+   "points_sha256": "661ead616634dcb9cb6a740574a627916cebb5f85d9a3fa883fa6a177edd954e",
+   "class": "material",
+   "host": 42,
+   "kind": "cable_reel",
+   "value": 43
+  },
+  "/World/Site/Browser/debris/Item_00022/block_brick_v2": {
+   "points_sha256": "74784883c66aa2f94ed1c4d93958c7069f7c3e17f95069c2f87581555a89cdae",
+   "class": "material",
+   "host": 22,
+   "kind": "debris",
+   "value": 23
+  },
+  "/World/Site/Browser/debris/Item_00022/debris_v2": {
+   "points_sha256": "edbf596dc3343aae701fdb7c6c5b13087d996d3f865a34da86221d37c0195f3d",
+   "class": "material",
+   "host": 22,
+   "kind": "debris",
+   "value": 23
+  },
+  "/World/Site/Browser/debris/Item_00040/debris_v0": {
+   "points_sha256": "51161c0005c2656e584eb3c7b831a6db1dbc78539dec03a44b623535882bffa5",
+   "class": "material",
+   "host": 40,
+   "kind": "debris",
+   "value": 41
+  },
+  "/World/Site/Browser/debris/Item_00041/debris_dark_v1": {
+   "points_sha256": "b23426e1994b1a73a02e4ab71c24041865f41e488689d901982442b89f6cddb3",
+   "class": "material",
+   "host": 41,
+   "kind": "debris",
+   "value": 42
+  },
+  "/World/Site/Browser/debris/Item_00041/debris_v1": {
+   "points_sha256": "724f29e2574a5d5366629036d675c5f0b7688d3307ed226e65f03207e9d10650",
+   "class": "material",
+   "host": 41,
+   "kind": "debris",
+   "value": 42
+  },
+  "/World/Site/Browser/material_stack/Item_00010/bag_white_v1": {
+   "points_sha256": "35f12395032d644d5c6ceb7607d2cdb2aa1583d544c4457927427232507919e9",
+   "class": "material",
+   "host": 10,
+   "kind": "material_stack",
+   "value": 11
+  },
+  "/World/Site/Browser/material_stack/Item_00011/block_brick_v2": {
+   "points_sha256": "69041be8c04a9e453d65f8cbd6a7d22ad2762904c4ed456163257a0797ac5765",
+   "class": "material",
+   "host": 11,
+   "kind": "material_stack",
+   "value": 12
+  },
+  "/World/Site/Browser/material_stack/Item_00011/pallet_v2": {
+   "points_sha256": "6d0a3ef6e087f29f5c0aa57ada8ed936e71ee24a2fc958f1b55fa93bc12df07a",
+   "class": "material",
+   "host": 11,
+   "kind": "material_stack",
+   "value": 12
+  },
+  "/World/Site/Browser/material_stack/Item_00012/rebar_v1": {
+   "points_sha256": "22addb11491fd7d862b4f7b32b033971a1247915bc95636007fe9ff53a002fd6",
+   "class": "material",
+   "host": 12,
+   "kind": "material_stack",
+   "value": 13
+  },
+  "/World/Site/Browser/material_stack/Item_00012/steel_dark_v1": {
+   "points_sha256": "1f9aa07fca010e15da2c6f8ced00827cd5e8cacbeb9b7327edf80bd18d7d4ee6",
+   "class": "material",
+   "host": 12,
+   "kind": "material_stack",
+   "value": 13
+  },
+  "/World/Site/Browser/material_stack/Item_00012/timber_v1": {
+   "points_sha256": "48eeb03f00ed5a06cf02a13d41c01628013af5071191437115247de9abb05a44",
+   "class": "material",
+   "host": 12,
+   "kind": "material_stack",
+   "value": 13
+  },
+  "/World/Site/Browser/material_stack/Item_00013/block_brick_v0": {
+   "points_sha256": "daaa5249298a94d2082eeca1cb271c129a5d510c5b226e5da0b175b54c7d6eee",
+   "class": "material",
+   "host": 13,
+   "kind": "material_stack",
+   "value": 14
+  },
+  "/World/Site/Browser/material_stack/Item_00013/pallet_v0": {
+   "points_sha256": "91e0f0b1321c301d384cedf4e07c906f86bc9bab354e4ce6b2da9ec5939edf2d",
+   "class": "material",
+   "host": 13,
+   "kind": "material_stack",
+   "value": 14
+  },
+  "/World/Site/Browser/material_stack/Item_00014/rebar_v0": {
+   "points_sha256": "99d81c399005ce84cf34c7bbe960e7893a34d29d6451a8bad330e2f7e495a4c2",
+   "class": "material",
+   "host": 14,
+   "kind": "material_stack",
+   "value": 15
+  },
+  "/World/Site/Browser/material_stack/Item_00014/steel_dark_v0": {
+   "points_sha256": "72c4d7c3de07f133ab3f1f1a601ba86849a63fceadfdc23667a6fef0ec176c3a",
+   "class": "material",
+   "host": 14,
+   "kind": "material_stack",
+   "value": 15
+  },
+  "/World/Site/Browser/material_stack/Item_00014/timber_v0": {
+   "points_sha256": "a0e5e734b313ed925b073e9d2f2887e0ea8c9fedcccbd03c448ea365bae236b5",
+   "class": "material",
+   "host": 14,
+   "kind": "material_stack",
+   "value": 15
+  },
+  "/World/Site/Browser/material_stack/Item_00027/rebar_v0": {
+   "points_sha256": "1b1a21b818e192ba37e9936c66000d41a756e02e8f90bc0f8a3981195a26a38a",
+   "class": "material",
+   "host": 27,
+   "kind": "material_stack",
+   "value": 28
+  },
+  "/World/Site/Browser/material_stack/Item_00027/steel_dark_v0": {
+   "points_sha256": "ad5f3fbac7f479fefb7fd69d1ed67f221a39ad20761c6715087ccc30123b6918",
+   "class": "material",
+   "host": 27,
+   "kind": "material_stack",
+   "value": 28
+  },
+  "/World/Site/Browser/material_stack/Item_00028/bag_cement_v2": {
+   "points_sha256": "a28a4107f129f689e5babce98aca1590677baf709c62971abfb51a3371a341dd",
+   "class": "material",
+   "host": 28,
+   "kind": "material_stack",
+   "value": 29
+  },
+  "/World/Site/Browser/material_stack/Item_00029/rebar_v0": {
+   "points_sha256": "c47ec940a5c8848fb8f2b8e7ebcf21ca5a6596efcf38be951ca62acd1aaddbe8",
+   "class": "material",
+   "host": 29,
+   "kind": "material_stack",
+   "value": 30
+  },
+  "/World/Site/Browser/material_stack/Item_00029/steel_dark_v0": {
+   "points_sha256": "4e09a414b94e9d9f81e052cd8f15b8b067059392c72c1aa2efd0ab06300f7223",
+   "class": "material",
+   "host": 29,
+   "kind": "material_stack",
+   "value": 30
+  },
+  "/World/Site/Browser/material_stack/Item_00029/timber_v0": {
+   "points_sha256": "356ce31751ac2a905fb669b5c3919652af7b0a104d95c27b6931f91551e0ae3d",
+   "class": "material",
+   "host": 29,
+   "kind": "material_stack",
+   "value": 30
+  },
+  "/World/Site/Browser/material_stack/Item_00030/block_grey_v2": {
+   "points_sha256": "0fd52ccac87fcbf1950a3b518e8a0751dd6e40f45341bf697d3bd1a00e03103f",
+   "class": "material",
+   "host": 30,
+   "kind": "material_stack",
+   "value": 31
+  },
+  "/World/Site/Browser/material_stack/Item_00030/pallet_v2": {
+   "points_sha256": "5c023fbfcb7c9c598b83d0b9a6bdaad0f1f3aa38b4cf62ba25d7d9cddf9003e9",
+   "class": "material",
+   "host": 30,
+   "kind": "material_stack",
+   "value": 31
+  },
+  "/World/Site/Browser/material_stack/Item_00031/block_pumice_v2": {
+   "points_sha256": "d5f298aaec6e7b411d23dfc5fae3c97e6207f2c24a3114bc05a39ae38b99d4ea",
+   "class": "material",
+   "host": 31,
+   "kind": "material_stack",
+   "value": 32
+  },
+  "/World/Site/Browser/material_stack/Item_00031/pallet_v2": {
+   "points_sha256": "59af727c987b329e386b0155eb94af62f8e340ea4eed08c6dd39b5eee6b65a95",
+   "class": "material",
+   "host": 31,
+   "kind": "material_stack",
+   "value": 32
+  },
+  "/World/Site/Browser/material_stack/Item_00032/rebar_v2": {
+   "points_sha256": "1f4b92b898f36363937f9e3009d0292ae596d956ca4617f3562699f4b8ef56fd",
+   "class": "material",
+   "host": 32,
+   "kind": "material_stack",
+   "value": 33
+  },
+  "/World/Site/Browser/material_stack/Item_00032/steel_dark_v2": {
+   "points_sha256": "3cf9325c85a56901aa180e50b5ec91f24cb8f132d115d5649d2070ad00fda4f4",
+   "class": "material",
+   "host": 32,
+   "kind": "material_stack",
+   "value": 33
+  },
+  "/World/Site/Browser/material_stack/Item_00032/timber_v2": {
+   "points_sha256": "54b48329d2cd11c6edf3f01946cd3039cb35ede66b9d4c03ce1a8afe2b4ebf4d",
+   "class": "material",
+   "host": 32,
+   "kind": "material_stack",
+   "value": 33
+  },
+  "/World/Site/Browser/panel_stack/Item_00007/plywood_film_v0": {
+   "points_sha256": "08c5508897f2ac22059dabf734c4b78ad2f80b0251f880982acf0196f15d96fd",
+   "class": "material",
+   "host": 7,
+   "kind": "panel_stack",
+   "value": 8
+  },
+  "/World/Site/Browser/panel_stack/Item_00007/timber_v0": {
+   "points_sha256": "314c73167f422a5db03d7bd40c4df1268fabe1e8eb9d8c36aee8d3824ffb302d",
+   "class": "material",
+   "host": 7,
+   "kind": "panel_stack",
+   "value": 8
+  },
+  "/World/Site/Browser/panel_stack/Item_00008/plywood_film_black_v2": {
+   "points_sha256": "9ad5419f1c72de658c1e50d928a216b84519399e5f89584d09729d09f9d3cb0a",
+   "class": "material",
+   "host": 8,
+   "kind": "panel_stack",
+   "value": 9
+  },
+  "/World/Site/Browser/panel_stack/Item_00009/steel_red_v0": {
+   "points_sha256": "19345181072e8c91c3a801c718e46750a613333fa09074db75b7cd13b02f9e6e",
+   "class": "material",
+   "host": 9,
+   "kind": "panel_stack",
+   "value": 10
+  },
+  "/World/Site/Browser/panel_stack/Item_00024/steel_orange_v0": {
+   "points_sha256": "7ddeff7ec3459b37d3d1d3d738f05bb48ba5ba48170562d39b481e064f0a56b8",
+   "class": "material",
+   "host": 24,
+   "kind": "panel_stack",
+   "value": 25
+  },
+  "/World/Site/Browser/panel_stack/Item_00024/timber_v0": {
+   "points_sha256": "777c05afbdb354b94969688c091257cdc9408aa9c2ec71f48143011eaec741a8",
+   "class": "material",
+   "host": 24,
+   "kind": "panel_stack",
+   "value": 25
+  },
+  "/World/Site/Browser/panel_stack/Item_00025/steel_yellow_v2": {
+   "points_sha256": "742d1ee87dab07fbfc80938f972581b29880df49c473ac9312904b54b5de0d74",
+   "class": "material",
+   "host": 25,
+   "kind": "panel_stack",
+   "value": 26
+  },
+  "/World/Site/Browser/panel_stack/Item_00026/plywood_film_red_v0": {
+   "points_sha256": "7ca4b8cc54a3dc5b4fa368bcdc48a51bb2dd74e3641e4625686ccca7a87dfc94",
+   "class": "material",
+   "host": 26,
+   "kind": "panel_stack",
+   "value": 27
+  },
+  "/World/Site/Browser/panel_stack/Item_00026/timber_v0": {
+   "points_sha256": "18d5996bd8b13d830ab371e396dffb2ff66c22fc4e337d0368375113f06e39d7",
+   "class": "material",
+   "host": 26,
+   "kind": "panel_stack",
+   "value": 27
+  },
+  "/World/Site/Browser/timber_stack/Item_00015/timber_v1": {
+   "points_sha256": "0e12281df3554c5094c4d2d7502b768c9e69600d19cba6682d870cd50a3c6170",
+   "class": "material",
+   "host": 15,
+   "kind": "timber_stack",
+   "value": 16
+  },
+  "/World/Site/Browser/timber_stack/Item_00016/timber_v0": {
+   "points_sha256": "3615de8c9b92a8403494f97a16c1b7efcb1dcae544ab2e2723ee1476ebad7796",
+   "class": "material",
+   "host": 16,
+   "kind": "timber_stack",
+   "value": 17
+  },
+  "/World/Site/Browser/timber_stack/Item_00033/timber_v2": {
+   "points_sha256": "77b8fd29528825f6f8846a354e07963571f625f8916ba5f7a6d53b4c7c68714b",
+   "class": "material",
+   "host": 33,
+   "kind": "timber_stack",
+   "value": 34
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00019/plastic_black_v1": {
+   "points_sha256": "4d9aeb875d538e7d81ddd2006d2a602c810199448e98763874407ddd26bfe3a2",
+   "class": "material",
+   "host": 19,
+   "kind": "wheelbarrow",
+   "value": 20
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00019/rubber_v1": {
+   "points_sha256": "3d4d83619f3dda52ceef7de77f1b775758638683a36018acaf2ba4d960f28c31",
+   "class": "material",
+   "host": 19,
+   "kind": "wheelbarrow",
+   "value": 20
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00019/steel_dark_v1": {
+   "points_sha256": "1c668e7254c9d8fee0752879cffb69520885bdf69dac1cb18b67ee541b988b70",
+   "class": "material",
+   "host": 19,
+   "kind": "wheelbarrow",
+   "value": 20
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00019/steel_galv_v1": {
+   "points_sha256": "daf62dde04b74f11bd2b160975686d8e79e1291d3589bddc7bcbb34059dfea4b",
+   "class": "material",
+   "host": 19,
+   "kind": "wheelbarrow",
+   "value": 20
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/debris_v2": {
+   "points_sha256": "4b5d259a5d05a5a2ac36bfb2da521e4a0a34f586495b919c11968e647b701107",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/plastic_black_v2": {
+   "points_sha256": "a243f2fb07d9d25594153bf20dbffbcc9f5fcb0c4ffd9a0790e4d52ebf1f31be",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/rubber_v2": {
+   "points_sha256": "ab3c8faeea08c0950109cbbd1304254cfbc6922ac4924eb81458b5c16ca729dd",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/steel_dark_v2": {
+   "points_sha256": "991bb040b3ac035271c1213626687d1ce39a37bbe3990cacfae14edd35abf279",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/steel_galv_v2": {
+   "points_sha256": "89433522ee9b262af0c7d9682088f48c07cf33a0bd6f821174ccb7973e5c68f0",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00037/plastic_black_v0": {
+   "points_sha256": "34d853aefaf7813061aeb6c0d99127a712d5ac45757ffaa1eb87101613c57fc2",
+   "class": "material",
+   "host": 37,
+   "kind": "wheelbarrow",
+   "value": 38
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00037/rubber_v0": {
+   "points_sha256": "0a2be44a68a588bf530e922c15939867b0f53ed04c197e716d4e7787a18ef967",
+   "class": "material",
+   "host": 37,
+   "kind": "wheelbarrow",
+   "value": 38
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00037/steel_galv_v0": {
+   "points_sha256": "d049ba859ffc8df0f93e3d9edc64fa4ace686ff5bd00385e7ae15f64587333c0",
+   "class": "material",
+   "host": 37,
+   "kind": "wheelbarrow",
+   "value": 38
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00037/steel_orange_v0": {
+   "points_sha256": "14670fd6ae169d904ef73908337851728e69f144e33458a17efc04872f8fca3d",
+   "class": "material",
+   "host": 37,
+   "kind": "wheelbarrow",
+   "value": 38
+  },
+  "/World/Site/Browser/worker/Item_00017/bag_kraft_v0": {
+   "points_sha256": "19c79c7de4298d84de8f02c2a3ef3fe2c74ab76164ae549e0b64f97c76502083",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/helmet_red_v0": {
+   "points_sha256": "bf45a9a80dbdd9aad5b7ceb967dd23c67dcc7c475efa2e10b1c872682846bcd8",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/rubber_v0": {
+   "points_sha256": "2edf2d8de790d621f4d1855487087473b8ba93b1eac6c3d9f2665bde2360b87b",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/skin_tan_v0": {
+   "points_sha256": "be1772ebf848412939de0f7741f95b460f16492e4668abe93cbe33e4ff27658b",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/worker_shirt_olive_v0": {
+   "points_sha256": "aa1b6c2aceea1b13a4f4cd8376b7eb739c75718a65aa148313b934ff95b24db4",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/worker_trousers_v0": {
+   "points_sha256": "fb9eb563fff92e2b2e591b1b0f5883b7f5e8fef583ba11e25f38e1da9af1fb9f",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/worker_vest_band_v0": {
+   "points_sha256": "b6063cf3dbadde74fc10123b4dbbb706116712cd1dfb3984f70a2b5835d816bd",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/worker_vest_yellow_v0": {
+   "points_sha256": "1b7ac22c744277ad1b288d68bbeb6531ed8d81112a159a924316e950b5413eb4",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00018/bag_kraft_v2": {
+   "points_sha256": "708ea21e9c0f38dde709d9dff21cdaea0c6020dbbf2600693cdf8942d85b42b8",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/helmet_green_v2": {
+   "points_sha256": "f7ebc3250b728528ff1707238e1c7be854625e91fcf2035f9d928a7fc2efe33c",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/rubber_v2": {
+   "points_sha256": "d4798b8ef0724d0b4cdfb39c283348ebaf196bb609ab353fd1a7646aabe8bff4",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/skin_dark_v2": {
+   "points_sha256": "2b88ee9ab00a57cb59809b4f315f958b7f340a9b5d3315e486f97176254633ff",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/worker_shirt_v2": {
+   "points_sha256": "2f777eba8e9f1686f0a17c7b04e279bbcc820bd416f10307d392abd27fefbee0",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/worker_trousers_denim_v2": {
+   "points_sha256": "f4617dfd3b1cf7b67578dbb3a15bc3814d0ac7616d6dfe7f7bcdcbcca59f3bd8",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/worker_vest_band_v2": {
+   "points_sha256": "dcca4e5d642c6fde0bc5f9111d4fa3a7da6fdb3b8d916c65c9259a26710e2d64",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/worker_vest_yellow_v2": {
+   "points_sha256": "d2706f188152ec674e731225721dc2aebea428ea658d65126e65463e539ce360",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00034/helmet_white_v0": {
+   "points_sha256": "ef92cdf73c9a218b4c7e4ac321564ebf7d558ec64d1d31fa037193c19a7c0ae5",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/rubber_v0": {
+   "points_sha256": "272b9477ee0f5bf5701dfb6447dd43fd9493248fbfebc2b1fb113479d61d5ccc",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/skin_tan_v0": {
+   "points_sha256": "6f33c08c505124088a044d69b71bfabfc6a644b1cab9faecd122ec48191f3c76",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/steel_dark_v0": {
+   "points_sha256": "54355ab0f85d5386727434aee7c239447fc50b15e53aa1b3fbb45821dd7ccefd",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/timber_v0": {
+   "points_sha256": "e8828b7a9c7d432bf2c33cf7c0e9f1593968985ae7c8d6929f8458f67a9a295e",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/worker_shirt_navy_v0": {
+   "points_sha256": "50d3db252df8e01abddfe8d51009ff8a54b37f321f8bd0f97631bf856f605ddc",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/worker_trousers_v0": {
+   "points_sha256": "f25b6b9fa5b769576c207cc6544f1bd69de4364a66e9689ccec6069880d20595",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/worker_vest_band_v0": {
+   "points_sha256": "0e8ec1372eaaeb00f5b507641fa512e57f7133aad82b486f72c1b419d1f722ac",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/worker_vest_v0": {
+   "points_sha256": "a8c8f2309098f66a8eb9525324a59c916748ab774b7ae0a318f0e77dd72ea79c",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00035/helmet_white_v1": {
+   "points_sha256": "fc559314cae617941f2ed10b26965eddd9e66ea3113809285d836435a7b453e6",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/rubber_v1": {
+   "points_sha256": "7d2471b6e178e4cdbf6df804fa3917b0999f22df1f2f88d42ff5e13f5bd87137",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/skin_tan_v1": {
+   "points_sha256": "8c06bc187e781089efdc632cca945ea357b32a9d335ec2ac3651f97fa88001db",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/worker_shirt_v1": {
+   "points_sha256": "1ecac34f0b98b437e4357303197e2e0b36b4c922407a1fd66077cca03bfba00d",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/worker_trousers_grey_v1": {
+   "points_sha256": "18631de9d046d119baf93144728b7986e0114dea4ffab043cff92e154b9ab8f7",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/worker_vest_band_v1": {
+   "points_sha256": "b66aab057ec5e259fe4a4cc7254b10d786ef8bfd8f9bc5d68d5246ebb4b07826",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/worker_vest_yellow_v1": {
+   "points_sha256": "c1b34cbed8edf0dfb0f66db7ba61c6faa145a2e94e8c953f7a238fa920b29dc2",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00036/helmet_white_v0": {
+   "points_sha256": "2ced352d748e658d145475ac2b31a81e6f39f13e6b09805301075785139ab800",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/plywood_raw_v0": {
+   "points_sha256": "74e44259e74a1d52b25cf4dc21dc40f31878b23f237e222cbca979fc13a2f871",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/rubber_v0": {
+   "points_sha256": "ec8d7d64679d88194b7c7c843cc9c0ec5d0b91b0fcf5dd764ea7e97f0a9c6fb3",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/skin_dark_v0": {
+   "points_sha256": "4adf5ea73b8c710f21b9b7fa7fff360f83f16ccfe3e17a963c9fd4c07d6ddd04",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/worker_shirt_brown_v0": {
+   "points_sha256": "36817dd5b9cfb1f650882267bdcf6cc510bce79435b9a4a31ceffd72017aa74c",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/worker_trousers_v0": {
+   "points_sha256": "6ba2434706d936160f2610de90da562785f5b0ab7585c6b78ce91e8a848dee6c",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/worker_vest_band_v0": {
+   "points_sha256": "405781ea4eeaf787af6d88b3e2f8d3f56a8c7c095f6c7d727cb6c8f7ab845723",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/worker_vest_yellow_v0": {
+   "points_sha256": "f98df5992064f0f170556d5d43482643f26603fbea911848501fe6032eef1ca2",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  }
+ },
+ "site/full": {
+  "/World/Site/Added/barrier/Item_00043/barrier_red_v2": {
+   "points_sha256": "9e98f67362537df9430637eae4a559cb86401e3e44f817271c2099feabc440ba",
+   "class": "material",
+   "host": 43,
+   "kind": "barrier",
+   "value": 44
+  },
+  "/World/Site/Added/barrier/Item_00043/barrier_white_v2": {
+   "points_sha256": "4ccde53507820463c102ddeea7821ba158d891aec6314bae9e9bd83b31dab25d",
+   "class": "material",
+   "host": 43,
+   "kind": "barrier",
+   "value": 44
+  },
+  "/World/Site/Added/barrier/Item_00051/barrier_red_v1": {
+   "points_sha256": "be343d2a463fca549b0f5dbba44318eb03ac307003dc752538272323b6db325b",
+   "class": "material",
+   "host": 51,
+   "kind": "barrier",
+   "value": 52
+  },
+  "/World/Site/Added/barrier/Item_00051/barrier_white_v1": {
+   "points_sha256": "1d5baa8d6f39606aaa88c6eda2d1426d12a9c2e4f284d0a6d6abe80b7fc1b27e",
+   "class": "material",
+   "host": 51,
+   "kind": "barrier",
+   "value": 52
+  },
+  "/World/Site/Added/cone/Item_00044/cone_orange_v2": {
+   "points_sha256": "20e00a457f95bd88a4d3dbec9210119bd874d3b3f630a50a429ff9ff9c73b2a0",
+   "class": "material",
+   "host": 44,
+   "kind": "cone",
+   "value": 45
+  },
+  "/World/Site/Added/cone/Item_00044/plastic_black_v2": {
+   "points_sha256": "a3d3b782db8492cb944680ada983188d6a9d59aa367629fbedb845be2ad44e81",
+   "class": "material",
+   "host": 44,
+   "kind": "cone",
+   "value": 45
+  },
+  "/World/Site/Added/cone/Item_00044/retro_white_v2": {
+   "points_sha256": "05a438c39cbc8dc55af1203d09e9ea83ac5d954ccdd5b3084539caa9f3bad5fb",
+   "class": "material",
+   "host": 44,
+   "kind": "cone",
+   "value": 45
+  },
+  "/World/Site/Added/cone/Item_00052/cone_orange_v1": {
+   "points_sha256": "acf21991d07b35c39eb221afd861aaaa1a784c7c61196fe3f242986b38aa07b8",
+   "class": "material",
+   "host": 52,
+   "kind": "cone",
+   "value": 53
+  },
+  "/World/Site/Added/cone/Item_00052/plastic_black_v1": {
+   "points_sha256": "be3e6f0dcc16a354b85ceb4d6d8aa19e26d146a2479073a160a7d4098062e66e",
+   "class": "material",
+   "host": 52,
+   "kind": "cone",
+   "value": 53
+  },
+  "/World/Site/Added/cone/Item_00052/retro_white_v1": {
+   "points_sha256": "e6f58392e1fd3dd82f1f26757cc45ccbf262b0fb2093eb1421e1a56e47fccfa7",
+   "class": "material",
+   "host": 52,
+   "kind": "cone",
+   "value": 53
+  },
+  "/World/Site/Added/ladder/Item_00050/aluminium_v1": {
+   "points_sha256": "a7d75006d14da2f8ed38c2aed2a1539b438525c6f43a4e50b8fcd6d9615f4fbf",
+   "class": "material",
+   "host": 50,
+   "kind": "ladder",
+   "value": 51
+  },
+  "/World/Site/Added/litter/Item_00045/bag_kraft_v0": {
+   "points_sha256": "99054c28daecf8c5a4b638d3c241ed561e16919794d33acbdc4437a196f26eff",
+   "class": "material",
+   "host": 45,
+   "kind": "litter",
+   "value": 46
+  },
+  "/World/Site/Added/litter/Item_00045/paper_white_v0": {
+   "points_sha256": "6e46aadadd48f64e606efaea7d0f63a41fac2b4ce2bec5eb64df09b459535853",
+   "class": "material",
+   "host": 45,
+   "kind": "litter",
+   "value": 46
+  },
+  "/World/Site/Added/litter/Item_00045/plastic_black_v0": {
+   "points_sha256": "ea2212a2f2fa4cff4bf463de9970a5a1f2217fa53cca6bb97d97f324c9720348",
+   "class": "material",
+   "host": 45,
+   "kind": "litter",
+   "value": 46
+  },
+  "/World/Site/Added/litter/Item_00046/paper_white_v2": {
+   "points_sha256": "9207ff82d5bdd94e718d4135aace223f1eff7ab7d26fd0a8b458d1f58884a5ac",
+   "class": "material",
+   "host": 46,
+   "kind": "litter",
+   "value": 47
+  },
+  "/World/Site/Added/litter/Item_00047/paper_white_v0": {
+   "points_sha256": "58ca30000fdb9270cb0fb444a457d914b9a0ab35dc876befd0aeeab7048ca62b",
+   "class": "material",
+   "host": 47,
+   "kind": "litter",
+   "value": 48
+  },
+  "/World/Site/Added/litter/Item_00047/pet_bottle_v0": {
+   "points_sha256": "193e273eb7c1d2edf71052cfa9f7a1705f5a52e89124e0b1996913ccf4c88e90",
+   "class": "material",
+   "host": 47,
+   "kind": "litter",
+   "value": 48
+  },
+  "/World/Site/Added/litter/Item_00047/rebar_v0": {
+   "points_sha256": "6846ff789af5edc61a7caeda3f3c8c2332b890d9b641fe3a091e3a41207d4b98",
+   "class": "material",
+   "host": 47,
+   "kind": "litter",
+   "value": 48
+  },
+  "/World/Site/Added/litter/Item_00047/timber_v0": {
+   "points_sha256": "11e03b94cc2bea2b972dea76d3b2a06ee4bc75454d63aaafb51f796afdd2d403",
+   "class": "material",
+   "host": 47,
+   "kind": "litter",
+   "value": 48
+  },
+  "/World/Site/Added/litter/Item_00048/aluminium_v0": {
+   "points_sha256": "e979c65126f61f4d58b2610adbb5e057233e65e31925c1941ef99de90060d4eb",
+   "class": "material",
+   "host": 48,
+   "kind": "litter",
+   "value": 49
+  },
+  "/World/Site/Added/litter/Item_00048/plastic_black_v0": {
+   "points_sha256": "72f0784f5eb4dbd5f42f72d15b39feebb03c3025cab92c7b0bac62c9f51c5981",
+   "class": "material",
+   "host": 48,
+   "kind": "litter",
+   "value": 49
+  },
+  "/World/Site/Added/litter/Item_00048/plastic_orange_v0": {
+   "points_sha256": "4a2e9e4b86356366108dec833d6cc3e1e74a693924c1fe2700d424f0bdc2e2c1",
+   "class": "material",
+   "host": 48,
+   "kind": "litter",
+   "value": 49
+  },
+  "/World/Site/Added/litter/Item_00048/timber_v0": {
+   "points_sha256": "459f2082b7bab181d9998d53944d7bd07b5b35a62df778cd71b7173b3ca0eb5a",
+   "class": "material",
+   "host": 48,
+   "kind": "litter",
+   "value": 49
+  },
+  "/World/Site/Added/litter/Item_00049/aluminium_v1": {
+   "points_sha256": "acf521392e5136fbc0fe23df21bab106584426ee8e731229a9777624cd6c3a16",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/bag_kraft_v1": {
+   "points_sha256": "ad6c2ceb65fbc17d8e9e24935ed929cb0c403c84fa4bd94447797752fccd74f6",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/paper_white_v1": {
+   "points_sha256": "6e6e9847131a8e76c919b9cf003e20b0f1fe619b485d92486b0bdaf5eb5264b4",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/pet_bottle_v1": {
+   "points_sha256": "8dbceeb3862839b3d098fa9b6be2103781a66dae91b9619a1d356af60a99e51e",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/plastic_orange_v1": {
+   "points_sha256": "1c6f77f694227ae2adbe035b45e315d973796a0b901a9befea9b7ca4b0849114",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/rebar_v1": {
+   "points_sha256": "e72da396e4ec6f57a7dd39a06de8ed454998ef6773dab0c607a642f02e2af085",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00049/timber_v1": {
+   "points_sha256": "4e56e257cc3a97ef69e223f7c5adc71d75dc1fadfca294131e1434ff6f8f8a86",
+   "class": "material",
+   "host": 49,
+   "kind": "litter",
+   "value": 50
+  },
+  "/World/Site/Added/litter/Item_00053/paper_white_v2": {
+   "points_sha256": "1dc2b9eb58f5b1e26457163b3e23d3b31f4a50332e1aabec6d2f092ebfb7da44",
+   "class": "material",
+   "host": 53,
+   "kind": "litter",
+   "value": 54
+  },
+  "/World/Site/Added/litter/Item_00053/pet_bottle_v2": {
+   "points_sha256": "0d585f4bf06385e8e8ec13347cebd9ba8e8c23afd3f94878091234c10dd77178",
+   "class": "material",
+   "host": 53,
+   "kind": "litter",
+   "value": 54
+  },
+  "/World/Site/Added/litter/Item_00053/plastic_orange_v2": {
+   "points_sha256": "aa118b09e87d9c2e606d3e63b1826d001d23df9e1a4013654e111b2415ebf3c7",
+   "class": "material",
+   "host": 53,
+   "kind": "litter",
+   "value": 54
+  },
+  "/World/Site/Added/litter/Item_00053/timber_v2": {
+   "points_sha256": "8d7a7ab340b15df494a7cd552e0ec931bd09067e4faf4c145aa0afa4682a13bc",
+   "class": "material",
+   "host": 53,
+   "kind": "litter",
+   "value": 54
+  },
+  "/World/Site/Added/litter/Item_00054/aluminium_v2": {
+   "points_sha256": "570aeffa8c51f399087f89d76c1901990ae7b18416d904bf2cfc9aa83931627d",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/bag_kraft_v2": {
+   "points_sha256": "ce7758b37f41a2096b8618a8954f9d85d82d80d5f2d85923a91a2ec9a7d59934",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/paper_white_v2": {
+   "points_sha256": "458fa1b5a3390a810879f9f7a94ee8750ab24687e547e7695788289328d9ef3d",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/pet_bottle_v2": {
+   "points_sha256": "06293c5550f08df8042730795494d5a89c4561aa27cbb81f5ef58a66f696f883",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/rebar_v2": {
+   "points_sha256": "b1caa8162d43fc57c0c7dc88330140a8c7a977faa5636099421a56c183cb1093",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00054/timber_v2": {
+   "points_sha256": "2b90ebec5a98f69ff4db59396ddfb1b96d798cc8cc61637468c7d1ab9661a4d6",
+   "class": "material",
+   "host": 54,
+   "kind": "litter",
+   "value": 55
+  },
+  "/World/Site/Added/litter/Item_00055/paper_white_v2": {
+   "points_sha256": "18e922c9645afc6a52ca0c8addba213b6670cba9c8b7931466b28ff39540d920",
+   "class": "material",
+   "host": 55,
+   "kind": "litter",
+   "value": 56
+  },
+  "/World/Site/Added/litter/Item_00055/rebar_v2": {
+   "points_sha256": "343bc171f6a627dd4f9a785e2da2d4c429a91f283ee2679f2d7738b945711732",
+   "class": "material",
+   "host": 55,
+   "kind": "litter",
+   "value": 56
+  },
+  "/World/Site/Added/litter/Item_00055/timber_v2": {
+   "points_sha256": "89bc4725b48aa52954ae1581926d96e8f470ec2ba0230feab8c72b5cc17273e2",
+   "class": "material",
+   "host": 55,
+   "kind": "litter",
+   "value": 56
+  },
+  "/World/Site/Added/litter/Item_00056/aluminium_v0": {
+   "points_sha256": "20cf63747f6a7688a1675f8672ac4407a4cd604eb1a83771c8086a5e0280aa35",
+   "class": "material",
+   "host": 56,
+   "kind": "litter",
+   "value": 57
+  },
+  "/World/Site/Added/litter/Item_00056/bag_kraft_v0": {
+   "points_sha256": "f52cf30204928e31b6d1017fc04b97cf3507aa9b48c777ad2d2db88dc5727749",
+   "class": "material",
+   "host": 56,
+   "kind": "litter",
+   "value": 57
+  },
+  "/World/Site/Added/litter/Item_00056/paper_white_v0": {
+   "points_sha256": "bc1e9f009636263afa3f7fe21201739a0483f427f1f8125867d9ee77c5cf0cf1",
+   "class": "material",
+   "host": 56,
+   "kind": "litter",
+   "value": 57
+  },
+  "/World/Site/Added/litter/Item_00056/rebar_v0": {
+   "points_sha256": "3ca512cf2c949fcc75e1b8056154c38e5921826b8d6b32682b078c9258b2006d",
+   "class": "material",
+   "host": 56,
+   "kind": "litter",
+   "value": 57
+  },
+  "/World/Site/Added/litter/Item_00057/aluminium_v1": {
+   "points_sha256": "e69ccf133383671b0326f802779cf4512316ec52ffe9a5082b6736a3f0ae0f93",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/bag_kraft_v1": {
+   "points_sha256": "995a13da1b912636247bd9f779a7ae969f76cd81c9b483e58382e55b88b4a6ce",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/paper_white_v1": {
+   "points_sha256": "7abf754ccd3181cc05c831e68564af32db43cf2ced58d8a2eec0a3600f2d7ea0",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/pet_bottle_v1": {
+   "points_sha256": "9f8d538e9175ba4ae33452fb8321dda69468be5045c78b0bafc5e38e031d17a6",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/plastic_black_v1": {
+   "points_sha256": "f94c3857d568bce60c6e67c80bccca8c90358b095c6d1add28157c3fdb723329",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/litter/Item_00057/timber_v1": {
+   "points_sha256": "0f87a5e33644d46753b573710d1bd1371df4027c2b6715e26c762321cb3f76e9",
+   "class": "material",
+   "host": 57,
+   "kind": "litter",
+   "value": 58
+  },
+  "/World/Site/Added/worker_low/Item_00058/helmet_red_v2": {
+   "points_sha256": "1dc7e007ae1553132f07e742ff256b0d48f3bb91ab171b30e8fd82b3a3840a29",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/rubber_v2": {
+   "points_sha256": "dc7b1d1244b6a40ba171f691f483c0ea5980ef1eda8a72adf76136af7bc6ef6a",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/skin_v2": {
+   "points_sha256": "8f7c192abe8234b1ac7396fbdd1fb310ab9ab9591870d33b8163ccc53b1c9be6",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/worker_shirt_v2": {
+   "points_sha256": "d36b4781266d23bd521500500c77b827697c9d380303c6de4b06aca332ac58b8",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/worker_trousers_denim_v2": {
+   "points_sha256": "ddff98aed93368bf846382901743ba5178276a8a64421cdc0372d5f192105df3",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/worker_vest_band_v2": {
+   "points_sha256": "3a2d0eaf6c1a9834dc141bf6fd7b93e0d7936bfb5e267cd912480eccf4b43b68",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Added/worker_low/Item_00058/worker_vest_yellow_v2": {
+   "points_sha256": "faf70816e1fc191ea42f8d0a85f58602fb7550c3da59d99d1252b3ca4b18570f",
+   "class": "worker",
+   "host": 58,
+   "kind": "worker_low",
+   "value": 59
+  },
+  "/World/Site/Browser/bucket/Item_00021/plastic_black_v1": {
+   "points_sha256": "2e5f33b9c5adcf9e2a6e391f113b7e81a928dca260b9c3756ce70224d5c7b6bb",
+   "class": "material",
+   "host": 21,
+   "kind": "bucket",
+   "value": 22
+  },
+  "/World/Site/Browser/bucket/Item_00021/steel_galv_v1": {
+   "points_sha256": "d913be345b41144507aa3e95fd8f93416dffa9238d3e5a3435bf63cf3362f2e3",
+   "class": "material",
+   "host": 21,
+   "kind": "bucket",
+   "value": 22
+  },
+  "/World/Site/Browser/bucket/Item_00038/plastic_black_v0": {
+   "points_sha256": "1903f166b7c0d57ef515c3c15430c05a416d12f49a5c51453d7d0db05c8b445c",
+   "class": "material",
+   "host": 38,
+   "kind": "bucket",
+   "value": 39
+  },
+  "/World/Site/Browser/bucket/Item_00038/steel_galv_v0": {
+   "points_sha256": "2b26c24d121264c22a17b40ab44bee8a1d47072fd33824dfd2cdb68b0890836e",
+   "class": "material",
+   "host": 38,
+   "kind": "bucket",
+   "value": 39
+  },
+  "/World/Site/Browser/bucket/Item_00039/plastic_orange_v2": {
+   "points_sha256": "19e7300cda610fe85fdea9ced0f24b4f9c2f0ea23fb407a8dd588ca796028038",
+   "class": "material",
+   "host": 39,
+   "kind": "bucket",
+   "value": 40
+  },
+  "/World/Site/Browser/bucket/Item_00039/steel_galv_v2": {
+   "points_sha256": "89ac71e4bfd727dd9a0b9062f1199b0ef214759f0d9bd0d242e8a2409e4ef7b1",
+   "class": "material",
+   "host": 39,
+   "kind": "bucket",
+   "value": 40
+  },
+  "/World/Site/Browser/cable_reel/Item_00023/plastic_orange_v2": {
+   "points_sha256": "56a42b0b9d1f83c1c767be929847f9c0c723f1f8b2ad095359c8d77f74761df6",
+   "class": "material",
+   "host": 23,
+   "kind": "cable_reel",
+   "value": 24
+  },
+  "/World/Site/Browser/cable_reel/Item_00023/reel_wood_v2": {
+   "points_sha256": "119a8191bccc994bbf7d2b7955c466124773f03f906e22578edc13fe969240d7",
+   "class": "material",
+   "host": 23,
+   "kind": "cable_reel",
+   "value": 24
+  },
+  "/World/Site/Browser/cable_reel/Item_00023/steel_dark_v2": {
+   "points_sha256": "e84cb64cb5f0d6c01cb18e59690676370d57ff9779a5bbc21189e08ef0fc28cd",
+   "class": "material",
+   "host": 23,
+   "kind": "cable_reel",
+   "value": 24
+  },
+  "/World/Site/Browser/cable_reel/Item_00042/plastic_black_v1": {
+   "points_sha256": "670d72113225adefa6b31610e760d5c27eeed0e491ea62f0bc2bf63f4345e54a",
+   "class": "material",
+   "host": 42,
+   "kind": "cable_reel",
+   "value": 43
+  },
+  "/World/Site/Browser/cable_reel/Item_00042/reel_wood_v1": {
+   "points_sha256": "784c3bd048e324ae4553fb8912326bfaf7b6d13d07c8db86fe497c63eb130321",
+   "class": "material",
+   "host": 42,
+   "kind": "cable_reel",
+   "value": 43
+  },
+  "/World/Site/Browser/cable_reel/Item_00042/steel_dark_v1": {
+   "points_sha256": "661ead616634dcb9cb6a740574a627916cebb5f85d9a3fa883fa6a177edd954e",
+   "class": "material",
+   "host": 42,
+   "kind": "cable_reel",
+   "value": 43
+  },
+  "/World/Site/Browser/debris/Item_00022/block_brick_v2": {
+   "points_sha256": "74784883c66aa2f94ed1c4d93958c7069f7c3e17f95069c2f87581555a89cdae",
+   "class": "material",
+   "host": 22,
+   "kind": "debris",
+   "value": 23
+  },
+  "/World/Site/Browser/debris/Item_00022/debris_v2": {
+   "points_sha256": "edbf596dc3343aae701fdb7c6c5b13087d996d3f865a34da86221d37c0195f3d",
+   "class": "material",
+   "host": 22,
+   "kind": "debris",
+   "value": 23
+  },
+  "/World/Site/Browser/debris/Item_00040/debris_v0": {
+   "points_sha256": "51161c0005c2656e584eb3c7b831a6db1dbc78539dec03a44b623535882bffa5",
+   "class": "material",
+   "host": 40,
+   "kind": "debris",
+   "value": 41
+  },
+  "/World/Site/Browser/debris/Item_00041/debris_dark_v1": {
+   "points_sha256": "b23426e1994b1a73a02e4ab71c24041865f41e488689d901982442b89f6cddb3",
+   "class": "material",
+   "host": 41,
+   "kind": "debris",
+   "value": 42
+  },
+  "/World/Site/Browser/debris/Item_00041/debris_v1": {
+   "points_sha256": "724f29e2574a5d5366629036d675c5f0b7688d3307ed226e65f03207e9d10650",
+   "class": "material",
+   "host": 41,
+   "kind": "debris",
+   "value": 42
+  },
+  "/World/Site/Browser/material_stack/Item_00010/bag_white_v1": {
+   "points_sha256": "35f12395032d644d5c6ceb7607d2cdb2aa1583d544c4457927427232507919e9",
+   "class": "material",
+   "host": 10,
+   "kind": "material_stack",
+   "value": 11
+  },
+  "/World/Site/Browser/material_stack/Item_00011/block_brick_v2": {
+   "points_sha256": "69041be8c04a9e453d65f8cbd6a7d22ad2762904c4ed456163257a0797ac5765",
+   "class": "material",
+   "host": 11,
+   "kind": "material_stack",
+   "value": 12
+  },
+  "/World/Site/Browser/material_stack/Item_00011/pallet_v2": {
+   "points_sha256": "6d0a3ef6e087f29f5c0aa57ada8ed936e71ee24a2fc958f1b55fa93bc12df07a",
+   "class": "material",
+   "host": 11,
+   "kind": "material_stack",
+   "value": 12
+  },
+  "/World/Site/Browser/material_stack/Item_00012/rebar_v1": {
+   "points_sha256": "22addb11491fd7d862b4f7b32b033971a1247915bc95636007fe9ff53a002fd6",
+   "class": "material",
+   "host": 12,
+   "kind": "material_stack",
+   "value": 13
+  },
+  "/World/Site/Browser/material_stack/Item_00012/steel_dark_v1": {
+   "points_sha256": "1f9aa07fca010e15da2c6f8ced00827cd5e8cacbeb9b7327edf80bd18d7d4ee6",
+   "class": "material",
+   "host": 12,
+   "kind": "material_stack",
+   "value": 13
+  },
+  "/World/Site/Browser/material_stack/Item_00012/timber_v1": {
+   "points_sha256": "48eeb03f00ed5a06cf02a13d41c01628013af5071191437115247de9abb05a44",
+   "class": "material",
+   "host": 12,
+   "kind": "material_stack",
+   "value": 13
+  },
+  "/World/Site/Browser/material_stack/Item_00013/block_brick_v0": {
+   "points_sha256": "daaa5249298a94d2082eeca1cb271c129a5d510c5b226e5da0b175b54c7d6eee",
+   "class": "material",
+   "host": 13,
+   "kind": "material_stack",
+   "value": 14
+  },
+  "/World/Site/Browser/material_stack/Item_00013/pallet_v0": {
+   "points_sha256": "91e0f0b1321c301d384cedf4e07c906f86bc9bab354e4ce6b2da9ec5939edf2d",
+   "class": "material",
+   "host": 13,
+   "kind": "material_stack",
+   "value": 14
+  },
+  "/World/Site/Browser/material_stack/Item_00014/rebar_v0": {
+   "points_sha256": "99d81c399005ce84cf34c7bbe960e7893a34d29d6451a8bad330e2f7e495a4c2",
+   "class": "material",
+   "host": 14,
+   "kind": "material_stack",
+   "value": 15
+  },
+  "/World/Site/Browser/material_stack/Item_00014/steel_dark_v0": {
+   "points_sha256": "72c4d7c3de07f133ab3f1f1a601ba86849a63fceadfdc23667a6fef0ec176c3a",
+   "class": "material",
+   "host": 14,
+   "kind": "material_stack",
+   "value": 15
+  },
+  "/World/Site/Browser/material_stack/Item_00014/timber_v0": {
+   "points_sha256": "a0e5e734b313ed925b073e9d2f2887e0ea8c9fedcccbd03c448ea365bae236b5",
+   "class": "material",
+   "host": 14,
+   "kind": "material_stack",
+   "value": 15
+  },
+  "/World/Site/Browser/material_stack/Item_00027/rebar_v0": {
+   "points_sha256": "1b1a21b818e192ba37e9936c66000d41a756e02e8f90bc0f8a3981195a26a38a",
+   "class": "material",
+   "host": 27,
+   "kind": "material_stack",
+   "value": 28
+  },
+  "/World/Site/Browser/material_stack/Item_00027/steel_dark_v0": {
+   "points_sha256": "ad5f3fbac7f479fefb7fd69d1ed67f221a39ad20761c6715087ccc30123b6918",
+   "class": "material",
+   "host": 27,
+   "kind": "material_stack",
+   "value": 28
+  },
+  "/World/Site/Browser/material_stack/Item_00028/bag_cement_v2": {
+   "points_sha256": "a28a4107f129f689e5babce98aca1590677baf709c62971abfb51a3371a341dd",
+   "class": "material",
+   "host": 28,
+   "kind": "material_stack",
+   "value": 29
+  },
+  "/World/Site/Browser/material_stack/Item_00029/rebar_v0": {
+   "points_sha256": "c47ec940a5c8848fb8f2b8e7ebcf21ca5a6596efcf38be951ca62acd1aaddbe8",
+   "class": "material",
+   "host": 29,
+   "kind": "material_stack",
+   "value": 30
+  },
+  "/World/Site/Browser/material_stack/Item_00029/steel_dark_v0": {
+   "points_sha256": "4e09a414b94e9d9f81e052cd8f15b8b067059392c72c1aa2efd0ab06300f7223",
+   "class": "material",
+   "host": 29,
+   "kind": "material_stack",
+   "value": 30
+  },
+  "/World/Site/Browser/material_stack/Item_00029/timber_v0": {
+   "points_sha256": "356ce31751ac2a905fb669b5c3919652af7b0a104d95c27b6931f91551e0ae3d",
+   "class": "material",
+   "host": 29,
+   "kind": "material_stack",
+   "value": 30
+  },
+  "/World/Site/Browser/material_stack/Item_00030/block_grey_v2": {
+   "points_sha256": "0fd52ccac87fcbf1950a3b518e8a0751dd6e40f45341bf697d3bd1a00e03103f",
+   "class": "material",
+   "host": 30,
+   "kind": "material_stack",
+   "value": 31
+  },
+  "/World/Site/Browser/material_stack/Item_00030/pallet_v2": {
+   "points_sha256": "5c023fbfcb7c9c598b83d0b9a6bdaad0f1f3aa38b4cf62ba25d7d9cddf9003e9",
+   "class": "material",
+   "host": 30,
+   "kind": "material_stack",
+   "value": 31
+  },
+  "/World/Site/Browser/material_stack/Item_00031/block_pumice_v2": {
+   "points_sha256": "d5f298aaec6e7b411d23dfc5fae3c97e6207f2c24a3114bc05a39ae38b99d4ea",
+   "class": "material",
+   "host": 31,
+   "kind": "material_stack",
+   "value": 32
+  },
+  "/World/Site/Browser/material_stack/Item_00031/pallet_v2": {
+   "points_sha256": "59af727c987b329e386b0155eb94af62f8e340ea4eed08c6dd39b5eee6b65a95",
+   "class": "material",
+   "host": 31,
+   "kind": "material_stack",
+   "value": 32
+  },
+  "/World/Site/Browser/material_stack/Item_00032/rebar_v2": {
+   "points_sha256": "1f4b92b898f36363937f9e3009d0292ae596d956ca4617f3562699f4b8ef56fd",
+   "class": "material",
+   "host": 32,
+   "kind": "material_stack",
+   "value": 33
+  },
+  "/World/Site/Browser/material_stack/Item_00032/steel_dark_v2": {
+   "points_sha256": "3cf9325c85a56901aa180e50b5ec91f24cb8f132d115d5649d2070ad00fda4f4",
+   "class": "material",
+   "host": 32,
+   "kind": "material_stack",
+   "value": 33
+  },
+  "/World/Site/Browser/material_stack/Item_00032/timber_v2": {
+   "points_sha256": "54b48329d2cd11c6edf3f01946cd3039cb35ede66b9d4c03ce1a8afe2b4ebf4d",
+   "class": "material",
+   "host": 32,
+   "kind": "material_stack",
+   "value": 33
+  },
+  "/World/Site/Browser/panel_stack/Item_00007/plywood_film_v0": {
+   "points_sha256": "08c5508897f2ac22059dabf734c4b78ad2f80b0251f880982acf0196f15d96fd",
+   "class": "material",
+   "host": 7,
+   "kind": "panel_stack",
+   "value": 8
+  },
+  "/World/Site/Browser/panel_stack/Item_00007/timber_v0": {
+   "points_sha256": "314c73167f422a5db03d7bd40c4df1268fabe1e8eb9d8c36aee8d3824ffb302d",
+   "class": "material",
+   "host": 7,
+   "kind": "panel_stack",
+   "value": 8
+  },
+  "/World/Site/Browser/panel_stack/Item_00008/plywood_film_black_v2": {
+   "points_sha256": "9ad5419f1c72de658c1e50d928a216b84519399e5f89584d09729d09f9d3cb0a",
+   "class": "material",
+   "host": 8,
+   "kind": "panel_stack",
+   "value": 9
+  },
+  "/World/Site/Browser/panel_stack/Item_00009/steel_red_v0": {
+   "points_sha256": "19345181072e8c91c3a801c718e46750a613333fa09074db75b7cd13b02f9e6e",
+   "class": "material",
+   "host": 9,
+   "kind": "panel_stack",
+   "value": 10
+  },
+  "/World/Site/Browser/panel_stack/Item_00024/steel_orange_v0": {
+   "points_sha256": "7ddeff7ec3459b37d3d1d3d738f05bb48ba5ba48170562d39b481e064f0a56b8",
+   "class": "material",
+   "host": 24,
+   "kind": "panel_stack",
+   "value": 25
+  },
+  "/World/Site/Browser/panel_stack/Item_00024/timber_v0": {
+   "points_sha256": "777c05afbdb354b94969688c091257cdc9408aa9c2ec71f48143011eaec741a8",
+   "class": "material",
+   "host": 24,
+   "kind": "panel_stack",
+   "value": 25
+  },
+  "/World/Site/Browser/panel_stack/Item_00025/steel_yellow_v2": {
+   "points_sha256": "742d1ee87dab07fbfc80938f972581b29880df49c473ac9312904b54b5de0d74",
+   "class": "material",
+   "host": 25,
+   "kind": "panel_stack",
+   "value": 26
+  },
+  "/World/Site/Browser/panel_stack/Item_00026/plywood_film_red_v0": {
+   "points_sha256": "7ca4b8cc54a3dc5b4fa368bcdc48a51bb2dd74e3641e4625686ccca7a87dfc94",
+   "class": "material",
+   "host": 26,
+   "kind": "panel_stack",
+   "value": 27
+  },
+  "/World/Site/Browser/panel_stack/Item_00026/timber_v0": {
+   "points_sha256": "18d5996bd8b13d830ab371e396dffb2ff66c22fc4e337d0368375113f06e39d7",
+   "class": "material",
+   "host": 26,
+   "kind": "panel_stack",
+   "value": 27
+  },
+  "/World/Site/Browser/timber_stack/Item_00015/timber_v1": {
+   "points_sha256": "0e12281df3554c5094c4d2d7502b768c9e69600d19cba6682d870cd50a3c6170",
+   "class": "material",
+   "host": 15,
+   "kind": "timber_stack",
+   "value": 16
+  },
+  "/World/Site/Browser/timber_stack/Item_00016/timber_v0": {
+   "points_sha256": "3615de8c9b92a8403494f97a16c1b7efcb1dcae544ab2e2723ee1476ebad7796",
+   "class": "material",
+   "host": 16,
+   "kind": "timber_stack",
+   "value": 17
+  },
+  "/World/Site/Browser/timber_stack/Item_00033/timber_v2": {
+   "points_sha256": "77b8fd29528825f6f8846a354e07963571f625f8916ba5f7a6d53b4c7c68714b",
+   "class": "material",
+   "host": 33,
+   "kind": "timber_stack",
+   "value": 34
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00019/plastic_black_v1": {
+   "points_sha256": "4d9aeb875d538e7d81ddd2006d2a602c810199448e98763874407ddd26bfe3a2",
+   "class": "material",
+   "host": 19,
+   "kind": "wheelbarrow",
+   "value": 20
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00019/rubber_v1": {
+   "points_sha256": "3d4d83619f3dda52ceef7de77f1b775758638683a36018acaf2ba4d960f28c31",
+   "class": "material",
+   "host": 19,
+   "kind": "wheelbarrow",
+   "value": 20
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00019/steel_dark_v1": {
+   "points_sha256": "1c668e7254c9d8fee0752879cffb69520885bdf69dac1cb18b67ee541b988b70",
+   "class": "material",
+   "host": 19,
+   "kind": "wheelbarrow",
+   "value": 20
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00019/steel_galv_v1": {
+   "points_sha256": "daf62dde04b74f11bd2b160975686d8e79e1291d3589bddc7bcbb34059dfea4b",
+   "class": "material",
+   "host": 19,
+   "kind": "wheelbarrow",
+   "value": 20
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/debris_v2": {
+   "points_sha256": "4b5d259a5d05a5a2ac36bfb2da521e4a0a34f586495b919c11968e647b701107",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/plastic_black_v2": {
+   "points_sha256": "a243f2fb07d9d25594153bf20dbffbcc9f5fcb0c4ffd9a0790e4d52ebf1f31be",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/rubber_v2": {
+   "points_sha256": "ab3c8faeea08c0950109cbbd1304254cfbc6922ac4924eb81458b5c16ca729dd",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/steel_dark_v2": {
+   "points_sha256": "991bb040b3ac035271c1213626687d1ce39a37bbe3990cacfae14edd35abf279",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00020/steel_galv_v2": {
+   "points_sha256": "89433522ee9b262af0c7d9682088f48c07cf33a0bd6f821174ccb7973e5c68f0",
+   "class": "material",
+   "host": 20,
+   "kind": "wheelbarrow",
+   "value": 21
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00037/plastic_black_v0": {
+   "points_sha256": "34d853aefaf7813061aeb6c0d99127a712d5ac45757ffaa1eb87101613c57fc2",
+   "class": "material",
+   "host": 37,
+   "kind": "wheelbarrow",
+   "value": 38
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00037/rubber_v0": {
+   "points_sha256": "0a2be44a68a588bf530e922c15939867b0f53ed04c197e716d4e7787a18ef967",
+   "class": "material",
+   "host": 37,
+   "kind": "wheelbarrow",
+   "value": 38
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00037/steel_galv_v0": {
+   "points_sha256": "d049ba859ffc8df0f93e3d9edc64fa4ace686ff5bd00385e7ae15f64587333c0",
+   "class": "material",
+   "host": 37,
+   "kind": "wheelbarrow",
+   "value": 38
+  },
+  "/World/Site/Browser/wheelbarrow/Item_00037/steel_orange_v0": {
+   "points_sha256": "14670fd6ae169d904ef73908337851728e69f144e33458a17efc04872f8fca3d",
+   "class": "material",
+   "host": 37,
+   "kind": "wheelbarrow",
+   "value": 38
+  },
+  "/World/Site/Browser/worker/Item_00017/bag_kraft_v0": {
+   "points_sha256": "19c79c7de4298d84de8f02c2a3ef3fe2c74ab76164ae549e0b64f97c76502083",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/helmet_red_v0": {
+   "points_sha256": "bf45a9a80dbdd9aad5b7ceb967dd23c67dcc7c475efa2e10b1c872682846bcd8",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/rubber_v0": {
+   "points_sha256": "2edf2d8de790d621f4d1855487087473b8ba93b1eac6c3d9f2665bde2360b87b",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/skin_tan_v0": {
+   "points_sha256": "be1772ebf848412939de0f7741f95b460f16492e4668abe93cbe33e4ff27658b",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/worker_shirt_olive_v0": {
+   "points_sha256": "aa1b6c2aceea1b13a4f4cd8376b7eb739c75718a65aa148313b934ff95b24db4",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/worker_trousers_v0": {
+   "points_sha256": "fb9eb563fff92e2b2e591b1b0f5883b7f5e8fef583ba11e25f38e1da9af1fb9f",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/worker_vest_band_v0": {
+   "points_sha256": "b6063cf3dbadde74fc10123b4dbbb706116712cd1dfb3984f70a2b5835d816bd",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00017/worker_vest_yellow_v0": {
+   "points_sha256": "1b7ac22c744277ad1b288d68bbeb6531ed8d81112a159a924316e950b5413eb4",
+   "class": "worker",
+   "host": 17,
+   "kind": "worker",
+   "value": 18
+  },
+  "/World/Site/Browser/worker/Item_00018/bag_kraft_v2": {
+   "points_sha256": "708ea21e9c0f38dde709d9dff21cdaea0c6020dbbf2600693cdf8942d85b42b8",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/helmet_green_v2": {
+   "points_sha256": "f7ebc3250b728528ff1707238e1c7be854625e91fcf2035f9d928a7fc2efe33c",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/rubber_v2": {
+   "points_sha256": "d4798b8ef0724d0b4cdfb39c283348ebaf196bb609ab353fd1a7646aabe8bff4",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/skin_dark_v2": {
+   "points_sha256": "2b88ee9ab00a57cb59809b4f315f958b7f340a9b5d3315e486f97176254633ff",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/worker_shirt_v2": {
+   "points_sha256": "2f777eba8e9f1686f0a17c7b04e279bbcc820bd416f10307d392abd27fefbee0",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/worker_trousers_denim_v2": {
+   "points_sha256": "f4617dfd3b1cf7b67578dbb3a15bc3814d0ac7616d6dfe7f7bcdcbcca59f3bd8",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/worker_vest_band_v2": {
+   "points_sha256": "dcca4e5d642c6fde0bc5f9111d4fa3a7da6fdb3b8d916c65c9259a26710e2d64",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00018/worker_vest_yellow_v2": {
+   "points_sha256": "d2706f188152ec674e731225721dc2aebea428ea658d65126e65463e539ce360",
+   "class": "worker",
+   "host": 18,
+   "kind": "worker",
+   "value": 19
+  },
+  "/World/Site/Browser/worker/Item_00034/helmet_white_v0": {
+   "points_sha256": "ef92cdf73c9a218b4c7e4ac321564ebf7d558ec64d1d31fa037193c19a7c0ae5",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/rubber_v0": {
+   "points_sha256": "272b9477ee0f5bf5701dfb6447dd43fd9493248fbfebc2b1fb113479d61d5ccc",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/skin_tan_v0": {
+   "points_sha256": "6f33c08c505124088a044d69b71bfabfc6a644b1cab9faecd122ec48191f3c76",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/steel_dark_v0": {
+   "points_sha256": "54355ab0f85d5386727434aee7c239447fc50b15e53aa1b3fbb45821dd7ccefd",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/timber_v0": {
+   "points_sha256": "e8828b7a9c7d432bf2c33cf7c0e9f1593968985ae7c8d6929f8458f67a9a295e",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/worker_shirt_navy_v0": {
+   "points_sha256": "50d3db252df8e01abddfe8d51009ff8a54b37f321f8bd0f97631bf856f605ddc",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/worker_trousers_v0": {
+   "points_sha256": "f25b6b9fa5b769576c207cc6544f1bd69de4364a66e9689ccec6069880d20595",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/worker_vest_band_v0": {
+   "points_sha256": "0e8ec1372eaaeb00f5b507641fa512e57f7133aad82b486f72c1b419d1f722ac",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00034/worker_vest_v0": {
+   "points_sha256": "a8c8f2309098f66a8eb9525324a59c916748ab774b7ae0a318f0e77dd72ea79c",
+   "class": "worker",
+   "host": 34,
+   "kind": "worker",
+   "value": 35
+  },
+  "/World/Site/Browser/worker/Item_00035/helmet_white_v1": {
+   "points_sha256": "fc559314cae617941f2ed10b26965eddd9e66ea3113809285d836435a7b453e6",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/rubber_v1": {
+   "points_sha256": "7d2471b6e178e4cdbf6df804fa3917b0999f22df1f2f88d42ff5e13f5bd87137",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/skin_tan_v1": {
+   "points_sha256": "8c06bc187e781089efdc632cca945ea357b32a9d335ec2ac3651f97fa88001db",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/worker_shirt_v1": {
+   "points_sha256": "1ecac34f0b98b437e4357303197e2e0b36b4c922407a1fd66077cca03bfba00d",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/worker_trousers_grey_v1": {
+   "points_sha256": "18631de9d046d119baf93144728b7986e0114dea4ffab043cff92e154b9ab8f7",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/worker_vest_band_v1": {
+   "points_sha256": "b66aab057ec5e259fe4a4cc7254b10d786ef8bfd8f9bc5d68d5246ebb4b07826",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00035/worker_vest_yellow_v1": {
+   "points_sha256": "c1b34cbed8edf0dfb0f66db7ba61c6faa145a2e94e8c953f7a238fa920b29dc2",
+   "class": "worker",
+   "host": 35,
+   "kind": "worker",
+   "value": 36
+  },
+  "/World/Site/Browser/worker/Item_00036/helmet_white_v0": {
+   "points_sha256": "2ced352d748e658d145475ac2b31a81e6f39f13e6b09805301075785139ab800",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/plywood_raw_v0": {
+   "points_sha256": "74e44259e74a1d52b25cf4dc21dc40f31878b23f237e222cbca979fc13a2f871",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/rubber_v0": {
+   "points_sha256": "ec8d7d64679d88194b7c7c843cc9c0ec5d0b91b0fcf5dd764ea7e97f0a9c6fb3",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/skin_dark_v0": {
+   "points_sha256": "4adf5ea73b8c710f21b9b7fa7fff360f83f16ccfe3e17a963c9fd4c07d6ddd04",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/worker_shirt_brown_v0": {
+   "points_sha256": "36817dd5b9cfb1f650882267bdcf6cc510bce79435b9a4a31ceffd72017aa74c",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/worker_trousers_v0": {
+   "points_sha256": "6ba2434706d936160f2610de90da562785f5b0ab7585c6b78ce91e8a848dee6c",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/worker_vest_band_v0": {
+   "points_sha256": "405781ea4eeaf787af6d88b3e2f8d3f56a8c7c095f6c7d727cb6c8f7ab845723",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  },
+  "/World/Site/Browser/worker/Item_00036/worker_vest_yellow_v0": {
+   "points_sha256": "f98df5992064f0f170556d5d43482643f26603fbea911848501fe6032eef1ca2",
+   "class": "worker",
+   "host": 36,
+   "kind": "worker",
+   "value": 37
+  }
+ },
+ "deck/carryover": {
+  "/World/Site/Added/barrier/Item_00405/barrier_red_v1": {
+   "points_sha256": "5832d2ceae27c8b5d78e9faeb3ff05e12afb60f7e6a47120d251612a6afee9e4",
+   "class": "material",
+   "host": 405,
+   "kind": "barrier",
+   "value": 406
+  },
+  "/World/Site/Browser/timber_stack/Item_00403/timber_v2": {
+   "points_sha256": "4f92707e894f419338ff75c132ea64834ce96ae66b218877f05f63413084eb65",
+   "class": "material",
+   "host": 403,
+   "kind": "timber_stack",
+   "value": 404
+  },
+  "/World/Site/Browser/worker/Item_00404/helmet_red_v1": {
+   "points_sha256": "0c7b342c9a44f53a416f82e716fe313e8267188d7fa387aa0809ec38731258ba",
+   "class": "worker",
+   "host": 404,
+   "kind": "worker",
+   "value": 405
+  },
+  "/World/Site/Browser/worker/Item_00404/plywood_raw_v1": {
+   "points_sha256": "d94503c0057ff146c4943e29f2988f7d64126ba70b7bba4e7f1adc356168e038",
+   "class": "worker",
+   "host": 404,
+   "kind": "worker",
+   "value": 405
+  },
+  "/World/Site/Browser/worker/Item_00404/rubber_v1": {
+   "points_sha256": "09aa5f9091dd238d6193c1822493b0108eff4db51fdbe17ed9793e7e425fdc62",
+   "class": "worker",
+   "host": 404,
+   "kind": "worker",
+   "value": 405
+  },
+  "/World/Site/Browser/worker/Item_00404/skin_tan_v1": {
+   "points_sha256": "a6e5dc7152fce209605e3d9aff02ba04ad5be1b6eeb8e6a340a573ac164fe798",
+   "class": "worker",
+   "host": 404,
+   "kind": "worker",
+   "value": 405
+  },
+  "/World/Site/Browser/worker/Item_00404/worker_shirt_olive_v1": {
+   "points_sha256": "8c460e4664750dbf798a008577547f0c6cf0c91e5e0be5387baff65e22dc4d08",
+   "class": "worker",
+   "host": 404,
+   "kind": "worker",
+   "value": 405
+  },
+  "/World/Site/Browser/worker/Item_00404/worker_trousers_v1": {
+   "points_sha256": "d25c20ba7b5290c45552c044ba23b198686cc698131470a5e5c97d6efcc1b11c",
+   "class": "worker",
+   "host": 404,
+   "kind": "worker",
+   "value": 405
+  },
+  "/World/Site/Browser/worker/Item_00404/worker_vest_band_v1": {
+   "points_sha256": "a56c485ff7332af517847d127543d91e84bc7d3a4d41f07bc74a8e4535311110",
+   "class": "worker",
+   "host": 404,
+   "kind": "worker",
+   "value": 405
+  },
+  "/World/Site/Browser/worker/Item_00404/worker_vest_yellow_v1": {
+   "points_sha256": "81fb92a0a7e178f66a32b2304e0486c6c1ec6053b4b67afb3bc40d6098bb72a2",
+   "class": "worker",
+   "host": 404,
+   "kind": "worker",
+   "value": 405
+  }
+ }
+}

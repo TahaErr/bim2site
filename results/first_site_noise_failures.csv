@@ -1,0 +1,6 @@
+condition,answers,wrong,false starter bars,false formwork,missed formwork
+plain,882,556 (63.0 %),489 (55.4 %),60 (6.8 %),7 (0.8 %)
+appearance,882,145 (16.4 %),91 (10.3 %),19 (2.2 %),35 (4.0 %)
+clutter,882,396 (44.9 %),372 (42.2 %),9 (1.0 %),15 (1.7 %)
+vlm_qwen25vl7b,294,87 (29.6 %),0 (0.0 %),87 (29.6 %),0 (0.0 %)
+constant_concrete,294,39 (13.3 %),0 (0.0 %),0 (0.0 %),39 (13.3 %)
