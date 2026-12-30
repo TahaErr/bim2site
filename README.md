@@ -28,20 +28,20 @@ in simulation to view every column of a storey full of formwork props.
 
 ## Videos
 
-The pictures are previews, and each one links to its full video. GitHub offers the videos as downloads. In a copy of
-the repository, the page `videos/index.html` plays all of them in the browser.
+The pictures are previews, and each one opens its full video in the browser. All eight videos are on
+[one page](https://tahaerr.github.io/bim2site/videos/).
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="videos/1_inspection_tour_real_images.mp4"><img src="docs/media/tour_real.webp" width="100%" alt="The path of the inspection tour and the camera view of the robot"></a>
+<a href="https://tahaerr.github.io/bim2site/videos/1_inspection_tour_real_images.mp4"><img src="docs/media/tour_real.webp" width="100%" alt="The path of the inspection tour and the camera view of the robot"></a>
 <b>Inspection tour on real images</b><br>
 A simulated robot follows an A* tour past 39 columns and walls of the second site. Its camera views are phone frames
 taken near the same place. Qwen2.5-VL-3B, fine-tuned on Isaac Sim renders, reads each element and asks for another view
 when it is unsure. All 39 are cast concrete, and it read 38 of them correctly.
 </td>
 <td width="50%" valign="top">
-<a href="videos/2_one_tour_three_simulators.mp4"><img src="docs/media/three_simulators.webp" width="100%" alt="The same view in three simulators and the class labels"></a>
+<a href="https://tahaerr.github.io/bim2site/videos/2_one_tour_three_simulators.mp4"><img src="docs/media/three_simulators.webp" width="100%" alt="The same view in three simulators and the class labels"></a>
 <b>One tour in three simulators</b><br>
 The 2.5-D renderer, the browser simulator and Isaac Sim show the same building model from the same camera poses. The
 fourth picture gives the class labels that come with the renders.
@@ -49,13 +49,13 @@ fourth picture gives the class labels that come with the renders.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="videos/6_learned_flight_drone_camera.mp4"><img src="docs/media/learned_flight.webp" width="100%" alt="The learned flight seen from the camera of the drone, with a counter of the columns that have been viewed"></a>
+<a href="https://tahaerr.github.io/bim2site/videos/6_learned_flight_drone_camera.mp4"><img src="docs/media/learned_flight.webp" width="100%" alt="The learned flight seen from the camera of the drone, with a counter of the columns that have been viewed"></a>
 <b>Learned drone flight in Isaac Sim</b><br>
 A recorded flight, seen from the camera of the drone. The policy steers with range scans and uses no images. The
 counter shows how many columns have been viewed. At the end these are all 54 columns that can be reached.
 </td>
 <td width="50%" valign="top">
-<a href="videos/8_failed_flight_random_storey.mp4"><img src="docs/media/flight_failure.webp" width="100%" alt="Maps of a failed flight of the learned policy and of the greedy planner on the same random storey"></a>
+<a href="https://tahaerr.github.io/bim2site/videos/8_failed_flight_random_storey.mp4"><img src="docs/media/flight_failure.webp" width="100%" alt="Maps of a failed flight of the learned policy and of the greedy planner on the same random storey"></a>
 <b>A failed flight on a random storey</b><br>
 On this storey with dense props the same policy stays in one place after 9 of 32 columns (left). The greedy planner
 views all 32 (right). Each map is filled in by the scans of the flight.

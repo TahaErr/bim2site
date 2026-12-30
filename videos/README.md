@@ -1,7 +1,7 @@
 # Videos
 
-GitHub offers these files as downloads. In a copy of the repository, the page `videos/index.html` plays all of them in
-the browser.
+The page https://tahaerr.github.io/bim2site/videos/ plays all eight videos in the browser. GitHub itself offers
+the files as downloads. In a copy of the repository, `videos/index.html` is the same page.
 
 | File | Length | Content |
 |---|---|---|
