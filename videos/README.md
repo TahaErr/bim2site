@@ -21,7 +21,8 @@ correctly. People and most of the surroundings of the site were blurred for the 
 frames.
 
 Videos 2 to 5 show 95 of 103 camera poses at five times the speed of the drive. Eight poses are left out, and small
-areas are blurred in some frames. Workers appear only in Isaac Sim.
+areas are blurred in some frames. The two workers near the camera appear only in Isaac Sim, while the small
+figures in the background stand in all three simulators.
 
 Video 6 replays a flight on a validation scene, with one picture for every six steps of 0.25 m. The 40 held-out scenes
 of the test are not shown. The drone flies 1.5 m above the floor. The policy uses range scans and no images, so the
